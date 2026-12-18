@@ -17,3 +17,7 @@ Primary contrast one-step minus leverage at three truthful requests. Minimum use
 ## Verification and compute
 
 Prove or refute universal row-subset preservation. Challenge with arbitrary matrices, forbidden edges, fewer columns and exhaustive graph oracles through five vertices. Check exact thresholds, both extrema, independent witnesses, archived F04-B and a generic optimizer. Require zero unexplained exact disagreements. Benchmark matched thresholds, intervals and query sessions on seeded graphs and archived data. Report phase distributions, memory, failures and caps separately. Never infer priority from a failed source search or speed from candidate counts.
+
+### Pre-analysis clarification after baseline collection
+
+The six-endpoint sensitivity named above is exact for this size range. F04-B run.py actually uses five on m ≤ 5 and four otherwise. Keep six as a sanity check and add the historical setting as a separate acquisition ablation for clean B=3. Record the policy's final decision before and after exact rechecking. Use min(max(0,−L), max(0,U)) as guaranteed minimax regret only under truthful evidence, also record actual loss from a midpoint choice (A on ties). In disturbed paths, choose as if future replies will be true, never repeat UNKNOWN pairs. For half-cost truncation plan for three questions, take the longest affordable prefix. Keep singleton timings hidden from policies.

@@ -1,0 +1,17 @@
+absl-py==2.5.1
+freezegun==1.5.5
+immutabledict==4.3.1
+iniconfig==2.3.1
+numpy==2.3.5
+ortools==9.14.6206
+packaging==26.3
+pandas==2.2.3
+pluggy==1.7.0
+pretend==1.0.9
+protobuf==6.31.1
+Pygments==2.21.0
+pytest==8.4.2
+python-dateutil==4.0.0
+pytz==2026.6
+tzdata==2026.6
+typing_extensions==4.16.0
