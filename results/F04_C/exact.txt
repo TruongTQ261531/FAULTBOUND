@@ -1,3 +1,5 @@
+test_prior (test_decision.Budget.test_prior) ... ok
+test_retire_and_cost (test_decision.Budget.test_retire_and_cost) ... ok
 test_assignment (test_exact.Exact.test_assignment) ... ok
 test_constraints (test_exact.Exact.test_constraints) ... ok
 test_graphs (test_exact.Exact.test_graphs) ... ok
@@ -5,7 +7,7 @@ test_nonuniversal (test_exact.Exact.test_nonuniversal) ... ok
 test_random (test_exact.Exact.test_random) ... ok
 
 ----------------------------------------------------------------------
-Ran 5 tests in 3.475s
+Ran 7 tests in 3.714s
 
 OK
 600 configurations, subsets 6544 real-feasible 4778
