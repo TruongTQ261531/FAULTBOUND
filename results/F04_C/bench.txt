@@ -1,0 +1,12 @@
+path-8-7
+path-24-4
+path-24-7
+path-160-4
+path-160-7
+path-1000-4
+path-1000-7
+star-32-9
+clique-32-9
+matching-32-8
+star-256-24
+process max RSS KiB 107904
