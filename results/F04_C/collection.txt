@@ -1,0 +1,14 @@
+semantic-version 245 52
+jmespath 115 42
+wcwidth 30 30
+pathspec 96 119
+itsdangerous 34 297
+more-itertools 137 669
+packaging 276 18866
+jmespath 13 3
+semantic-version 23 12
+wcwidth 15 2
+pathspec 20 12
+itsdangerous 23 1
+packaging 11 0
+more-itertools 22 12
