@@ -1,0 +1,28 @@
+click.6 [(6, 7)] 4
+click.7 [(0, 1), (0, 3)] 3
+click.9 [] 0
+jinja.0 [(0, 3), (2, 4), (2, 5)] 20
+jinja.1 [] 0
+jinja.2 [(0, 3)] 1
+sqlparse.0 None 147
+sqlparse.1 [] 0
+sqlparse.2 [] 0
+sqlparse.3 [] 0
+sqlparse.4 [] 0
+sqlparse.5 [] 0
+sqlparse.6 [] 0
+sqlparse.9 [] 0
+marshmallow.1 [] 0
+marshmallow.2 [(0, 1), (0, 2), (0, 3)] 9
+marshmallow.3 [] 0
+marshmallow.4 [] 0
+marshmallow.5 [] 0
+marshmallow.6 [] 0
+python-semver.0 [(0, 4)] 1
+python-semver.1 None 3023
+python-semver.2 None 3026
+python-semver.3 [(1, 10)] 3
+python-semver.4 [(0, 4), (4, 6), (5, 12)] 202
+python-semver.5 None 1303
+python-semver.6 None 1994
+python-semver.9 [(0, 7)] 1

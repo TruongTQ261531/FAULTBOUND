@@ -1,0 +1,7 @@
+click 300 51 10 Counter({'historical': 10})
+jinja 113 8 5 Counter({'reconstructed': 4, 'historical': 1})
+sqlparse 181 45 10 Counter({'historical': 10})
+marshmallow 300 42 10 Counter({'historical': 9, 'reconstructed': 1})
+python-semver 83 23 10 Counter({'reconstructed': 6, 'historical': 4})
+pyflakes 143 32 10 Counter({'historical': 5, 'reconstructed': 5})
+pycodestyle 111 9 10 Counter({'reconstructed': 8, 'historical': 2})

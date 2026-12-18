@@ -1,3 +1,15 @@
+# Next decision after F04-D
+
+[Status](F04D_STATUS.md) · [Scientific decision](docs/research/F04D_FINAL_SCIENTIFIC_DECISION.md) · [Reproduction](results/F04_D/README.md)
+
+**CONDITIONAL GO.** The general single-exponential cover target is ruled out under ETH. Keep the narrower neighborhood result, historical intervention labels and all negative comparisons. Earlier sections below record the preceding decisions.
+
+1. Close the remaining priority question against up to three primary results per family on ordered signed coloring costs and variable-palette coloring by vertex cover. Apply the [equivalence tests](docs/research/F04D_EQUIVALENCE_AUDIT.md) before making any first-result claim. Reassess if the whole transfer and parameter dependence follow directly.
+2. Preserve the distinction between earlier production code, reconstructed combinations, controlled injections and simulated replies. The [issue audit](docs/research/F04D_INTENT.md) corroborates repair intent in a subset. No field-incident or diagnosis-cost claim follows.
+3. Optional extensions include collecting independent diagnostic effort records and verifying the remaining Closure objects through authorized channels. Keep new cohorts separate and avoid additional tuning on this panel.
+
+---
+
 # Next decisions after F04-C
 
 The [F04-C decision](docs/research/F04C_SCIENTIFIC_DECISION.md) is to hold submission. Keep prior panels frozen. The tasks below would require new evidence.

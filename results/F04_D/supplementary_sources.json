@@ -1,0 +1,253 @@
+[
+  {
+    "url": "https://api.github.com/repos/cpg-fault-localisation/d4j_multi_sfl/commits?per_page=75",
+    "sha256": "da529ac77ab0bb2b7710c78463672d98732945295cdd261ce872de213bf05b47",
+    "history": [
+      [
+        "1fbbd864811f9fcbfa319b6b9b01461b7722faca",
+        "LAUC scores for FLITSR"
+      ],
+      [
+        "f81c9ee3f3143d7a30a71e0545a810a600d6e6ea",
+        "LAUC scores for Time"
+      ],
+      [
+        "4b1932b3fb6773fce678ddf7fa5e52f8e3409e60",
+        "LAUC scores for Math"
+      ],
+      [
+        "db976ce15c1aca2a28324a7d563a50ce02bc73c4",
+        "LAUC scores for Lang"
+      ],
+      [
+        "2e4032cf401ae12a6018233c79813ef51b25ade8",
+        "LAUC score for Chart"
+      ],
+      [
+        "3814a4b84bb7edbf05a47a838ce9bb6cf5149ba6",
+        "Fixed Closure"
+      ],
+      [
+        "e896284573a93390a8a17c7a5118bf60d893718d",
+        "Fixed Chart, Math, and Time"
+      ],
+      [
+        "6d1a1dcb9b38c707db9cca68bd83b04920fc96fc",
+        "Closure 2-4"
+      ],
+      [
+        "32a5e213a6bb3b85c6daa3ad3bf9dc15c4fbd1fd",
+        "Math versions 94-106"
+      ],
+      [
+        "f5521b99c4a4423048b9240f21738b29f9d6251f",
+        "Math versions 74-93"
+      ],
+      [
+        "6d9540e1a1b7551ecbeef126b51fa3c91fa55a4e",
+        "Math versions 54-73"
+      ],
+      [
+        "6fe563ec07ea4e5044da9b36e52cc9b60461876f",
+        "Math versions 34-53"
+      ],
+      [
+        "7b42e64daa36d88e2402c0616dc66c586118f0a1",
+        "Math versions 14-33"
+      ],
+      [
+        "bfa8514386826f6361fe877da6a686dcd08e7785",
+        "Math versions 2-13"
+      ],
+      [
+        "316420b413c69530f15b7903bb689fef5f67a7e3",
+        "Closure versions 81-89, 106"
+      ],
+      [
+        "da313eb4622605f068c029dd04d6e03aac4e14dd",
+        "Closure versions 61-80"
+      ],
+      [
+        "4c4a810581cd1f151c45a072ba7f2a495d02202e",
+        "Closure versions 41-60"
+      ],
+      [
+        "3e102396a13229a4c1ce491634e038c1ec140c3e",
+        "Closure versions 26-40"
+      ],
+      [
+        "6602b36b71c87a97067dde70bd26b6cc3548d3b6",
+        "Closure versions 5-25"
+      ],
+      [
+        "1b42cb6886ec1779ea216c8eb7fc1f04748ec1bb",
+        "Time versions"
+      ],
+      [
+        "c6cd554ae4c12d1b4eacf31fc7b9983c460ba6a2",
+        "Lang versions"
+      ],
+      [
+        "8945f470a7bc363bd4a8d0b7f3b6e477f5af38e4",
+        "Chart versions"
+      ]
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/cpg-fault-localisation/defects4j-mf/git/trees/HEAD?recursive=1",
+    "sha256": "a5d93abf80f1162819090761f4673ff0437371666d647447a38edaa0d752d99e",
+    "head": "515c9fcf57471226991a833c8bb08fa8462f884b",
+    "paths": [
+      "README.md",
+      "checkout.py",
+      "dump_versions.py",
+      "gen_coverage.sh",
+      "setup.py",
+      "single_coverage.sh"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/d4j_multi_sfl/e896284573a93390a8a17c7a5118bf60d893718d/closure/closure_7.tar.bz2",
+    "sha256": "fc15ed097ca4d72f168feef7b52a2a2b5d3ec1ac8bf2132e1b2cffb0da115d5b",
+    "n": 8,
+    "members": [
+      "closure_7",
+      "closure_7/sfl",
+      "closure_7/sfl/txt",
+      "closure_7/sfl/txt/barinel.ranking.csv",
+      "closure_7/sfl/txt/matrix.txt",
+      "closure_7/sfl/txt/statistics.csv",
+      "closure_7/sfl/txt/tests.csv",
+      "closure_7/sfl/txt/spectra.csv"
+    ],
+    "headers": [
+      "name;suspiciousness_value",
+      "formula,metric_name,metric_value",
+      "name,outcome,runtime,stacktrace",
+      "name"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/d4j_multi_sfl/e896284573a93390a8a17c7a5118bf60d893718d/closure/closure_21.tar.bz2",
+    "sha256": "d8815b5f45dcd554f342b879c35f23d33d4d1a01185d7ba106cc160f6cd51894",
+    "n": 8,
+    "members": [
+      "closure_21",
+      "closure_21/sfl",
+      "closure_21/sfl/txt",
+      "closure_21/sfl/txt/barinel.ranking.csv",
+      "closure_21/sfl/txt/matrix.txt",
+      "closure_21/sfl/txt/statistics.csv",
+      "closure_21/sfl/txt/tests.csv",
+      "closure_21/sfl/txt/spectra.csv"
+    ],
+    "headers": [
+      "name;suspiciousness_value",
+      "formula,metric_name,metric_value",
+      "name,outcome,runtime,stacktrace",
+      "name"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/d4j_multi_sfl/e896284573a93390a8a17c7a5118bf60d893718d/closure/closure_75.tar.bz2",
+    "sha256": "8cbcdd82c74380568609913102035c4c96ac3b37adfa579103514580f285b232",
+    "n": 8,
+    "members": [
+      "closure_75",
+      "closure_75/sfl",
+      "closure_75/sfl/txt",
+      "closure_75/sfl/txt/barinel.ranking.csv",
+      "closure_75/sfl/txt/matrix.txt",
+      "closure_75/sfl/txt/statistics.csv",
+      "closure_75/sfl/txt/tests.csv",
+      "closure_75/sfl/txt/spectra.csv"
+    ],
+    "headers": [
+      "name;suspiciousness_value",
+      "formula,metric_name,metric_value",
+      "name,outcome,runtime,stacktrace",
+      "name"
+    ]
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22minimum%20sum%20coloring%22%20in%3Areadme&per_page=8",
+    "sha256": "13659d7ba5dab90ba93161e80406c289e0dfebfe04dd262aee5bf9edd0a676e6",
+    "hits": [
+      "Islam2002-math/minimum-sum-coloring",
+      "Marija63/Racunarska-Inteligencija",
+      "AylaMachado/weighted-mscp-formulations",
+      "duyu197/2022.0334",
+      "INFORMSJoC/2022.0334",
+      "aegomez/ig-algorithm-list",
+      "TudosaEduard/Minimum-sum-coloring-problem",
+      "Nasaku03/operations-research-portfolio"
+    ]
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22minimum%20sum%20colouring%22%20in%3Areadme&per_page=8",
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "hits": []
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22max-coloring%22%20%22vertex%22%20in%3Areadme&per_page=8",
+    "sha256": "9d18424c85bf3e421e37bc953eb73ae7a68a420928d41d8f448b38bc40125bb0",
+    "hits": [
+      "Tomi9029/ordered-matching",
+      "Tomi9029/MonochromaticNon-nestedMatching",
+      "SuperInstance/graph-coloring"
+    ]
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22coloring%22%20%22cost%20of%20a%20color%22%20in%3Areadme&per_page=8",
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "hits": []
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22vertex%20cover%22%20%22graph%20coloring%22%20%22parameterized%22%20in%3Areadme&per_page=8",
+    "sha256": "25b68b613ea195de8f8cc0933082f7c70b216de4852e72ae4942eee2155bf722",
+    "hits": [
+      "Thinklab-SJTU/awesome-ml4co",
+      "sneed-and-feed/lean-theorems-1",
+      "SaintNerevar/Parameterized-Vertex-Coloring",
+      "saadhviharshithaavm-lang/DAA_Algo_Viz",
+      "minnukota381/qubo-optimization-qaoa-vs-classical",
+      "sat98k/algoviz",
+      "isPANN/complexity-benchmarks",
+      "gbstack/AAAI-2022-papers"
+    ]
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22treewidth%22%20%22rank-based%22%20%22Steiner%22%20in%3Areadme&per_page=8",
+    "sha256": "503f7fceca700265c78c3cbb66b3f46805a752b7fc4ac7f32873071d8c8bbd41",
+    "hits": [
+      "TomvdZanden/SteinerTreeTW",
+      "gbstack/AAAI-2022-papers",
+      "haozhangcn/IJCAI2021",
+      "tobias-weiss-ai-xr/riemann-research"
+    ]
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22coalition%20structure%20generation%22%20%22graph%22%20in%3Areadme&per_page=8",
+    "sha256": "82a68fee34b733e968f605da161536118921b75bbbdf4f4fba1c9ff8bba69f19",
+    "hits": [
+      "supreethmv/BILP-Q",
+      "doujiang-zheng/Awesome-Graph-Learning-Papers-List",
+      "supreethmv/GCS-Q",
+      "supreethmv/Quantum-Asset-Clustering",
+      "supreethmv/LEO-satellites-coalition",
+      "Q-brain/awesome-QAI-Papers-QGraph",
+      "supreethmv/Quantum-Correlation-Clustering",
+      "hccz95/scsga-aaai21"
+    ]
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22tropical%20subset%20convolution%22%20in%3Areadme&per_page=8",
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "hits": []
+  },
+  {
+    "url": "https://api.github.com/search/repositories?q=%22coloring%22%20%22neighborhood%20diversity%22%20in%3Areadme&per_page=8",
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+    "hits": []
+  }
+]

@@ -1,0 +1,15 @@
+test_graphs (test_core.Tests.test_graphs) ... ok
+test_merge_counterexample (test_core.Tests.test_merge_counterexample) ... ok
+test_random (test_core.Tests.test_random) ... ok
+test_reduction (test_core.Tests.test_reduction) ... ok
+test_repeated_types (test_core.Tests.test_repeated_types) ... ok
+test_dump_obstructions (test_evidence.Evidence.test_dump_obstructions) ... ok
+test_minima (test_evidence.Evidence.test_minima) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 8.925s
+
+OK
+graphs 1099 partitions 12347
+3CNF unsat/sat [69, 31]
+2198 scheduled reductions verified

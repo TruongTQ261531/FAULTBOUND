@@ -1,0 +1,5 @@
+The original 65 jobs used three workers in the pinned history environment.
+Ten marshmallow collection failures. Nine collected mypy-only fixtures despite the project's norecursedirs and one older version needed distutils. Re-executed all ten in a fresh copy of the history environment with setuptools 80.9.0 and restored the project's mypy exclusion. This replaces collection failures only.
+Ten pycodestyle jobs initially collected zero tests under testing/ (changed regression fixture files). Its tox.ini runs tests/ against those fixtures. Corrected the target and executed all ten against the same pairs.
+Four Click full-suite timeouts including three with thousands of stress parametrizations. Original timeouts retained. Cases click.0, click.1, click.2 also evaluated separately with the project's default -m "not stress". No changes to other primary outcomes.
+No other cases reranked or replaced. Coverage.csv lower-case file includes retained failures and exclusions for all attempted pairs.

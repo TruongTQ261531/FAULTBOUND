@@ -1,0 +1,91 @@
+[
+  {
+    "file": "flitsr-README.md",
+    "url": "https://raw.githubusercontent.com/sunbugs/flitsr/f5649699b795bc614fca92d30c488782d051ff04/README.md",
+    "sha256": "4c6318736afbc749d1c01ceddeb6cfcb8e98023d1fc31a0e172df26139a1b0f3",
+    "bytes": 1649
+  },
+  {
+    "file": "Parameterized-Vertex-Coloring-README.md",
+    "url": "https://raw.githubusercontent.com/SaintNerevar/Parameterized-Vertex-Coloring/98857fe835cf7d8b748dfcea4d1846bbf1217394/README.md",
+    "sha256": "d447769e19419e314e0b67edb70b13b3b4305937ba9154b9e3d0db44f1cf0a46",
+    "bytes": 1491
+  },
+  {
+    "file": "Parameterized-Vertex-Coloring-chromatic_number.py",
+    "url": "https://raw.githubusercontent.com/SaintNerevar/Parameterized-Vertex-Coloring/98857fe835cf7d8b748dfcea4d1846bbf1217394/chromatic_number.py",
+    "sha256": "f2df8308fdc70e5d2eb63dcab9aaeb235fa5315ea26952173219d5e4d9e9d67f",
+    "bytes": 1461
+  },
+  {
+    "file": "GREClue-README.md",
+    "url": "https://raw.githubusercontent.com/HumblePLSE/GREClue/372067c164193e7f2a3b5853bee1248409b65c47/README.md",
+    "sha256": "3750ac09b4c8ea4f44e2c43d1ff27461600866b3f038d7ea3cd610d7bc04209b",
+    "bytes": 10697
+  },
+  {
+    "file": "supp-cor-capopt-README.md",
+    "url": "https://raw.githubusercontent.com/souzamarcelo/supp-cor-capopt/f6d8a0bb4d0d9552b5a71842415e5ab0a5e4e15b/README.md",
+    "sha256": "d0a5cfafd2d1bc585097f64f9f9eee4d5c834b5152733acb81523222db28212f",
+    "bytes": 11313
+  },
+  {
+    "file": "sat-algorithm-consequences-list-coloring-vertex-cover.md",
+    "url": "https://raw.githubusercontent.com/ono-work/sat-algorithm-consequences/1ca07022e97bcc6915b2f31b6d102a28dd86a787/docs/en/list-coloring-vertex-cover.md",
+    "sha256": "12c6605d4ed661edd7380dd4e02ccd9ba379a8c14426dc68dd945d15f0213321",
+    "bytes": 4058
+  },
+  {
+    "file": "sat-algorithm-consequences-exact-count-fixed-colorings.md",
+    "url": "https://raw.githubusercontent.com/ono-work/sat-algorithm-consequences/1ca07022e97bcc6915b2f31b6d102a28dd86a787/docs/en/exact-count-fixed-colorings.md",
+    "sha256": "3ddbd2fcfcb9876d3550b7a64356f2588644a13ecdfba5f1e4804dd60a898806",
+    "bytes": 3827
+  },
+  {
+    "file": "cp-library-subset_convolution.md",
+    "url": "https://raw.githubusercontent.com/qandori/cp-library/998800b65ffcb20686c492b0933834b9b13d3090/docs/subset_convolution.md",
+    "sha256": "5bf7348d65bed46bd7e4302c37ceb1bb83a90f32a4d1675885f630532f15fa46",
+    "bytes": 1208
+  },
+  {
+    "file": "cp-library-subset_convolution.hpp",
+    "url": "https://raw.githubusercontent.com/qandori/cp-library/998800b65ffcb20686c492b0933834b9b13d3090/convolution/subset_convolution.hpp",
+    "sha256": "ab58d6d969cb96a96ad41ca584183c66cf5ae32e3249a3a09c26fcf5f92c95c9",
+    "bytes": 3751
+  },
+  {
+    "file": "wvcp_ahead-README.md",
+    "url": "https://raw.githubusercontent.com/Cyril-Grelier/wvcp_ahead/49d45c156ed417ebbbbcc5a510fc7f38769ac0cd/README.md",
+    "sha256": "b31db10917e435ce129f772e9c01a6ed514f1e45b11260e3f0e6413fd1db3400",
+    "bytes": 1080
+  },
+  {
+    "file": "ODP-IP_and_InclusionExclusion-release_August_2016.zip",
+    "url": "https://raw.githubusercontent.com/trahwan/ODP-IP_and_InclusionExclusion/deff28275f417ff5ff1b3b22384c2448b4842c4b/release_August_2016.zip",
+    "sha256": "aff3d07252f8998f12582d04026e5f3906296b99a19f74d14b5a4864797d77a8",
+    "bytes": 6822147
+  },
+  {
+    "file": "v300-2026-08-30-hongrui26a.md",
+    "url": "https://raw.githubusercontent.com/mlresearch/v300/37065d285e40f6b08601165a2a37d54a85d0d40b/_posts/2026-08-30-hongrui26a.md",
+    "sha256": "d9e2d1928925610aef53a51355fa654406e8b92864225962136bd8f12c8dbd98",
+    "bytes": 2319
+  },
+  {
+    "file": "decision.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v33/b2b9c05b87e5b8fbefc54f9abef030480d6c9105/javdani14.pdf",
+    "sha256": "f7e025e4d3f3ec6cd617d84466a45c2e0352b5cc93866bc4ff749229bac82299",
+    "bytes": 1652704
+  },
+  {
+    "file": "recent.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v300/37065d285e40f6b08601165a2a37d54a85d0d40b/assets/hongrui26a/hongrui26a.pdf",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "file": "submod.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v97/31ef0a7c93aac09763e5136175daf876cfc19484/fujii19a/fujii19a.pdf",
+    "sha256": "db089b28b8a705f9cc8c7eac8185983c1de11c7babe82d9c83d64071619eeef4",
+    "bytes": 2034718
+  }
+]
