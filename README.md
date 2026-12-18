@@ -1,5 +1,13 @@
 # FAULTBOUND · Kết quả nghiên cứu
 
+## F04-C · Kiểm chứng thứ hạng với bằng chứng xung đột
+
+[Trạng thái](F04C_STATUS.md) · [Chứng minh](docs/research/F04C_MATCHING_THEOREM.md) · [Kết quả và tái lập](results/F04_C/README.md) · [Quyết định khoa học](docs/research/F04C_SCIENTIFIC_DECISION.md)
+
+Ở một ngưỡng cố định, chỉ cần giữ tối đa r đại diện ngoài lõi. Một thuật toán khác dùng kích thước phủ đỉnh làm tham số. Trên 30 ca can thiệp có đo thời lượng, adaptive và leverage cùng đạt 29/30 sau tối đa ba câu hỏi đúng. Chưa đủ cơ sở để khẳng định chính sách mới tốt hơn.
+
+Các checksum F04-B của README và NEXT_ACTIONS đi với [mốc e150622](https://github.com/TruongTQ261531/FAULTBOUND/tree/e150622b4a5989e3c08f5111d6803c0bc2265791). Lệnh kiểm tra F04-C tự đọc hai bản cũ từ Git.
+
 ## F04-B · Chọn câu hỏi để kiểm chứng thứ hạng
 
 [Trạng thái](F04B_STATUS.md) · [Kết luận khoa học](docs/research/F04B_SCIENTIFIC_DECISION.md) · [Kết quả và tái lập](results/F04_B/README.md)
