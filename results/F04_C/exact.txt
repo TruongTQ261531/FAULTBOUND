@@ -6,9 +6,11 @@ test_graphs (test_exact.Exact.test_graphs) ... ok
 test_nonuniversal (test_exact.Exact.test_nonuniversal) ... ok
 test_random (test_exact.Exact.test_random) ... ok
 test_sweep (test_exact.Exact.test_sweep) ... ok
+test_join (test_panel.Audit.test_join) ... ok
+test_star_penalty (test_panel.Audit.test_star_penalty) ... ok
 
 ----------------------------------------------------------------------
-Ran 8 tests in 3.996s
+Ran 10 tests in 3.860s
 
 OK
 600 configurations, subsets 6544 real-feasible 4778

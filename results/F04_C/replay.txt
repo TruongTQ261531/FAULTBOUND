@@ -1,0 +1,20 @@
+ARTIFACTS.sha256 171 verified
+results/F04_B/SHA256SUMS 70 verified
+22 star thresholds and 44 interval endpoints agree
+results/F04_C 2414 bench rows, 2306 exact
+results/F04_C/extra 1550 bench rows, 1550 exact
+results/F04_C/assignment 154 bench rows, 154 exact
+more-itertools 12
+jmespath 3
+semantic-version 12
+pathspec 12
+wcwidth 2
+packaging 0
+itsdangerous 1
+cohort.csv byte match
+paired.csv byte match
+effects.csv byte match
+policies.csv.gz byte match
+policy_summary.csv byte match
+timed.csv byte match
+timed_summary.csv byte match
