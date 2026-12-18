@@ -1,0 +1,57 @@
+{
+  "Chart": {
+    "total": 20,
+    "kept": 20,
+    "excluded": {},
+    "sha256": "5b4d96fdad6c3e83ec8a6426221bba790fec53e49d83e2d0605008272c51222d"
+  },
+  "Closure": {
+    "total": 103,
+    "kept": 102,
+    "excluded": {
+      "22": "duplicate_partition"
+    },
+    "sha256": "1ebdebce7965251717a755715700f7899e9b2931df5b78b6fabaededfbb7f539"
+  },
+  "Lang": {
+    "total": 61,
+    "kept": 61,
+    "excluded": {},
+    "sha256": "60d0b9233f08c02b3c73be44e449702cc51ee9009ee83579558ef6dade703946"
+  },
+  "Math": {
+    "total": 104,
+    "kept": 101,
+    "excluded": {
+      "47": "duplicate_partition",
+      "51": "duplicate_partition",
+      "90": "duplicate_partition"
+    },
+    "sha256": "6c0d3aac4595514068bd25200d025e5a7a4a46465c09fce5fa2316630c640d7c"
+  },
+  "Time": {
+    "total": 23,
+    "kept": 5,
+    "excluded": {
+      "9": "duplicate_or_overlap",
+      "10": "duplicate_or_overlap",
+      "11": "duplicate_or_overlap",
+      "12": "duplicate_or_overlap",
+      "13": "duplicate_or_overlap",
+      "14": "duplicate_or_overlap",
+      "15": "duplicate_or_overlap",
+      "16": "duplicate_or_overlap",
+      "17": "duplicate_or_overlap",
+      "18": "duplicate_or_overlap",
+      "19": "duplicate_or_overlap",
+      "20": "duplicate_or_overlap",
+      "22": "duplicate_or_overlap",
+      "23": "duplicate_or_overlap",
+      "24": "duplicate_or_overlap",
+      "25": "duplicate_or_overlap",
+      "26": "duplicate_or_overlap",
+      "27": "duplicate_or_overlap"
+    },
+    "sha256": "6ae2bdd860d19c51cace014c5c6d88f20a43859731c0fb5eab1b98f3b48b275c"
+  }
+}
