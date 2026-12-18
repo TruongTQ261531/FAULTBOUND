@@ -41,3 +41,17 @@ The last two rows isolate coordinate magnitudes for the disagreement policy. Onl
 ABB has 872 paired case-worlds. Truthful adaptive gives 446 correct and zero false, with 3,841 requests. Under 25% simulated missingness there are 407 correct, zero false, 465 abstentions and 995 unavailable replies in 4,001 charged requests. At 10% simulated flips there are 437 correct, **19 false** and 416 abstentions in 3,802 requests. Logical closure does not detect plausible false answers. These are artificial perturbations.
 
 Post-hoc, deleting any one answer and taking the hull across repairs on the original stopped transcript gives 260 correct and zero false, exactly the initial wins. Dropping the decisive last answer typically recovers the undecided predecessor. To avoid this stopping artifact, [continuation](../../src/f04b/continue_guard.py) keeps asking unresolved pairs until the guarded test succeeds, questions run out or budget 10 is spent. It recomputes the current capped interval rather than intersecting past bounds. Coverage rises to 306/872 correct, 2/872 false, 564 abstentions and 5.014 requests on average. Both errors were outside the one-flip promise. No false certificate in the 771 transcripts with at most one error. This extension has its own stopping time and was motivated by a negative result. It does not validate a field error model. See [original guard](../../results/F04_B/guard.csv) and [continued guard](../../results/F04_B/guard_continue.csv).
+
+## Can more computation recover the abstentions?
+
+We reconstructed every clean budget-10 abstention of adaptive and leverage across the main and transplant runs. We checked counts and both saved endpoints, kept the questions fixed and applied the [sign-only check](F04B_THEORY.md) with a ten-vertex limit. This is a post-hoc audit. It leaves the registered curves and query costs unchanged.
+
+| Same transcripts | Adaptive abstentions | Strict wins missed by verifier | Leverage abstentions | Strict wins missed by verifier |
+|---|---:|---:|---:|---:|
+| ABB | 426 | 1 | 420 | 1 |
+| ABB first | 377 | 0 | 381 | 1 |
+| MFCI | 285 | 4 | 293 | 6 |
+| Injected | 5 | 0 | 5 | 0 |
+| Transplant | 249 | 5 | 258 | 7 |
+
+[All 2,699 transcripts](../../results/F04_B/sign_audit.csv) have a conclusive audit. In 2,674 cases both weak signs remain possible, including worlds with ties. The other 25 permit a strict certificate missed by the original endpoint cap. No extra diagnoses were needed for those 25. These are policy runs on overlapping cases, not independent builds. A more expensive final check alone does little to change the observed ordering. A different solver throughout could still change *which pairs are asked*.

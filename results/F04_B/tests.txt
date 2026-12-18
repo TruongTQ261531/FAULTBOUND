@@ -7,7 +7,7 @@ test_tree (test_core.Test.test_tree) ... ok
 test_truthful_policies (test_core.Test.test_truthful_policies) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 6.256s
+Ran 7 tests in 6.285s
 
 OK
 closed-state/coordinate checks, compatible worlds 4082 32894

@@ -3,6 +3,7 @@ from fractions import Fraction as F
 from f04b.core import State, bounds, upper, violated, value, midpoint, winner
 from f04b.tree import Tree, assignments, score
 from f04b.policy import residual
+from f04b.sign_audit import possible
 
 
 def oracle(a, b, D, state):
@@ -34,6 +35,9 @@ class Test(unittest.TestCase):
         l, u, pl, ph, ok = bounds(x, y, D, s.neg)
         p, q, k = oracle(a, b, D, s)
         self.assertEqual((p, q, True), (l, u, ok))
+        for first, second, exists in [(x, y, q >= 0), (y, x, p <= 0)]:
+            self.assertEqual(possible(first, second, s.neg), exists)
+            self.assertIn(possible(first, second, s.neg, 3), (None, exists))
         for w, t in [(pl, l), (ph, u)]:
             self.assertFalse(violated(w, s.neg))
             self.assertEqual(sorted(sum(w, ())), list(range(len(x))))
