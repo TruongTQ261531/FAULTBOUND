@@ -1,0 +1,102 @@
+{
+  "increasing": {
+    "a": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "b": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "first": [
+      0,
+      1
+    ],
+    "same": true,
+    "next": [
+      0,
+      3
+    ],
+    "before": "1/3",
+    "after": "2/5"
+  },
+  "minimax": {
+    "a": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "b": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "optimal_depth": 3,
+    "first": [
+      0,
+      3
+    ],
+    "greedy_first": [
+      0,
+      1
+    ],
+    "best_depth_after_greedy": 4
+  },
+  "split": {
+    "a": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "b": [
+      1,
+      2,
+      3,
+      5
+    ],
+    "optimal_depth": 3,
+    "first": [
+      0,
+      3
+    ],
+    "greedy_first": [
+      0,
+      1
+    ],
+    "best_depth_after_greedy": 4
+  },
+  "adaptive": {
+    "a": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "b": [
+      1,
+      3,
+      2,
+      5
+    ],
+    "optimal_depth": 4,
+    "first": [
+      0,
+      1
+    ],
+    "greedy_first": [
+      0,
+      2
+    ],
+    "best_depth_after_greedy": 5
+  }
+}
+coloring checks 1099
+Verified 5196 intervals, 2382 ABB certificate contractions and 314 ActiveMQ rows
+peak KiB 32420
