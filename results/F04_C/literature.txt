@@ -1,0 +1,42 @@
+"valuated transversal" in:readme 0 []
+"weighted coloring" "vertex cover" in:readme 0 []
+"matching sparsification" in:readme 8 ['neuralmagic/sparsezoo', 'fszatkowski/activation-sparsity-benchmarking', 'PIlotcnc/new', 'qijianpeng/awesome-edge-computing', 'coderonion/awesome-yolo-object-detection', 'enhansome/enhansome-edge-computing']
+"gross substitutes" assignment in:readme 4 ['pqhletko/Free-Agency-Simulations', 'renatoppl/gs-welfare-lean', 'tanayrajbhatt/tropical-econ-papers', 'isaacentebi/mechanism-design-lean']
+"Monge matrices" in:readme 10 ['rbost/SubmatrixQueries', 'Cpp-Gleb/LCS-optimization', 'crossopt/Recursive-LCS', 'andrii2g/smawk-row-minima', 'emmerichmtm/integral-r2-subset-selection', 'mhn1991/Steady-Ant']
+"representative sets" parameterized in:readme 49 ['flame/blis', 'BGSU-RNA/JAR3D', 'tangle-solve/problem-8303d580-61a6-4f38-bae0-0b5f986c4c4c', 'tangle-solve/problem-36168499-bd1a-4b48-81d3-3c6ae5ddfbbc', 'wawszczakd/ALGPAR-assignments', 'errory230/CV_LifeSciences']
+"coalition structure generation" graph in:readme 20 ['supreethmv/BILP-Q', 'doujiang-zheng/Awesome-Graph-Learning-Papers-List', 'supreethmv/GCS-Q', 'supreethmv/Quantum-Asset-Clustering', 'supreethmv/LEO-satellites-coalition', 'Q-brain/awesome-QAI-Papers-QGraph']
+"weighted coloring" exact in:readme 5 ['Rhyd-Lewis/GCol', 'darbybailey/selective-forgetting-certificates', 'SpaceCodelab/Graph-visualizer', '10anshika/EarningsEcho', 'Suraj12361236/stadium-ops']
+"fault mapping" "prioritization" in:readme 6 ['haragam22/drivegpt', 'thamadhi/solar-panel-fault-mapping', 'AbiramiiK/kone-ai-fault-assistant', 'SRP-GEEK/AI_Based_Maintenance_System', 'SimplyAISolution/FirmwareForensics', 'bandaru6/inferbench']
+"multi-fault" "duration" testing in:readme 110 ['labsticc-arcad/LiteInjector', 'UTK-ASL/Dataset_digital_twin_predictive_maintenance', 'rocky-2904/TrackSense', 'JaskRendix/pyarinc429', 'Kazim71/Intelligent_Motorcycle_Fault_Detection-', 'munakoiso/faultstorm']
+"assignment valuation" in:readme 14 ['romaniaakram/Auto-assignment-valuation-system-', 'jayant241601/Netflix-Financial-Valuation-Model', 'jackpendley/fantasy-copilot', 'zafaranisha/odoo17-office-asset-management', 'raialiwafa-debug/BEL-Warehouse', 'MuhamadRifansyah/stockflow']
+"partial identification" "ranking" in:readme 75 ['yzhao062/pyod', 'Jiyuan-Tan/CausalSmith', 'haruki00430/ndb-known-censoring-dental-oral', 'p-shekhar/support-aware-offline-policy-learning', 'tangle-solve/problem-9338a347-ba01-408d-ae7c-438d29d0df04', 'azminewasi/Awesome-Graph-Research-NeurIPS2024']
+"subset convolution" "partition" in:readme 25 ['indy256/codelibrary', 'sgtlaugh/algovault', 'Ahmad-Faraj/CP-Template', 'unimi-swerc/notebook', 'drken1215/algorithm', 'WSU-CptS-581-2025/codelibrary-clone']
+"matching" "deletion of rows" in:readme 29 ['processedbeets/simple-grid', 'Skill-Shikshya/Data-Science-and-ML-Batch-05', 'sameer481/DAY11-MYSQL', 'sslarch/tfqar', 'tarikadnan98/app-scripts', 'Pandiyarajk/nominal_excel']
+dagstuhl https://drops.dagstuhl.de/ <urlopen error Tunnel connection failed: 403 Forbidden>
+sem https://api.semanticscholar.org/graph/v1/paper/search?query=matching%20sparsification <urlopen error Tunnel connection failed: 403 Forbidden>
+crossref https://api.crossref.org/works?query=Monge%20assignment <urlopen error Tunnel connection failed: 403 Forbidden>
+arxiv https://arxiv.org/abs/1304.4629 <urlopen error Tunnel connection failed: 403 Forbidden>
+openalex https://api.openalex.org/works?search=matching%20sparsification <urlopen error Tunnel connection failed: 403 Forbidden>
+dblp https://dblp.org/search/publ/api?q=weighted%20coloring&format=json <urlopen error Tunnel connection failed: 403 Forbidden>
+arxivpdf https://arxiv.org/pdf/1304.4629 <urlopen error Tunnel connection failed: 403 Forbidden>
+biblio https://www.cs.cmu.edu/~avrim/451f13/lectures/lect1009.pdf <urlopen error Tunnel connection failed: 403 Forbidden>
+smawk-row-minima https://raw.githubusercontent.com/andrii2g/smawk-row-minima/2d610f63642f7c8aeb97c6f56cd5f029c70e5001/README.md 7384 15430a00b16b11f0ed5803902f681c988b5e85e5a5d014a6ee44bc1ef05e6501
+tropical-econ-papers https://raw.githubusercontent.com/tanayrajbhatt/tropical-econ-papers/6317ce6368de9fbf5e9df6378a3e75a7c1cbefa4/README.md 9757 77bf04f82177bdacae533c798a6d5a6ce6136b9580a00da8a42a8441ae5ea7f5
+gs-welfare-lean https://raw.githubusercontent.com/renatoppl/gs-welfare-lean/71dfe72e567177f9076b2bd98c93b20df8ecfff9/README.md 37700 6eb70c6dc04f3cbd119dd59802f67d2aa150f88e074ebd963f01357fb2eb2e28
+pypi https://pypi.org/pypi/ortools/json 325399 4883d96571611becba44325a0c530bfe4de1098513902185ede8feadc243cfe2
+SubmatrixQueries https://raw.githubusercontent.com/rbost/SubmatrixQueries/378c27e78d4e7f86e2d3b3b62111fe1a135848a0/README.md 233 8bae529808cf468610d7298c06a373827f0598b9edf06218c1d0595154c7a028
+BILP-Q https://raw.githubusercontent.com/supreethmv/BILP-Q/03cbf81bbdcf65ebe6d400cc3ca5fd2a77a2adb5/README.md 8207 7e8d171604cc611fff89e08724481983b8805c8b11ee4a963552155be8cfcee2
+tropical https://api.github.com/repos/tanayrajbhatt/tropical-econ-papers/git/trees/HEAD?recursive=1 6160 6180681c52c35d189bedbccddbf5c5f24cc1b3c9c1d3a6bd4448b85f38cd9cc5
+GCol https://raw.githubusercontent.com/Rhyd-Lewis/GCol/6a0cf3cebd444a37d3de114dbdc3ed058971c1d2/docs/info.rst 3799 862bfb9a6f711b6ae0fc67d466c9aa9b62cfeff6be5868f63127e0c1320e27e1
+algorithms https://raw.githubusercontent.com/jeffgerickson/algorithms/9d4f235ac54e094594e7db6332e20489ba8e830b/Chapters/11-maxflowapps.pdf 1952510 195a9649f1a23fde9ef2ef3be4199303b960551592bfb8211d86cdd19432ac89
+cp-algorithms https://raw.githubusercontent.com/cp-algorithms/cp-algorithms/00b7b3fa52cb701bb03fdd29aeee89e19139d55a/src/graph/hungarian-algorithm.md 28359 a2c2d1ecfb013158136692ff8e657a4084d65c9de8f24d07da2cbc2ef864471a
+WVCP HTTP Error 404: Not Found
+GCS-Q https://raw.githubusercontent.com/supreethmv/GCS-Q/48598f5139016e1034bd5603d3eb0624e60a2570/README.md 6701 af3b34fbf68d4acfe68fce2e95bb07e3e87c1b7a37cbb0a168093925c25e1427
+LRTS https://raw.githubusercontent.com/lrtsuser/LRTS/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/README.md 10313 e1ed716d7df00a4c3cec65042f0103e8baf6a94b2bd6164f69503a6b4d10e09b
+Rahwan https://raw.githubusercontent.com/trahwan/ODP-IP_and_InclusionExclusion/deff28275f417ff5ff1b3b22384c2448b4842c4b/README.md 3470 b7cb8864e06990bf35fe37cd7c2164f20da86035a19300dd95fee4e4bb3d5e88
+envelopes https://raw.githubusercontent.com/renatoppl/gs-welfare-lean/71dfe72e567177f9076b2bd98c93b20df8ecfff9/GrossSubstitutesWelfare/Welfare/EnvelopesAndBenchmarks.lean 109939 0674916f14037f771ac0a3e8603a4d6c17e24122e4d5d29a416521fa2e0edf9d
+kactl https://raw.githubusercontent.com/kth-competitive-programming/kactl/a699a7a26a2e61d0fdac07fc3f062c7661420009/content/graph/WeightedMatching.h 1411 accb4c57c909e1f1a070aeab89f7b1409a691dfa5a0f2473de6c3ad796f49a35
+jeffDP HTTP Error 404: Not Found
+discrete https://raw.githubusercontent.com/renatoppl/gs-welfare-lean/71dfe72e567177f9076b2bd98c93b20df8ecfff9/GrossSubstitutesWelfare/Defs.lean 46621 cc127944a844b5610c698787f14345403e5a69f8a91aed1a534490f6acbcd22f
+W https://raw.githubusercontent.com/Cyril-Grelier/gc_wvcp_adaptive_mcts/91bd3de2eccb6b383fb1442d1e7e8525d4662f7d/src/representation/Solution.cpp 15906 7322401b8abd6ec6dc5b4c9e68a839fb7f607dc065a832834aa8164c818db091
+dp.pdf https://raw.githubusercontent.com/jeffgerickson/algorithms/9d4f235ac54e094594e7db6332e20489ba8e830b/Chapters/03-dynprog.pdf 1968903 d6cde639507e1f3b6de3e1eb7069fdad71e279b87dd1b31ed6fc7a9cfcd6797c

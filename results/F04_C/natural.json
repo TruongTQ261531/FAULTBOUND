@@ -1,0 +1,79 @@
+[
+  {
+    "repo": "soarsmu/BugsInPy",
+    "commit": "11c5f1eea954a42132cfd06bf257766a7963e0fd",
+    "paths": 2375,
+    "truncated": false,
+    "timing_matches": [],
+    "examples": [
+      ".gitignore",
+      "Dockerfile",
+      "README.md",
+      "framework/bin/bugsinpy-checkout",
+      "framework/bin/bugsinpy-compile"
+    ],
+    "bug_metadata": 501
+  },
+  {
+    "repo": "coinse/Defects4J-multifault",
+    "commit": "1c7e7b1615eb5ed4b2b20a43173bdc3c8caa05a1",
+    "paths": 1184,
+    "truncated": false,
+    "timing_matches": [],
+    "examples": [
+      "LICENSE",
+      "README.md",
+      "analysis.ipynb",
+      "create_dataset.py",
+      "docker/Dockerfile"
+    ],
+    "bug_metadata": 0
+  },
+  {
+    "repo": "rjust/defects4j",
+    "commit": "8c16da8230843cdc918eaf4ddb449637f02b83c6",
+    "paths": 10125,
+    "truncated": false,
+    "timing_matches": [],
+    "examples": [
+      ".github/workflows/ci.yml",
+      ".gitignore",
+      "Dockerfile",
+      "README.md",
+      "cpanfile"
+    ],
+    "bug_metadata": 0
+  },
+  {
+    "repo": "cpg-fault-localisation/d4j_multi_sfl",
+    "commit": "1fbbd864811f9fcbfa319b6b9b01461b7722faca",
+    "paths": 302,
+    "truncated": false,
+    "timing_matches": [
+      "time/flitsr_lauc_time.csv"
+    ],
+    "examples": [
+      "chart/chart_10.tar.bz2",
+      "chart/chart_11.tar.bz2",
+      "chart/chart_12.tar.bz2",
+      "chart/chart_13.tar.bz2",
+      "chart/chart_14.tar.bz2"
+    ],
+    "bug_metadata": 0
+  },
+  {
+    "repo": "LiorBroideBGU/MFCI-Bench",
+    "commit": "9dced3597dfecd64b992c68791bb3b695e442eb7",
+    "paths": 40,
+    "truncated": false,
+    "timing_matches": [],
+    "examples": [
+      ".gitignore",
+      "CITATION.bib",
+      "CITATION.cff",
+      "DATA_LICENSES.md",
+      "LICENSE"
+    ],
+    "bug_metadata": 0
+  }
+]

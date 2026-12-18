@@ -1,0 +1,1551 @@
+cell,case,n,r,task,algorithm,status,ns,output,bytes,prep,matrix,selection,dp,reconstruction,retained
+path-8-7,0,8,7,threshold,B,exact,596272,360003,22144,,,,,,
+path-8-7,0,8,7,threshold,monge,exact,267445,360003,25820,96476,6189,2334,127974,12208,1
+path-8-7,0,8,7,threshold,heap,exact,225791,360003,25820,77557,4036,821,118730,8693,1
+path-8-7,0,8,7,threshold,sweep,exact,245712,360003,26324,78258,1512,9415,131809,9134,1
+path-8-7,0,8,7,threshold,sort,exact,225591,360003,25820,76476,3956,731,120111,8453,1
+path-8-7,0,8,7,interval,sort,exact,938410,"(Fraction(-6903, 50000), Fraction(59751, 250000))",17516,,,,,,
+path-8-7,0,8,7,interval,heap,exact,941494,"(Fraction(-6903, 50000), Fraction(59751, 250000))",17516,,,,,,
+path-8-7,0,8,7,interval,monge,exact,948505,"(Fraction(-6903, 50000), Fraction(59751, 250000))",17516,,,,,,
+path-8-7,0,8,7,interval,sweep,exact,916767,"(Fraction(-6903, 50000), Fraction(59751, 250000))",18284,,,,,,
+path-8-7,0,8,7,interval,B,exact,1507000,"(Fraction(-6903, 50000), Fraction(59751, 250000))",34004,,,,,,
+path-8-7,1,8,7,threshold,sort,exact,289117,254924,27508,90798,4728,2073,156987,9765,1
+path-8-7,1,8,7,threshold,sweep,exact,243018,254924,28012,77156,1603,9854,128405,8122,1
+path-8-7,1,8,7,threshold,heap,exact,407006,254924,27508,100492,4376,892,191259,70807,1
+path-8-7,1,8,7,threshold,B,exact,501068,254924,22144,,,,,,
+path-8-7,1,8,7,threshold,monge,exact,253624,254924,27508,79681,4256,872,143136,8373,1
+path-8-7,1,8,7,interval,sweep,exact,835293,"(Fraction(-114557, 400000), Fraction(21507, 100000))",,,,,,,
+path-8-7,1,8,7,interval,monge,exact,703194,"(Fraction(-114557, 400000), Fraction(21507, 100000))",,,,,,,
+path-8-7,1,8,7,interval,sort,exact,709763,"(Fraction(-114557, 400000), Fraction(21507, 100000))",,,,,,,
+path-8-7,1,8,7,interval,heap,exact,703143,"(Fraction(-114557, 400000), Fraction(21507, 100000))",,,,,,,
+path-8-7,1,8,7,interval,B,exact,1062638,"(Fraction(-114557, 400000), Fraction(21507, 100000))",,,,,,,
+path-8-7,2,8,7,threshold,monge,exact,267024,350362,27764,79631,3816,741,124208,8303,1
+path-8-7,2,8,7,threshold,B,exact,478574,350362,22152,,,,,,
+path-8-7,2,8,7,threshold,sort,exact,263989,350362,27764,104799,4417,1031,126512,9374,1
+path-8-7,2,8,7,threshold,sweep,exact,378323,350362,28268,75694,1312,7211,266593,10736,1
+path-8-7,2,8,7,threshold,heap,exact,236678,350362,27764,77858,4266,901,128034,8723,1
+path-8-7,2,8,7,interval,monge,exact,487898,"(Fraction(-54161, 200000), Fraction(14291, 50000))",,,,,,,
+path-8-7,2,8,7,interval,heap,exact,390621,"(Fraction(-54161, 200000), Fraction(14291, 50000))",,,,,,,
+path-8-7,2,8,7,interval,sort,exact,384932,"(Fraction(-54161, 200000), Fraction(14291, 50000))",,,,,,,
+path-8-7,2,8,7,interval,sweep,exact,376489,"(Fraction(-54161, 200000), Fraction(14291, 50000))",,,,,,,
+path-8-7,2,8,7,interval,B,exact,573107,"(Fraction(-54161, 200000), Fraction(14291, 50000))",,,,,,,
+path-8-7,3,8,7,threshold,monge,exact,232632,465202,28532,74823,3615,691,128885,8463,1
+path-8-7,3,8,7,threshold,heap,exact,265752,465202,28532,77016,4167,1051,156717,9385,1
+path-8-7,3,8,7,threshold,B,exact,642171,465202,22152,,,,,,
+path-8-7,3,8,7,threshold,sweep,exact,256378,465202,29036,83326,1532,9915,133662,9134,1
+path-8-7,3,8,7,threshold,sort,exact,236718,465202,28532,75815,4216,1372,130007,8303,1
+path-8-7,3,8,7,interval,sweep,exact,323930,"(Fraction(-44961, 200000), Fraction(155069, 500000))",,,,,,,
+path-8-7,3,8,7,interval,monge,exact,237038,"(Fraction(-44961, 200000), Fraction(155069, 500000))",,,,,,,
+path-8-7,3,8,7,interval,sort,exact,215005,"(Fraction(-44961, 200000), Fraction(155069, 500000))",,,,,,,
+path-8-7,3,8,7,interval,heap,exact,213833,"(Fraction(-44961, 200000), Fraction(155069, 500000))",,,,,,,
+path-8-7,3,8,7,interval,B,exact,298682,"(Fraction(-44961, 200000), Fraction(155069, 500000))",,,,,,,
+path-8-7,4,8,7,threshold,monge,exact,211430,120147,24916,76025,3645,601,109917,6359,1
+path-8-7,4,8,7,threshold,B,exact,476761,120147,22216,,,,,,
+path-8-7,4,8,7,threshold,sort,exact,226233,120147,24916,82054,4356,922,114353,7451,1
+path-8-7,4,8,7,threshold,sweep,exact,222076,120147,25420,75974,1492,6891,113992,7201,1
+path-8-7,4,8,7,threshold,heap,exact,271891,120147,24916,130477,4267,991,113963,7231,1
+path-8-7,4,8,7,interval,sort,exact,690494,"(Fraction(-51587, 300000), Fraction(16653, 100000))",,,,,,,
+path-8-7,4,8,7,interval,heap,exact,599617,"(Fraction(-51587, 300000), Fraction(16653, 100000))",,,,,,,
+path-8-7,4,8,7,interval,sweep,exact,580778,"(Fraction(-51587, 300000), Fraction(16653, 100000))",,,,,,,
+path-8-7,4,8,7,interval,B,exact,923587,"(Fraction(-51587, 300000), Fraction(16653, 100000))",,,,,,,
+path-8-7,4,8,7,interval,monge,exact,600429,"(Fraction(-51587, 300000), Fraction(16653, 100000))",,,,,,,
+path-8-7,5,8,7,threshold,monge,exact,319513,87429,25876,118810,4927,761,166202,8643,1
+path-8-7,5,8,7,threshold,heap,exact,344902,87429,25876,115014,5118,1142,192551,10075,1
+path-8-7,5,8,7,threshold,sort,exact,368017,87429,25876,138640,5558,1693,190238,9995,1
+path-8-7,5,8,7,threshold,B,exact,765568,87429,22216,,,,,,
+path-8-7,5,8,7,threshold,sweep,exact,351471,87429,26380,123707,1783,13060,177979,9865,1
+path-8-7,5,8,7,interval,heap,exact,446987,"(Fraction(-40483, 125000), Fraction(3643, 37500))",,,,,,,
+path-8-7,5,8,7,interval,monge,exact,384392,"(Fraction(-40483, 125000), Fraction(3643, 37500))",,,,,,,
+path-8-7,5,8,7,interval,sweep,exact,371282,"(Fraction(-40483, 125000), Fraction(3643, 37500))",,,,,,,
+path-8-7,5,8,7,interval,B,exact,705467,"(Fraction(-40483, 125000), Fraction(3643, 37500))",,,,,,,
+path-8-7,5,8,7,interval,sort,exact,378763,"(Fraction(-40483, 125000), Fraction(3643, 37500))",,,,,,,
+path-8-7,6,8,7,threshold,sort,exact,337270,251916,25180,133011,4888,751,165590,12599,1
+path-8-7,6,8,7,threshold,monge,exact,347175,251916,25180,110186,5108,981,196778,12840,1
+path-8-7,6,8,7,threshold,sweep,exact,324691,251916,25684,109916,1752,9184,171410,11958,1
+path-8-7,6,8,7,threshold,B,exact,781212,251916,22144,,,,,,
+path-8-7,6,8,7,threshold,heap,exact,355738,251916,25180,114894,5959,1943,195595,13481,1
+path-8-7,6,8,7,interval,monge,exact,834843,"(Fraction(-28429, 80000), Fraction(76977, 400000))",,,,,,,
+path-8-7,6,8,7,interval,heap,exact,773390,"(Fraction(-28429, 80000), Fraction(76977, 400000))",,,,,,,
+path-8-7,6,8,7,interval,sort,exact,762934,"(Fraction(-28429, 80000), Fraction(76977, 400000))",,,,,,,
+path-8-7,6,8,7,interval,sweep,exact,800250,"(Fraction(-28429, 80000), Fraction(76977, 400000))",,,,,,,
+path-8-7,6,8,7,interval,B,exact,1330723,"(Fraction(-28429, 80000), Fraction(76977, 400000))",,,,,,,
+path-8-7,7,8,7,threshold,sort,exact,348627,369866,25460,139792,5318,1021,169026,10486,1
+path-8-7,7,8,7,threshold,sweep,exact,323590,369866,25964,110216,1913,8433,170688,10366,1
+path-8-7,7,8,7,threshold,B,exact,777926,369866,22224,,,,,,
+path-8-7,7,8,7,threshold,heap,exact,352043,369866,25460,115946,5689,1322,194394,11998,1
+path-8-7,7,8,7,threshold,monge,exact,320324,369866,25460,111018,5207,1172,171209,9685,1
+path-8-7,7,8,7,interval,sweep,exact,364772,"(Fraction(-95339, 600000), Fraction(12329, 40000))",,,,,,,
+path-8-7,7,8,7,interval,monge,exact,282537,"(Fraction(-95339, 600000), Fraction(12329, 40000))",,,,,,,
+path-8-7,7,8,7,interval,heap,exact,288056,"(Fraction(-95339, 600000), Fraction(12329, 40000))",,,,,,,
+path-8-7,7,8,7,interval,sort,exact,303078,"(Fraction(-95339, 600000), Fraction(12329, 40000))",,,,,,,
+path-8-7,7,8,7,interval,B,exact,376330,"(Fraction(-95339, 600000), Fraction(12329, 40000))",,,,,,,
+path-8-7,8,8,7,threshold,B,exact,778668,297262,22232,,,,,,
+path-8-7,8,8,7,threshold,monge,exact,333364,297262,25940,117297,6250,1152,170087,13781,1
+path-8-7,8,8,7,threshold,sweep,exact,333124,297262,26444,110798,1943,11788,173031,12319,1
+path-8-7,8,8,7,threshold,heap,exact,347977,297262,25940,110868,5429,2063,194083,12970,1
+path-8-7,8,8,7,threshold,sort,exact,315457,297262,25940,108875,5248,1442,166983,11367,1
+path-8-7,8,8,7,interval,monge,exact,520046,"(Fraction(-17297, 50000), Fraction(86309, 300000))",,,,,,,
+path-8-7,8,8,7,interval,B,exact,423640,"(Fraction(-17297, 50000), Fraction(86309, 300000))",,,,,,,
+path-8-7,8,8,7,interval,sweep,exact,305312,"(Fraction(-17297, 50000), Fraction(86309, 300000))",,,,,,,
+path-8-7,8,8,7,interval,heap,exact,286383,"(Fraction(-17297, 50000), Fraction(86309, 300000))",,,,,,,
+path-8-7,8,8,7,interval,sort,exact,301707,"(Fraction(-17297, 50000), Fraction(86309, 300000))",,,,,,,
+path-8-7,9,8,7,threshold,sweep,exact,485965,387549,25556,74172,932,4717,365382,23316,1
+path-8-7,9,8,7,threshold,monge,exact,293664,387549,25052,77337,4316,1302,117678,73762,1
+path-8-7,9,8,7,threshold,B,exact,518183,387549,22112,,,,,,
+path-8-7,9,8,7,threshold,sort,exact,424312,387549,25052,170168,4277,1221,214675,11498,1
+path-8-7,9,8,7,threshold,heap,exact,218991,387549,25052,77067,4027,871,110898,9264,1
+path-8-7,9,8,7,interval,sort,exact,372123,"(Fraction(8389, 500000), Fraction(26891, 75000))",,,,,,,
+path-8-7,9,8,7,interval,sweep,exact,575351,"(Fraction(8389, 500000), Fraction(26891, 75000))",,,,,,,
+path-8-7,9,8,7,interval,monge,exact,427036,"(Fraction(8389, 500000), Fraction(26891, 75000))",,,,,,,
+path-8-7,9,8,7,interval,B,exact,457452,"(Fraction(8389, 500000), Fraction(26891, 75000))",,,,,,,
+path-8-7,9,8,7,interval,heap,exact,334125,"(Fraction(8389, 500000), Fraction(26891, 75000))",,,,,,,
+path-8-7,10,8,7,threshold,monge,exact,230599,354458,28340,72570,3656,601,130908,7481,1
+path-8-7,10,8,7,threshold,sweep,exact,245922,354458,28844,77868,1522,7552,130247,8232,1
+path-8-7,10,8,7,threshold,heap,exact,309898,354458,28340,76376,4387,1542,168225,8833,1
+path-8-7,10,8,7,threshold,B,exact,682031,354458,22048,,,,,,
+path-8-7,10,8,7,threshold,sort,exact,244661,354458,28340,81533,4416,982,131279,8573,1
+path-8-7,10,8,7,interval,B,exact,750616,"(Fraction(-89953, 400000), Fraction(58859, 150000))",,,,,,,
+path-8-7,10,8,7,interval,sort,exact,460136,"(Fraction(-89953, 400000), Fraction(58859, 150000))",,,,,,,
+path-8-7,10,8,7,interval,sweep,exact,471443,"(Fraction(-89953, 400000), Fraction(58859, 150000))",,,,,,,
+path-8-7,10,8,7,interval,heap,exact,425584,"(Fraction(-89953, 400000), Fraction(58859, 150000))",,,,,,,
+path-8-7,10,8,7,interval,monge,exact,428798,"(Fraction(-89953, 400000), Fraction(58859, 150000))",,,,,,,
+path-24-4,0,24,4,threshold,sort,exact,93932,829770,9228,14662,18839,6169,31828,12409,5
+path-24-4,0,24,4,threshold,heap,exact,130627,829770,9092,17276,16024,41843,32329,12850,5
+path-24-4,0,24,4,threshold,monge,exact,93852,829770,9076,16886,15744,11708,27401,12099,4
+path-24-4,0,24,4,threshold,B,exact,129246,829770,7472,,,,,,
+path-24-4,0,24,4,threshold,sweep,exact,95925,829770,6932,19549,5518,15985,30966,12670,4
+path-24-4,0,24,4,interval,B,exact,789374,"(Fraction(-254817, 500000), Fraction(62917, 200000))",14276,,,,,,
+path-24-4,0,24,4,interval,sweep,exact,683424,"(Fraction(-254817, 500000), Fraction(62917, 200000))",8332,,,,,,
+path-24-4,0,24,4,interval,monge,exact,722863,"(Fraction(-254817, 500000), Fraction(62917, 200000))",10476,,,,,,
+path-24-4,0,24,4,interval,heap,exact,666047,"(Fraction(-254817, 500000), Fraction(62917, 200000))",10492,,,,,,
+path-24-4,0,24,4,interval,sort,exact,910368,"(Fraction(-254817, 500000), Fraction(62917, 200000))",10492,,,,,,
+path-24-4,1,24,4,threshold,sweep,exact,115725,906212,7228,18258,5328,21653,25839,13560,4
+path-24-4,1,24,4,threshold,B,exact,116626,906212,7328,,,,,,
+path-24-4,1,24,4,threshold,monge,exact,101814,906212,9372,19319,17006,13650,26000,13991,4
+path-24-4,1,24,4,threshold,sort,exact,110548,906212,9132,31808,16425,7551,31097,12980,6
+path-24-4,1,24,4,threshold,heap,exact,166943,906212,9132,21052,74492,15073,31768,14112,6
+path-24-4,1,24,4,interval,sort,exact,539076,"(Fraction(-7169, 20000), Fraction(14767, 50000))",,,,,,,
+path-24-4,1,24,4,interval,monge,exact,605506,"(Fraction(-7169, 20000), Fraction(14767, 50000))",,,,,,,
+path-24-4,1,24,4,interval,B,exact,675833,"(Fraction(-7169, 20000), Fraction(14767, 50000))",,,,,,,
+path-24-4,1,24,4,interval,heap,exact,520077,"(Fraction(-7169, 20000), Fraction(14767, 50000))",,,,,,,
+path-24-4,1,24,4,interval,sweep,exact,477332,"(Fraction(-7169, 20000), Fraction(14767, 50000))",,,,,,,
+path-24-4,2,24,4,threshold,sweep,exact,86751,1076534,7340,16706,5198,13000,27532,12679,4
+path-24-4,2,24,4,threshold,monge,exact,96295,1076534,9484,17406,16274,12329,27452,12138,4
+path-24-4,2,24,4,threshold,heap,exact,101864,1076534,9484,19800,17307,12989,28003,12629,4
+path-24-4,2,24,4,threshold,sort,exact,84938,1076534,9484,16094,15524,5889,26450,11758,4
+path-24-4,2,24,4,threshold,B,exact,144468,1076534,6832,,,,,,
+path-24-4,2,24,4,interval,sort,exact,528800,"(Fraction(-65321, 120000), Fraction(276343, 700000))",,,,,,,
+path-24-4,2,24,4,interval,B,exact,653829,"(Fraction(-65321, 120000), Fraction(276343, 700000))",,,,,,,
+path-24-4,2,24,4,interval,monge,exact,515480,"(Fraction(-65321, 120000), Fraction(276343, 700000))",,,,,,,
+path-24-4,2,24,4,interval,heap,exact,518685,"(Fraction(-65321, 120000), Fraction(276343, 700000))",,,,,,,
+path-24-4,2,24,4,interval,sweep,exact,464052,"(Fraction(-65321, 120000), Fraction(276343, 700000))",,,,,,,
+path-24-4,3,24,4,threshold,heap,exact,110978,567466,9396,13721,15494,11567,33290,26270,6
+path-24-4,3,24,4,threshold,sort,exact,93110,567466,9396,15253,15884,6529,31738,14202,6
+path-24-4,3,24,4,threshold,B,exact,105951,567466,7352,,,,,,
+path-24-4,3,24,4,threshold,monge,exact,92420,567466,9380,16676,16215,11837,26350,11858,4
+path-24-4,3,24,4,threshold,sweep,exact,88514,567466,7236,18799,5629,15784,26279,11598,4
+path-24-4,3,24,4,interval,sweep,exact,378793,"(Fraction(-21019, 37500), Fraction(2433, 12500))",,,,,,,
+path-24-4,3,24,4,interval,sort,exact,342918,"(Fraction(-21019, 37500), Fraction(2433, 12500))",,,,,,,
+path-24-4,3,24,4,interval,monge,exact,345333,"(Fraction(-21019, 37500), Fraction(2433, 12500))",,,,,,,
+path-24-4,3,24,4,interval,B,exact,493887,"(Fraction(-21019, 37500), Fraction(2433, 12500))",,,,,,,
+path-24-4,3,24,4,interval,heap,exact,382619,"(Fraction(-21019, 37500), Fraction(2433, 12500))",,,,,,,
+path-24-4,4,24,4,threshold,sort,exact,93491,652162,9332,15374,15834,6109,33120,12158,6
+path-24-4,4,24,4,threshold,B,exact,114454,652162,7184,,,,,,
+path-24-4,4,24,4,threshold,heap,exact,104648,652162,9332,17777,16235,11297,32930,15723,6
+path-24-4,4,24,4,threshold,sweep,exact,81763,652162,7172,15053,5198,15213,25369,11587,4
+path-24-4,4,24,4,threshold,monge,exact,86421,652162,9316,14542,15564,11968,24507,11227,4
+path-24-4,4,24,4,interval,heap,exact,480997,"(Fraction(-105473, 250000), Fraction(633, 2500))",,,,,,,
+path-24-4,4,24,4,interval,sort,exact,384071,"(Fraction(-105473, 250000), Fraction(633, 2500))",,,,,,,
+path-24-4,4,24,4,interval,monge,exact,401397,"(Fraction(-105473, 250000), Fraction(633, 2500))",,,,,,,
+path-24-4,4,24,4,interval,sweep,exact,363880,"(Fraction(-105473, 250000), Fraction(633, 2500))",,,,,,,
+path-24-4,4,24,4,interval,B,exact,457672,"(Fraction(-105473, 250000), Fraction(633, 2500))",,,,,,,
+path-24-4,5,24,4,threshold,sweep,exact,82495,1247819,7204,15814,5208,12920,26710,11968,4
+path-24-4,5,24,4,threshold,monge,exact,99160,1247819,9348,19890,16896,12048,26230,12639,4
+path-24-4,5,24,4,threshold,sort,exact,93842,1247819,9364,15353,15724,7351,33882,12178,6
+path-24-4,5,24,4,threshold,heap,exact,112861,1247819,9364,15604,29295,12859,33972,12178,6
+path-24-4,5,24,4,threshold,B,exact,120242,1247819,7320,,,,,,
+path-24-4,5,24,4,interval,monge,exact,537233,"(Fraction(-110381, 300000), Fraction(3473, 7500))",,,,,,,
+path-24-4,5,24,4,interval,heap,exact,432024,"(Fraction(-110381, 300000), Fraction(3473, 7500))",,,,,,,
+path-24-4,5,24,4,interval,B,exact,575591,"(Fraction(-110381, 300000), Fraction(3473, 7500))",,,,,,,
+path-24-4,5,24,4,interval,sort,exact,421097,"(Fraction(-110381, 300000), Fraction(3473, 7500))",,,,,,,
+path-24-4,5,24,4,interval,sweep,exact,416450,"(Fraction(-110381, 300000), Fraction(3473, 7500))",,,,,,,
+path-24-4,6,24,4,threshold,B,exact,100181,936657,7088,,,,,,
+path-24-4,6,24,4,threshold,monge,exact,93351,936657,9148,17396,15704,11197,27131,11347,4
+path-24-4,6,24,4,threshold,sort,exact,85659,936657,9164,14973,15714,6870,28594,10746,5
+path-24-4,6,24,4,threshold,heap,exact,91288,936657,9164,14412,15022,13310,28884,10816,5
+path-24-4,6,24,4,threshold,sweep,exact,76445,936657,7004,13820,4637,15634,24136,10045,4
+path-24-4,6,24,4,interval,sort,exact,528930,"(Fraction(-350201, 800000), Fraction(6351, 15625))",,,,,,,
+path-24-4,6,24,4,interval,monge,exact,497863,"(Fraction(-350201, 800000), Fraction(6351, 15625))",,,,,,,
+path-24-4,6,24,4,interval,heap,exact,627549,"(Fraction(-350201, 800000), Fraction(6351, 15625))",,,,,,,
+path-24-4,6,24,4,interval,sweep,exact,620088,"(Fraction(-350201, 800000), Fraction(6351, 15625))",,,,,,,
+path-24-4,6,24,4,interval,B,exact,801222,"(Fraction(-350201, 800000), Fraction(6351, 15625))",,,,,,,
+path-24-4,7,24,4,threshold,monge,exact,222616,1196126,9484,18558,16254,12159,146651,17597,4
+path-24-4,7,24,4,threshold,sweep,exact,89035,1196126,7340,17717,5348,15353,25819,14081,4
+path-24-4,7,24,4,threshold,sort,exact,102905,1196126,9500,18698,16815,7622,33691,14281,6
+path-24-4,7,24,4,threshold,heap,exact,104067,1196126,9500,17376,15833,13932,33070,13790,6
+path-24-4,7,24,4,threshold,B,exact,113722,1196126,7392,,,,,,
+path-24-4,7,24,4,interval,B,exact,403270,"(Fraction(-101107, 250000), Fraction(42389, 120000))",,,,,,,
+path-24-4,7,24,4,interval,heap,exact,312212,"(Fraction(-101107, 250000), Fraction(42389, 120000))",,,,,,,
+path-24-4,7,24,4,interval,sort,exact,252973,"(Fraction(-101107, 250000), Fraction(42389, 120000))",,,,,,,
+path-24-4,7,24,4,interval,monge,exact,324631,"(Fraction(-101107, 250000), Fraction(42389, 120000))",,,,,,,
+path-24-4,7,24,4,interval,sweep,exact,382669,"(Fraction(-101107, 250000), Fraction(42389, 120000))",,,,,,,
+path-24-4,8,24,4,threshold,heap,exact,112259,900016,9412,16875,15603,13691,40902,14652,7
+path-24-4,8,24,4,threshold,B,exact,162445,900016,7184,,,,,,
+path-24-4,8,24,4,threshold,sweep,exact,92621,900016,7236,19500,5008,14942,29735,12750,4
+path-24-4,8,24,4,threshold,monge,exact,96166,900016,9380,15613,16405,13260,28633,12109,4
+path-24-4,8,24,4,threshold,sort,exact,102725,900016,9412,17597,16355,7551,39310,12098,7
+path-24-4,8,24,4,interval,monge,exact,291721,"(Fraction(-69269, 175000), Fraction(7711, 20000))",,,,,,,
+path-24-4,8,24,4,interval,sweep,exact,224320,"(Fraction(-69269, 175000), Fraction(7711, 20000))",,,,,,,
+path-24-4,8,24,4,interval,sort,exact,217128,"(Fraction(-69269, 175000), Fraction(7711, 20000))",,,,,,,
+path-24-4,8,24,4,interval,B,exact,487567,"(Fraction(-69269, 175000), Fraction(7711, 20000))",,,,,,,
+path-24-4,8,24,4,interval,heap,exact,235456,"(Fraction(-69269, 175000), Fraction(7711, 20000))",,,,,,,
+path-24-4,9,24,4,threshold,sweep,exact,88464,1446364,7412,15424,5278,14432,30466,12539,4
+path-24-4,9,24,4,threshold,B,exact,137037,1446364,7384,,,,,,
+path-24-4,9,24,4,threshold,sort,exact,106200,1446364,9572,20010,18167,7381,34342,14031,5
+path-24-4,9,24,4,threshold,monge,exact,92160,1446364,9556,15794,16505,11798,25599,12919,4
+path-24-4,9,24,4,threshold,heap,exact,99871,1446364,9572,17146,16445,13621,30155,12850,5
+path-24-4,9,24,4,interval,sweep,exact,318892,"(Fraction(-233969, 500000), Fraction(45949, 80000))",,,,,,,
+path-24-4,9,24,4,interval,monge,exact,292042,"(Fraction(-233969, 500000), Fraction(45949, 80000))",,,,,,,
+path-24-4,9,24,4,interval,heap,exact,292993,"(Fraction(-233969, 500000), Fraction(45949, 80000))",,,,,,,
+path-24-4,9,24,4,interval,sort,exact,266984,"(Fraction(-233969, 500000), Fraction(45949, 80000))",,,,,,,
+path-24-4,9,24,4,interval,B,exact,717114,"(Fraction(-233969, 500000), Fraction(45949, 80000))",,,,,,,
+path-24-4,10,24,4,threshold,sort,exact,123446,1308467,9492,17446,16204,6390,36846,35594,6
+path-24-4,10,24,4,threshold,sweep,exact,91278,1308467,7332,16235,4797,15053,31227,14372,4
+path-24-4,10,24,4,threshold,monge,exact,88925,1308467,9476,14342,15374,11607,26951,12018,4
+path-24-4,10,24,4,threshold,B,exact,151309,1308467,6992,,,,,,
+path-24-4,10,24,4,threshold,heap,exact,108834,1308467,9492,18458,16535,11207,36946,15243,6
+path-24-4,10,24,4,interval,monge,exact,501388,"(Fraction(-24319, 60000), Fraction(152191, 350000))",,,,,,,
+path-24-4,10,24,4,interval,B,exact,597213,"(Fraction(-24319, 60000), Fraction(152191, 350000))",,,,,,,
+path-24-4,10,24,4,interval,heap,exact,495199,"(Fraction(-24319, 60000), Fraction(152191, 350000))",,,,,,,
+path-24-4,10,24,4,interval,sweep,exact,414487,"(Fraction(-24319, 60000), Fraction(152191, 350000))",,,,,,,
+path-24-4,10,24,4,interval,sort,exact,450962,"(Fraction(-24319, 60000), Fraction(152191, 350000))",,,,,,,
+path-24-7,0,24,7,threshold,heap,exact,800280,964247,32516,77477,20391,20911,652708,12549,10
+path-24-7,0,24,7,threshold,sweep,exact,626708,964247,32460,78438,5398,31278,475909,13120,7
+path-24-7,0,24,7,threshold,B,exact,806600,964247,22504,,,,,,
+path-24-7,0,24,7,threshold,sort,exact,4722944,964247,32516,180603,25088,14712,2237254,730125,10
+path-24-7,0,24,7,threshold,monge,exact,719248,964247,34412,81153,21763,17155,560518,15394,7
+path-24-7,0,24,7,interval,sweep,exact,750325,"(Fraction(-309049, 700000), Fraction(17839, 40000))",11372,,,,,,
+path-24-7,0,24,7,interval,B,exact,1230752,"(Fraction(-309049, 700000), Fraction(17839, 40000))",15064,,,,,,
+path-24-7,0,24,7,interval,sort,exact,776024,"(Fraction(-309049, 700000), Fraction(17839, 40000))",13692,,,,,,
+path-24-7,0,24,7,interval,heap,exact,800921,"(Fraction(-309049, 700000), Fraction(17839, 40000))",13692,,,,,,
+path-24-7,0,24,7,interval,monge,exact,763335,"(Fraction(-309049, 700000), Fraction(17839, 40000))",13684,,,,,,
+path-24-7,1,24,7,threshold,B,exact,744155,1425725,22088,,,,,,
+path-24-7,1,24,7,threshold,heap,exact,834472,1425725,35300,83476,21473,22884,662653,21072,9
+path-24-7,1,24,7,threshold,sweep,exact,1063429,1425725,33324,120592,7692,39059,836706,28012,7
+path-24-7,1,24,7,threshold,monge,exact,1054875,1425725,35276,125119,33831,25279,805238,30446,7
+path-24-7,1,24,7,threshold,sort,exact,1238163,1425725,35300,126672,34903,20681,984790,33861,9
+path-24-7,1,24,7,interval,sweep,exact,1129409,"(Fraction(-20539, 50000), Fraction(122297, 250000))",,,,,,,
+path-24-7,1,24,7,interval,monge,exact,1066834,"(Fraction(-20539, 50000), Fraction(122297, 250000))",,,,,,,
+path-24-7,1,24,7,interval,B,exact,1449022,"(Fraction(-20539, 50000), Fraction(122297, 250000))",,,,,,,
+path-24-7,1,24,7,interval,sort,exact,1133034,"(Fraction(-20539, 50000), Fraction(122297, 250000))",,,,,,,
+path-24-7,1,24,7,interval,heap,exact,1124831,"(Fraction(-20539, 50000), Fraction(122297, 250000))",,,,,,,
+path-24-7,2,24,7,threshold,monge,exact,915405,1457629,32068,122366,34202,18948,686669,26129,7
+path-24-7,2,24,7,threshold,B,exact,1041646,1457629,21744,,,,,,
+path-24-7,2,24,7,threshold,sort,exact,1105832,1457629,32092,130357,34903,19669,861013,27171,9
+path-24-7,2,24,7,threshold,sweep,exact,630744,1457629,30116,88554,6139,31989,466686,15914,7
+path-24-7,2,24,7,threshold,heap,exact,826030,1457629,32092,79460,22454,26500,660980,17336,9
+path-24-7,2,24,7,interval,heap,exact,1738480,"(Fraction(-3841, 9375), Fraction(153931, 300000))",,,,,,,
+path-24-7,2,24,7,interval,sort,exact,1632479,"(Fraction(-3841, 9375), Fraction(153931, 300000))",,,,,,,
+path-24-7,2,24,7,interval,sweep,exact,1274108,"(Fraction(-3841, 9375), Fraction(153931, 300000))",,,,,,,
+path-24-7,2,24,7,interval,monge,exact,2019965,"(Fraction(-3841, 9375), Fraction(153931, 300000))",,,,,,,
+path-24-7,2,24,7,interval,B,exact,2012815,"(Fraction(-3841, 9375), Fraction(153931, 300000))",,,,,,,
+path-24-7,3,24,7,threshold,B,exact,845248,893431,22344,,,,,,
+path-24-7,3,24,7,threshold,monge,exact,672437,893431,34092,78328,21533,15283,522350,14792,7
+path-24-7,3,24,7,threshold,heap,exact,1013132,893431,32796,92881,21702,25609,839430,14462,13
+path-24-7,3,24,7,threshold,sort,exact,1027515,893431,32796,78038,22595,12058,880392,14151,13
+path-24-7,3,24,7,threshold,sweep,exact,637844,893431,32140,75294,4928,31257,494087,13361,7
+path-24-7,3,24,7,interval,heap,exact,2555485,"(Fraction(-292651, 600000), Fraction(1243, 3125))",,,,,,,
+path-24-7,3,24,7,interval,monge,exact,1959744,"(Fraction(-292651, 600000), Fraction(1243, 3125))",,,,,,,
+path-24-7,3,24,7,interval,sort,exact,2365679,"(Fraction(-292651, 600000), Fraction(1243, 3125))",,,,,,,
+path-24-7,3,24,7,interval,sweep,exact,1854385,"(Fraction(-292651, 600000), Fraction(1243, 3125))",,,,,,,
+path-24-7,3,24,7,interval,B,exact,3534106,"(Fraction(-292651, 600000), Fraction(1243, 3125))",,,,,,,
+path-24-7,4,24,7,threshold,monge,exact,639147,1321895,31580,79911,20992,13610,492716,14011,7
+path-24-7,4,24,7,threshold,sort,exact,791867,1321895,31604,84007,21172,11167,640529,14522,10
+path-24-7,4,24,7,threshold,B,exact,620047,1321895,19328,,,,,,
+path-24-7,4,24,7,threshold,heap,exact,843526,1321895,31604,86281,22654,25669,650825,35433,10
+path-24-7,4,24,7,threshold,sweep,exact,647309,1321895,29628,103647,5127,29235,473866,14953,7
+path-24-7,4,24,7,interval,sweep,exact,1441861,"(Fraction(-31847, 100000), Fraction(4429, 10000))",,,,,,,
+path-24-7,4,24,7,interval,monge,exact,1467520,"(Fraction(-31847, 100000), Fraction(4429, 10000))",,,,,,,
+path-24-7,4,24,7,interval,B,exact,1558567,"(Fraction(-31847, 100000), Fraction(4429, 10000))",,,,,,,
+path-24-7,4,24,7,interval,sort,exact,1788335,"(Fraction(-31847, 100000), Fraction(4429, 10000))",,,,,,,
+path-24-7,4,24,7,interval,heap,exact,1891301,"(Fraction(-31847, 100000), Fraction(4429, 10000))",,,,,,,
+path-24-7,5,24,7,threshold,heap,exact,802253,1229908,34124,71768,20111,19820,658055,12749,10
+path-24-7,5,24,7,threshold,B,exact,816455,1229908,19984,,,,,,
+path-24-7,5,24,7,threshold,monge,exact,774642,1229908,34100,190247,22814,18088,502580,14552,7
+path-24-7,5,24,7,threshold,sort,exact,799619,1229908,34124,80141,23205,11478,650594,13671,10
+path-24-7,5,24,7,threshold,sweep,exact,688672,1229908,32148,92209,5008,33320,523241,14022,7
+path-24-7,5,24,7,interval,B,exact,1880855,"(Fraction(-76353, 200000), Fraction(103121, 200000))",,,,,,,
+path-24-7,5,24,7,interval,sweep,exact,1234818,"(Fraction(-76353, 200000), Fraction(103121, 200000))",,,,,,,
+path-24-7,5,24,7,interval,sort,exact,1429693,"(Fraction(-76353, 200000), Fraction(103121, 200000))",,,,,,,
+path-24-7,5,24,7,interval,heap,exact,1456804,"(Fraction(-76353, 200000), Fraction(103121, 200000))",,,,,,,
+path-24-7,5,24,7,interval,monge,exact,1263261,"(Fraction(-76353, 200000), Fraction(103121, 200000))",,,,,,,
+path-24-7,6,24,7,threshold,B,exact,636293,708813,19576,,,,,,
+path-24-7,6,24,7,threshold,monge,exact,617344,708813,31516,83486,21342,13941,466366,13540,7
+path-24-7,6,24,7,threshold,sort,exact,790626,708813,31540,79991,21934,10165,647439,13441,10
+path-24-7,6,24,7,threshold,heap,exact,826770,708813,31540,83006,21833,28043,660809,14292,10
+path-24-7,6,24,7,threshold,sweep,exact,636553,708813,29564,83676,5068,29975,484693,13941,7
+path-24-7,6,24,7,interval,sort,exact,1068346,"(Fraction(-212807, 400000), Fraction(172957, 500000))",,,,,,,
+path-24-7,6,24,7,interval,monge,exact,935125,"(Fraction(-212807, 400000), Fraction(172957, 500000))",,,,,,,
+path-24-7,6,24,7,interval,B,exact,814632,"(Fraction(-212807, 400000), Fraction(172957, 500000))",,,,,,,
+path-24-7,6,24,7,interval,sweep,exact,860822,"(Fraction(-212807, 400000), Fraction(172957, 500000))",,,,,,,
+path-24-7,6,24,7,interval,heap,exact,1101136,"(Fraction(-212807, 400000), Fraction(172957, 500000))",,,,,,,
+path-24-7,7,24,7,threshold,sort,exact,652938,667785,32124,78208,20241,9274,511874,15594,7
+path-24-7,7,24,7,threshold,B,exact,701100,667785,18992,,,,,,
+path-24-7,7,24,7,threshold,monge,exact,682773,667785,32116,83346,22354,15904,529230,13581,7
+path-24-7,7,24,7,threshold,sweep,exact,685126,667785,30164,83026,4637,28242,538986,12609,7
+path-24-7,7,24,7,threshold,heap,exact,699238,667785,32124,83977,21603,28072,533798,13000,7
+path-24-7,7,24,7,interval,sweep,exact,838158,"(Fraction(-434953, 1000000), Fraction(157169, 500000))",,,,,,,
+path-24-7,7,24,7,interval,sort,exact,922636,"(Fraction(-434953, 1000000), Fraction(157169, 500000))",,,,,,,
+path-24-7,7,24,7,interval,B,exact,1436102,"(Fraction(-434953, 1000000), Fraction(157169, 500000))",,,,,,,
+path-24-7,7,24,7,interval,heap,exact,970759,"(Fraction(-434953, 1000000), Fraction(157169, 500000))",,,,,,,
+path-24-7,7,24,7,interval,monge,exact,805969,"(Fraction(-434953, 1000000), Fraction(157169, 500000))",,,,,,,
+path-24-7,8,24,7,threshold,B,exact,601149,1232257,19432,,,,,,
+path-24-7,8,24,7,threshold,sort,exact,723424,1232257,31756,119130,21913,10316,534748,16816,9
+path-24-7,8,24,7,threshold,heap,exact,702312,1232257,31756,91629,21312,24848,529901,16205,9
+path-24-7,8,24,7,threshold,sweep,exact,589051,1232257,29780,78979,5098,28763,441318,15874,7
+path-24-7,8,24,7,threshold,monge,exact,590393,1232257,31732,75474,21162,16966,443771,16125,7
+path-24-7,8,24,7,interval,B,exact,2075149,"(Fraction(-129239, 500000), Fraction(231617, 500000))",,,,,,,
+path-24-7,8,24,7,interval,sort,exact,1788255,"(Fraction(-129239, 500000), Fraction(231617, 500000))",,,,,,,
+path-24-7,8,24,7,interval,sweep,exact,1342701,"(Fraction(-129239, 500000), Fraction(231617, 500000))",,,,,,,
+path-24-7,8,24,7,interval,monge,exact,1402361,"(Fraction(-129239, 500000), Fraction(231617, 500000))",,,,,,,
+path-24-7,8,24,7,interval,heap,exact,1733132,"(Fraction(-129239, 500000), Fraction(231617, 500000))",,,,,,,
+path-24-7,9,24,7,threshold,B,exact,759018,1345683,20112,,,,,,
+path-24-7,9,24,7,threshold,sweep,exact,694531,1345683,32780,79731,4967,22574,547659,16475,7
+path-24-7,9,24,7,threshold,heap,exact,793290,1345683,34756,76966,21593,25158,635161,15593,9
+path-24-7,9,24,7,threshold,monge,exact,787881,1345683,34732,80712,21553,16445,628511,18848,7
+path-24-7,9,24,7,threshold,sort,exact,867753,1345683,34756,138880,22113,12830,655441,16465,9
+path-24-7,9,24,7,interval,monge,exact,966542,"(Fraction(-387399, 800000), Fraction(10809, 25000))",,,,,,,
+path-24-7,9,24,7,interval,sort,exact,1099574,"(Fraction(-387399, 800000), Fraction(10809, 25000))",,,,,,,
+path-24-7,9,24,7,interval,heap,exact,1063729,"(Fraction(-387399, 800000), Fraction(10809, 25000))",,,,,,,
+path-24-7,9,24,7,interval,sweep,exact,812730,"(Fraction(-387399, 800000), Fraction(10809, 25000))",,,,,,,
+path-24-7,9,24,7,interval,B,exact,1257993,"(Fraction(-387399, 800000), Fraction(10809, 25000))",,,,,,,
+path-24-7,10,24,7,threshold,sweep,exact,654120,993021,29812,74833,4898,20761,521108,14172,7
+path-24-7,10,24,7,threshold,sort,exact,925350,993021,31844,82865,21913,11928,774041,15013,12
+path-24-7,10,24,7,threshold,B,exact,866791,993021,20392,,,,,,
+path-24-7,10,24,7,threshold,heap,exact,931929,993021,31844,84548,22805,22244,765608,15483,12
+path-24-7,10,24,7,threshold,monge,exact,662051,993021,31764,81534,22214,16866,506826,14182,7
+path-24-7,10,24,7,interval,sweep,exact,824087,"(Fraction(-3069, 10000), Fraction(210889, 600000))",,,,,,,
+path-24-7,10,24,7,interval,monge,exact,1013753,"(Fraction(-3069, 10000), Fraction(210889, 600000))",,,,,,,
+path-24-7,10,24,7,interval,sort,exact,1083089,"(Fraction(-3069, 10000), Fraction(210889, 600000))",,,,,,,
+path-24-7,10,24,7,interval,heap,exact,1117320,"(Fraction(-3069, 10000), Fraction(210889, 600000))",,,,,,,
+path-24-7,10,24,7,interval,B,exact,1320878,"(Fraction(-3069, 10000), Fraction(210889, 600000))",,,,,,,
+path-160-4,0,160,4,threshold,sweep,exact,223788,6758831,20844,37036,32559,51979,27602,52349,4
+path-160-4,0,160,4,threshold,monge,exact,307706,6758831,45356,32960,110527,61283,25839,52369,4
+path-160-4,0,160,4,threshold,B,exact,283138,6758831,17464,,,,,,
+path-160-4,0,160,4,threshold,heap,exact,290249,6758831,45132,37457,107112,29555,39440,51588,7
+path-160-4,0,160,4,threshold,sort,exact,318202,6758831,45132,36555,103156,65529,37997,50176,7
+path-160-4,0,160,4,interval,monge,exact,2992697,"(Fraction(-874659, 1400000), Fraction(165401, 240000))",44276,,,,,,
+path-160-4,0,160,4,interval,sweep,exact,2451348,"(Fraction(-874659, 1400000), Fraction(165401, 240000))",23392,,,,,,
+path-160-4,0,160,4,interval,heap,exact,2871474,"(Fraction(-874659, 1400000), Fraction(165401, 240000))",44308,,,,,,
+path-160-4,0,160,4,interval,sort,exact,3971437,"(Fraction(-874659, 1400000), Fraction(165401, 240000))",44308,,,,,,
+path-160-4,0,160,4,interval,B,exact,3338981,"(Fraction(-874659, 1400000), Fraction(165401, 240000))",25224,,,,,,
+path-160-4,1,160,4,threshold,sweep,exact,262828,7938291,20964,40601,29654,67633,40892,55383,4
+path-160-4,1,160,4,threshold,monge,exact,308757,7938291,45476,36525,106611,61082,29004,50467,4
+path-160-4,1,160,4,threshold,sort,exact,296328,7938291,45492,37947,104408,39550,36595,51889,6
+path-160-4,1,160,4,threshold,B,exact,316849,7938291,17464,,,,,,
+path-160-4,1,160,4,threshold,heap,exact,324802,7938291,45492,40191,137899,29174,37607,53351,6
+path-160-4,1,160,4,interval,sort,exact,2044522,"(Fraction(-775623, 1100000), Fraction(178693, 260000))",,,,,,,
+path-160-4,1,160,4,interval,B,exact,2068830,"(Fraction(-775623, 1100000), Fraction(178693, 260000))",,,,,,,
+path-160-4,1,160,4,interval,sweep,exact,1781645,"(Fraction(-775623, 1100000), Fraction(178693, 260000))",,,,,,,
+path-160-4,1,160,4,interval,monge,exact,2160377,"(Fraction(-775623, 1100000), Fraction(178693, 260000))",,,,,,,
+path-160-4,1,160,4,interval,heap,exact,2266048,"(Fraction(-775623, 1100000), Fraction(178693, 260000))",,,,,,,
+path-160-4,2,160,4,threshold,monge,exact,436520,7557464,46716,63305,155896,60562,31117,58939,4
+path-160-4,2,160,4,threshold,heap,exact,343610,7557464,46748,37177,126382,31838,47622,57256,8
+path-160-4,2,160,4,threshold,sort,exact,307495,7557464,46748,36144,104288,37186,47081,57197,8
+path-160-4,2,160,4,threshold,B,exact,341847,7557464,17464,,,,,,
+path-160-4,2,160,4,threshold,sweep,exact,246624,7557464,22204,40261,29765,62565,31547,58409,4
+path-160-4,2,160,4,interval,sort,exact,2637119,"(Fraction(-303059, 400000), Fraction(662219, 1000000))",,,,,,,
+path-160-4,2,160,4,interval,sweep,exact,2216913,"(Fraction(-303059, 400000), Fraction(662219, 1000000))",,,,,,,
+path-160-4,2,160,4,interval,B,exact,3014510,"(Fraction(-303059, 400000), Fraction(662219, 1000000))",,,,,,,
+path-160-4,2,160,4,interval,monge,exact,2914048,"(Fraction(-303059, 400000), Fraction(662219, 1000000))",,,,,,,
+path-160-4,2,160,4,interval,heap,exact,2740786,"(Fraction(-303059, 400000), Fraction(662219, 1000000))",,,,,,,
+path-160-4,3,160,4,threshold,sweep,exact,250949,6813574,21668,33080,27592,82955,29235,55323,4
+path-160-4,3,160,4,threshold,sort,exact,389389,6813574,46196,41693,104839,37957,64337,113482,6
+path-160-4,3,160,4,threshold,B,exact,480957,6813574,17464,,,,,,
+path-160-4,3,160,4,threshold,heap,exact,330180,6813574,46196,42284,129706,31488,39289,58589,6
+path-160-4,3,160,4,threshold,monge,exact,325673,6813574,46180,34853,118729,62555,27461,56266,4
+path-160-4,3,160,4,interval,monge,exact,2253069,"(Fraction(-363721, 500000), Fraction(31837, 50000))",,,,,,,
+path-160-4,3,160,4,interval,sort,exact,2189793,"(Fraction(-363721, 500000), Fraction(31837, 50000))",,,,,,,
+path-160-4,3,160,4,interval,sweep,exact,2015048,"(Fraction(-363721, 500000), Fraction(31837, 50000))",,,,,,,
+path-160-4,3,160,4,interval,heap,exact,2098765,"(Fraction(-363721, 500000), Fraction(31837, 50000))",,,,,,,
+path-160-4,3,160,4,interval,B,exact,2306048,"(Fraction(-363721, 500000), Fraction(31837, 50000))",,,,,,,
+path-160-4,4,160,4,threshold,sweep,exact,264671,9053204,22532,36355,28794,51929,30125,92700,4
+path-160-4,4,160,4,threshold,B,exact,309648,9053204,17464,,,,,,
+path-160-4,4,160,4,threshold,heap,exact,311491,9053204,47060,52659,108955,31077,33080,59300,5
+path-160-4,4,160,4,threshold,sort,exact,334246,9053204,47060,35283,144038,37657,31828,59530,5
+path-160-4,4,160,4,threshold,monge,exact,1006592,9053204,47044,34903,105730,650313,30226,71709,4
+path-160-4,4,160,4,interval,sweep,exact,1621163,"(Fraction(-965861, 1400000), Fraction(134899, 200000))",,,,,,,
+path-160-4,4,160,4,interval,B,exact,1591858,"(Fraction(-965861, 1400000), Fraction(134899, 200000))",,,,,,,
+path-160-4,4,160,4,interval,heap,exact,1449072,"(Fraction(-965861, 1400000), Fraction(134899, 200000))",,,,,,,
+path-160-4,4,160,4,interval,sort,exact,1479227,"(Fraction(-965861, 1400000), Fraction(134899, 200000))",,,,,,,
+path-160-4,4,160,4,interval,monge,exact,1552068,"(Fraction(-965861, 1400000), Fraction(134899, 200000))",,,,,,,
+path-160-4,5,160,4,threshold,sort,exact,327456,9183226,46892,34773,104087,36025,68633,58319,7
+path-160-4,5,160,4,threshold,B,exact,293153,9183226,17464,,,,,,
+path-160-4,5,160,4,threshold,monge,exact,323769,9183226,46860,41492,107793,60872,27532,58358,4
+path-160-4,5,160,4,threshold,sweep,exact,240324,9183226,22348,34623,29064,55464,26610,71218,4
+path-160-4,5,160,4,threshold,heap,exact,290219,9183226,46892,31728,108574,31128,38348,55834,7
+path-160-4,5,160,4,interval,sweep,exact,2218256,"(Fraction(-31497, 43750), Fraction(464309, 650000))",,,,,,,
+path-160-4,5,160,4,interval,sort,exact,2565251,"(Fraction(-31497, 43750), Fraction(464309, 650000))",,,,,,,
+path-160-4,5,160,4,interval,monge,exact,2630479,"(Fraction(-31497, 43750), Fraction(464309, 650000))",,,,,,,
+path-160-4,5,160,4,interval,B,exact,2676028,"(Fraction(-31497, 43750), Fraction(464309, 650000))",,,,,,,
+path-160-4,5,160,4,interval,heap,exact,2564059,"(Fraction(-31497, 43750), Fraction(464309, 650000))",,,,,,,
+path-160-4,6,160,4,threshold,B,exact,283128,8591101,17464,,,,,,
+path-160-4,6,160,4,threshold,heap,exact,380065,8591101,46868,40722,161554,29495,38448,58729,6
+path-160-4,6,160,4,threshold,sweep,exact,235717,8591101,22340,33390,28874,66300,27592,56966,4
+path-160-4,6,160,4,threshold,monge,exact,316138,8591101,46852,38648,106431,61473,28032,55995,4
+path-160-4,6,160,4,threshold,sort,exact,315186,8591101,46868,35734,108213,38378,35344,70747,6
+path-160-4,6,160,4,interval,heap,exact,2841788,"(Fraction(-171611, 280000), Fraction(789461, 1100000))",,,,,,,
+path-160-4,6,160,4,interval,sort,exact,2738603,"(Fraction(-171611, 280000), Fraction(789461, 1100000))",,,,,,,
+path-160-4,6,160,4,interval,monge,exact,2855549,"(Fraction(-171611, 280000), Fraction(789461, 1100000))",,,,,,,
+path-160-4,6,160,4,interval,B,exact,3243947,"(Fraction(-171611, 280000), Fraction(789461, 1100000))",,,,,,,
+path-160-4,6,160,4,interval,sweep,exact,2398569,"(Fraction(-171611, 280000), Fraction(789461, 1100000))",,,,,,,
+path-160-4,7,160,4,threshold,monge,exact,307905,8146529,46308,31908,109546,60201,27332,53521,4
+path-160-4,7,160,4,threshold,heap,exact,338662,8146529,46068,39299,127152,30607,36505,55374,6
+path-160-4,7,160,4,threshold,sweep,exact,359424,8146529,21796,78068,29435,55964,28564,54692,4
+path-160-4,7,160,4,threshold,B,exact,309879,8146529,17464,,,,,,
+path-160-4,7,160,4,threshold,sort,exact,325312,8146529,46068,39650,108494,38828,56576,55454,6
+path-160-4,7,160,4,interval,sweep,exact,1839964,"(Fraction(-339827, 500000), Fraction(847901, 1300000))",,,,,,,
+path-160-4,7,160,4,interval,sort,exact,2029260,"(Fraction(-339827, 500000), Fraction(847901, 1300000))",,,,,,,
+path-160-4,7,160,4,interval,heap,exact,2038663,"(Fraction(-339827, 500000), Fraction(847901, 1300000))",,,,,,,
+path-160-4,7,160,4,interval,monge,exact,2220840,"(Fraction(-339827, 500000), Fraction(847901, 1300000))",,,,,,,
+path-160-4,7,160,4,interval,B,exact,2510537,"(Fraction(-339827, 500000), Fraction(847901, 1300000))",,,,,,,
+path-160-4,8,160,4,threshold,sweep,exact,283378,7349859,21732,81193,30186,59019,29955,57637,4
+path-160-4,8,160,4,threshold,B,exact,304320,7349859,17464,,,,,,
+path-160-4,8,160,4,threshold,sort,exact,360866,7349859,46004,78549,120993,38157,38939,57628,6
+path-160-4,8,160,4,threshold,heap,exact,306914,7349859,46004,37447,120191,29866,36164,57788,6
+path-160-4,8,160,4,threshold,monge,exact,318602,7349859,46244,40872,104408,62775,27571,56326,4
+path-160-4,8,160,4,interval,sweep,exact,2542275,"(Fraction(-381463, 600000), Fraction(877581, 1400000))",,,,,,,
+path-160-4,8,160,4,interval,sort,exact,2201179,"(Fraction(-381463, 600000), Fraction(877581, 1400000))",,,,,,,
+path-160-4,8,160,4,interval,heap,exact,2114539,"(Fraction(-381463, 600000), Fraction(877581, 1400000))",,,,,,,
+path-160-4,8,160,4,interval,B,exact,2226118,"(Fraction(-381463, 600000), Fraction(877581, 1400000))",,,,,,,
+path-160-4,8,160,4,interval,monge,exact,2346229,"(Fraction(-381463, 600000), Fraction(877581, 1400000))",,,,,,,
+path-160-4,9,160,4,threshold,monge,exact,300555,7531177,46148,33320,102745,58518,27262,53641,4
+path-160-4,9,160,4,threshold,sweep,exact,311131,7531177,21636,45629,29635,71468,28954,55364,4
+path-160-4,9,160,4,threshold,sort,exact,297149,7531177,45908,35904,104628,39059,36806,55083,6
+path-160-4,9,160,4,threshold,B,exact,311271,7531177,17464,,,,,,
+path-160-4,9,160,4,threshold,heap,exact,329959,7531177,45908,40902,106802,31197,65258,58890,6
+path-160-4,9,160,4,interval,heap,exact,2343685,"(Fraction(-243437, 400000), Fraction(382949, 650000))",,,,,,,
+path-160-4,9,160,4,interval,sweep,exact,2172656,"(Fraction(-243437, 400000), Fraction(382949, 650000))",,,,,,,
+path-160-4,9,160,4,interval,monge,exact,2526792,"(Fraction(-243437, 400000), Fraction(382949, 650000))",,,,,,,
+path-160-4,9,160,4,interval,sort,exact,2529547,"(Fraction(-243437, 400000), Fraction(382949, 650000))",,,,,,,
+path-160-4,9,160,4,interval,B,exact,2402244,"(Fraction(-243437, 400000), Fraction(382949, 650000))",,,,,,,
+path-160-4,10,160,4,threshold,sweep,exact,238110,10432817,22860,37387,28303,55174,27131,65769,4
+path-160-4,10,160,4,threshold,monge,exact,327154,10432817,47372,33350,111438,74022,25038,57948,4
+path-160-4,10,160,4,threshold,heap,exact,289618,10432817,47132,37878,105099,31879,28873,58609,5
+path-160-4,10,160,4,threshold,B,exact,2541384,10432817,17480,,,,,,
+path-160-4,10,160,4,threshold,sort,exact,312262,10432817,47132,44407,107302,37667,30436,63606,5
+path-160-4,10,160,4,interval,heap,exact,1904892,"(Fraction(-115897, 200000), Fraction(185997, 250000))",,,,,,,
+path-160-4,10,160,4,interval,B,exact,1875166,"(Fraction(-115897, 200000), Fraction(185997, 250000))",,,,,,,
+path-160-4,10,160,4,interval,sort,exact,1915548,"(Fraction(-115897, 200000), Fraction(185997, 250000))",,,,,,,
+path-160-4,10,160,4,interval,monge,exact,1940866,"(Fraction(-115897, 200000), Fraction(185997, 250000))",,,,,,,
+path-160-4,10,160,4,interval,sweep,exact,1728074,"(Fraction(-115897, 200000), Fraction(185997, 250000))",,,,,,,
+path-160-7,0,160,7,threshold,sort,exact,1264563,8863354,87484,101463,160383,55414,814662,98609,11
+path-160-7,0,160,7,threshold,monge,exact,1006653,8863354,91028,108464,159712,97698,536842,61122,7
+path-160-7,0,160,7,threshold,sweep,exact,872059,8863354,50324,127412,28543,71489,547047,60672,7
+path-160-7,0,160,7,threshold,heap,exact,1214006,8863354,87484,102545,167083,57587,789504,59631,11
+path-160-7,0,160,7,threshold,B,exact,1058090,8863354,32216,,,,,,
+path-160-7,0,160,7,interval,sort,exact,9227197,"(Fraction(-656877, 1100000), Fraction(762103, 1200000))",90424,,,,,,
+path-160-7,0,160,7,interval,monge,exact,7203096,"(Fraction(-656877, 1100000), Fraction(762103, 1200000))",90336,,,,,,
+path-160-7,0,160,7,interval,B,exact,9630364,"(Fraction(-656877, 1100000), Fraction(762103, 1200000))",40492,,,,,,
+path-160-7,0,160,7,interval,sweep,exact,5586310,"(Fraction(-656877, 1100000), Fraction(762103, 1200000))",50024,,,,,,
+path-160-7,0,160,7,interval,heap,exact,8983197,"(Fraction(-656877, 1100000), Fraction(762103, 1200000))",90424,,,,,,
+path-160-7,1,160,7,threshold,B,exact,1367814,8341725,31648,,,,,,
+path-160-7,1,160,7,threshold,monge,exact,1117907,8341725,86292,108944,182966,132410,593285,59269,7
+path-160-7,1,160,7,threshold,sort,exact,1222535,8341725,86332,118308,161704,59921,789050,55424,11
+path-160-7,1,160,7,threshold,sweep,exact,831504,8341725,45588,121423,29735,71728,518392,56756,7
+path-160-7,1,160,7,threshold,heap,exact,1212180,8341725,86332,100402,163707,68413,789772,54712,11
+path-160-7,1,160,7,interval,sweep,exact,3678301,"(Fraction(-27173, 40000), Fraction(174431, 240000))",,,,,,,
+path-160-7,1,160,7,interval,B,exact,5829478,"(Fraction(-27173, 40000), Fraction(174431, 240000))",,,,,,,
+path-160-7,1,160,7,interval,heap,exact,4909358,"(Fraction(-27173, 40000), Fraction(174431, 240000))",,,,,,,
+path-160-7,1,160,7,interval,sort,exact,5011282,"(Fraction(-27173, 40000), Fraction(174431, 240000))",,,,,,,
+path-160-7,1,160,7,interval,monge,exact,4417346,"(Fraction(-27173, 40000), Fraction(174431, 240000))",,,,,,,
+path-160-7,2,160,7,threshold,sweep,exact,735730,8535009,46460,88774,27681,59290,472263,57647,7
+path-160-7,2,160,7,threshold,sort,exact,1117126,8535009,87204,100962,170437,57427,692224,58879,11
+path-160-7,2,160,7,threshold,monge,exact,944906,8535009,87164,111058,160972,98088,476209,59430,7
+path-160-7,2,160,7,threshold,heap,exact,1108853,8535009,87204,103416,159932,61132,688599,58108,11
+path-160-7,2,160,7,threshold,B,exact,1091257,8535009,31648,,,,,,
+path-160-7,2,160,7,interval,sweep,exact,4627393,"(Fraction(-127327, 200000), Fraction(69297, 100000))",,,,,,,
+path-160-7,2,160,7,interval,heap,exact,6955477,"(Fraction(-127327, 200000), Fraction(69297, 100000))",,,,,,,
+path-160-7,2,160,7,interval,B,exact,7586238,"(Fraction(-127327, 200000), Fraction(69297, 100000))",,,,,,,
+path-160-7,2,160,7,interval,monge,exact,6046505,"(Fraction(-127327, 200000), Fraction(69297, 100000))",,,,,,,
+path-160-7,2,160,7,interval,sort,exact,6990419,"(Fraction(-127327, 200000), Fraction(69297, 100000))",,,,,,,
+path-160-7,3,160,7,threshold,sort,exact,1299772,8402897,88756,113932,160753,70967,853898,61433,11
+path-160-7,3,160,7,threshold,B,exact,2443006,8402897,31752,,,,,,
+path-160-7,3,160,7,threshold,sweep,exact,962402,8402897,48012,119991,31066,72670,634087,64838,7
+path-160-7,3,160,7,threshold,monge,exact,1022493,8402897,88716,109946,182074,100051,516109,72840,7
+path-160-7,3,160,7,threshold,heap,exact,1238520,8402897,88756,114022,187453,61774,770002,60821,11
+path-160-7,3,160,7,interval,sweep,exact,3891263,"(Fraction(-183443, 300000), Fraction(210757, 325000))",,,,,,,
+path-160-7,3,160,7,interval,B,exact,5548784,"(Fraction(-183443, 300000), Fraction(210757, 325000))",,,,,,,
+path-160-7,3,160,7,interval,monge,exact,4692872,"(Fraction(-183443, 300000), Fraction(210757, 325000))",,,,,,,
+path-160-7,3,160,7,interval,sort,exact,5897570,"(Fraction(-183443, 300000), Fraction(210757, 325000))",,,,,,,
+path-160-7,3,160,7,interval,heap,exact,6002417,"(Fraction(-183443, 300000), Fraction(210757, 325000))",,,,,,,
+path-160-7,4,160,7,threshold,sweep,exact,776652,7200558,48012,92119,27792,72980,494346,57818,7
+path-160-7,4,160,7,threshold,B,exact,1102774,7200558,30424,,,,,,
+path-160-7,4,160,7,threshold,sort,exact,1202846,7200558,88740,106150,219832,61473,714097,61463,10
+path-160-7,4,160,7,threshold,monge,exact,969834,7200558,88716,103166,163356,115655,490510,58188,7
+path-160-7,4,160,7,threshold,heap,exact,1084616,7200558,88740,101954,162866,59610,664894,57056,10
+path-160-7,4,160,7,interval,heap,exact,9533486,"(Fraction(-908233, 1300000), Fraction(167071, 250000))",,,,,,,
+path-160-7,4,160,7,interval,sort,exact,9437032,"(Fraction(-908233, 1300000), Fraction(167071, 250000))",,,,,,,
+path-160-7,4,160,7,interval,B,exact,20388097,"(Fraction(-908233, 1300000), Fraction(167071, 250000))",,,,,,,
+path-160-7,4,160,7,interval,sweep,exact,6165044,"(Fraction(-908233, 1300000), Fraction(167071, 250000))",,,,,,,
+path-160-7,4,160,7,interval,monge,exact,8427547,"(Fraction(-908233, 1300000), Fraction(167071, 250000))",,,,,,,
+path-160-7,5,160,7,threshold,sort,exact,1246842,6878508,89316,94833,159370,59310,836101,57938,12
+path-160-7,5,160,7,threshold,B,exact,1297508,6878508,31920,,,,,,
+path-160-7,5,160,7,threshold,sweep,exact,854810,6878508,48572,131048,29935,68474,530911,57657,7
+path-160-7,5,160,7,threshold,heap,exact,1345090,6878508,89316,108013,187472,59410,891886,58008,12
+path-160-7,5,160,7,threshold,monge,exact,1142725,6878508,89276,104438,161054,208644,569700,58208,7
+path-160-7,5,160,7,interval,sweep,exact,5882508,"(Fraction(-3913, 6000), Fraction(6029, 10000))",,,,,,,
+path-160-7,5,160,7,interval,heap,exact,9278802,"(Fraction(-3913, 6000), Fraction(6029, 10000))",,,,,,,
+path-160-7,5,160,7,interval,monge,exact,7442611,"(Fraction(-3913, 6000), Fraction(6029, 10000))",,,,,,,
+path-160-7,5,160,7,interval,B,exact,9342789,"(Fraction(-3913, 6000), Fraction(6029, 10000))",,,,,,,
+path-160-7,5,160,7,interval,sort,exact,9235197,"(Fraction(-3913, 6000), Fraction(6029, 10000))",,,,,,,
+path-160-7,6,160,7,threshold,B,exact,1148904,9248054,31664,,,,,,
+path-160-7,6,160,7,threshold,sweep,exact,818776,9248054,48756,108974,31137,61443,520005,61903,7
+path-160-7,6,160,7,threshold,sort,exact,1034271,9248054,89468,127753,178750,60021,568377,60752,8
+path-160-7,6,160,7,threshold,monge,exact,969192,9248054,89460,104398,180412,95925,489528,60281,7
+path-160-7,6,160,7,threshold,heap,exact,1023675,9248054,89468,104027,162065,55473,601067,62084,8
+path-160-7,6,160,7,interval,heap,exact,9015496,"(Fraction(-700579, 1200000), Fraction(859771, 1200000))",,,,,,,
+path-160-7,6,160,7,interval,monge,exact,6234949,"(Fraction(-700579, 1200000), Fraction(859771, 1200000))",,,,,,,
+path-160-7,6,160,7,interval,sort,exact,8178302,"(Fraction(-700579, 1200000), Fraction(859771, 1200000))",,,,,,,
+path-160-7,6,160,7,interval,B,exact,7910848,"(Fraction(-700579, 1200000), Fraction(859771, 1200000))",,,,,,,
+path-160-7,6,160,7,interval,sweep,exact,5170162,"(Fraction(-700579, 1200000), Fraction(859771, 1200000))",,,,,,,
+path-160-7,7,160,7,threshold,monge,exact,923103,8249023,89300,93020,188785,95674,447976,60552,7
+path-160-7,7,160,7,threshold,B,exact,1067661,8249023,30672,,,,,,
+path-160-7,7,160,7,threshold,sort,exact,1086900,8249023,87276,126280,178970,58398,607898,77256,10
+path-160-7,7,160,7,threshold,heap,exact,1091336,8249023,87276,122756,190277,63265,611793,62274,10
+path-160-7,7,160,7,threshold,sweep,exact,785986,8249023,48596,131259,29795,67933,463159,59590,7
+path-160-7,7,160,7,interval,B,exact,11794899,"(Fraction(-387083, 600000), Fraction(740147, 1200000))",,,,,,,
+path-160-7,7,160,7,interval,monge,exact,7962637,"(Fraction(-387083, 600000), Fraction(740147, 1200000))",,,,,,,
+path-160-7,7,160,7,interval,heap,exact,9593478,"(Fraction(-387083, 600000), Fraction(740147, 1200000))",,,,,,,
+path-160-7,7,160,7,interval,sort,exact,9817015,"(Fraction(-387083, 600000), Fraction(740147, 1200000))",,,,,,,
+path-160-7,7,160,7,interval,sweep,exact,6799991,"(Fraction(-387083, 600000), Fraction(740147, 1200000))",,,,,,,
+path-160-7,8,160,7,threshold,sort,exact,1227652,7697841,86716,157267,165600,59250,740287,64848,10
+path-160-7,8,160,7,threshold,B,exact,1153791,7697841,31600,,,,,,
+path-160-7,8,160,7,threshold,sweep,exact,839086,7697841,48036,122164,29795,103326,488998,59931,7
+path-160-7,8,160,7,threshold,monge,exact,1013189,7697841,88740,103135,172000,113551,527145,59941,7
+path-160-7,8,160,7,threshold,heap,exact,1149445,7697841,86716,104097,172160,59479,712986,61063,10
+path-160-7,8,160,7,interval,B,exact,4266278,"(Fraction(-825027, 1300000), Fraction(380251, 550000))",,,,,,,
+path-160-7,8,160,7,interval,monge,exact,3657179,"(Fraction(-825027, 1300000), Fraction(380251, 550000))",,,,,,,
+path-160-7,8,160,7,interval,heap,exact,3682697,"(Fraction(-825027, 1300000), Fraction(380251, 550000))",,,,,,,
+path-160-7,8,160,7,interval,sweep,exact,2886075,"(Fraction(-825027, 1300000), Fraction(380251, 550000))",,,,,,,
+path-160-7,8,160,7,interval,sort,exact,3638701,"(Fraction(-825027, 1300000), Fraction(380251, 550000))",,,,,,,
+path-160-7,9,160,7,threshold,sweep,exact,769532,6961262,47980,89905,42314,58748,492664,54913,7
+path-160-7,9,160,7,threshold,monge,exact,994712,6961262,88684,121934,167473,95704,514937,56996,7
+path-160-7,9,160,7,threshold,heap,exact,1101993,6961262,86660,99070,162976,74101,672485,57998,10
+path-160-7,9,160,7,threshold,sort,exact,1134292,6961262,86660,106540,184789,57437,677512,58689,10
+path-160-7,9,160,7,threshold,B,exact,1441776,6961262,29912,,,,,,
+path-160-7,9,160,7,interval,heap,exact,8396952,"(Fraction(-22846, 34375), Fraction(57313, 90000))",,,,,,,
+path-160-7,9,160,7,interval,B,exact,15812943,"(Fraction(-22846, 34375), Fraction(57313, 90000))",,,,,,,
+path-160-7,9,160,7,interval,sweep,exact,9450321,"(Fraction(-22846, 34375), Fraction(57313, 90000))",,,,,,,
+path-160-7,9,160,7,interval,monge,exact,11763172,"(Fraction(-22846, 34375), Fraction(57313, 90000))",,,,,,,
+path-160-7,9,160,7,interval,sort,exact,13426842,"(Fraction(-22846, 34375), Fraction(57313, 90000))",,,,,,,
+path-160-7,10,160,7,threshold,monge,exact,1553374,7015983,88940,140993,297830,143456,809982,99921,7
+path-160-7,10,160,7,threshold,B,exact,2203536,7015983,29360,,,,,,
+path-160-7,10,160,7,threshold,sort,exact,1214954,7015983,85892,117758,196977,59850,740478,60531,10
+path-160-7,10,160,7,threshold,sweep,exact,843953,7015983,48236,107292,29615,70657,542619,58708,7
+path-160-7,10,160,7,threshold,heap,exact,1159400,7015983,85892,106491,177378,61072,717613,57216,10
+path-160-7,10,160,7,interval,B,exact,9465414,"(Fraction(-1000579, 1400000), Fraction(32059, 50000))",,,,,,,
+path-160-7,10,160,7,interval,sort,exact,7142278,"(Fraction(-1000579, 1400000), Fraction(32059, 50000))",,,,,,,
+path-160-7,10,160,7,interval,monge,exact,6384154,"(Fraction(-1000579, 1400000), Fraction(32059, 50000))",,,,,,,
+path-160-7,10,160,7,interval,heap,exact,6999603,"(Fraction(-1000579, 1400000), Fraction(32059, 50000))",,,,,,,
+path-160-7,10,160,7,interval,sweep,exact,4733153,"(Fraction(-1000579, 1400000), Fraction(32059, 50000))",,,,,,,
+path-1000-4,0,1000,4,threshold,sort,exact,1858956,52798736,313560,172640,779947,299011,39189,450691,6
+path-1000-4,0,1000,4,threshold,monge,exact,1856721,52798736,313800,195986,687257,428326,30997,364220,4
+path-1000-4,0,1000,4,threshold,B,exact,1516448,52798736,114720,,,,,,
+path-1000-4,0,1000,4,threshold,heap,exact,1528667,52798736,313560,176086,682329,148464,41383,353664,6
+path-1000-4,0,1000,4,threshold,sweep,exact,1311719,52798736,156888,178980,186572,372332,31908,421276,4
+path-1000-4,0,1000,4,interval,sweep,exact,14402114,"(Fraction(-639341, 750000), Fraction(874943, 1100000))",219152,,,,,,
+path-1000-4,0,1000,4,interval,monge,exact,20376870,"(Fraction(-639341, 750000), Fraction(874943, 1100000))",303836,,,,,,
+path-1000-4,0,1000,4,interval,sort,exact,20952028,"(Fraction(-639341, 750000), Fraction(874943, 1100000))",328116,,,,,,
+path-1000-4,0,1000,4,interval,heap,exact,17553130,"(Fraction(-639341, 750000), Fraction(874943, 1100000))",299852,,,,,,
+path-1000-4,0,1000,4,interval,B,exact,16543626,"(Fraction(-639341, 750000), Fraction(874943, 1100000))",166564,,,,,,
+path-1000-4,1,1000,4,threshold,heap,exact,1724843,51615999,310800,179301,728769,154323,35814,466003,6
+path-1000-4,1,1000,4,threshold,monge,exact,1775740,51615999,310784,176847,705695,383449,23435,348927,4
+path-1000-4,1,1000,4,threshold,sort,exact,1681197,51615999,310800,178549,704083,299431,30697,336988,6
+path-1000-4,1,1000,4,threshold,B,exact,1376487,51615999,113448,,,,,,
+path-1000-4,1,1000,4,threshold,sweep,exact,1321465,51615999,156888,181845,187122,373404,34522,416829,4
+path-1000-4,1,1000,4,interval,monge,exact,16115280,"(Fraction(-979053, 1250000), Fraction(787821, 950000))",,,,,,,
+path-1000-4,1,1000,4,interval,sweep,exact,13746646,"(Fraction(-979053, 1250000), Fraction(787821, 950000))",,,,,,,
+path-1000-4,1,1000,4,interval,sort,exact,15307039,"(Fraction(-979053, 1250000), Fraction(787821, 950000))",,,,,,,
+path-1000-4,1,1000,4,interval,B,exact,14192919,"(Fraction(-979053, 1250000), Fraction(787821, 950000))",,,,,,,
+path-1000-4,1,1000,4,interval,heap,exact,14633203,"(Fraction(-979053, 1250000), Fraction(787821, 950000))",,,,,,,
+path-1000-4,2,1000,4,threshold,B,exact,1553955,46786965,113728,,,,,,
+path-1000-4,2,1000,4,threshold,sweep,exact,1373533,46786965,156888,184498,191569,383569,30846,352292,4
+path-1000-4,2,1000,4,threshold,heap,exact,1708028,46786965,309752,178149,819186,168354,40972,367845,6
+path-1000-4,2,1000,4,threshold,sort,exact,1720446,46786965,309752,194203,687738,307715,38227,360975,6
+path-1000-4,2,1000,4,threshold,monge,exact,1936002,46786965,309992,288956,720547,388927,28894,361425,4
+path-1000-4,2,1000,4,interval,B,exact,18400197,"(Fraction(-2038061, 2500000), Fraction(1341237, 1700000))",,,,,,,
+path-1000-4,2,1000,4,interval,monge,exact,20568530,"(Fraction(-2038061, 2500000), Fraction(1341237, 1700000))",,,,,,,
+path-1000-4,2,1000,4,interval,sweep,exact,17231313,"(Fraction(-2038061, 2500000), Fraction(1341237, 1700000))",,,,,,,
+path-1000-4,2,1000,4,interval,sort,exact,20947151,"(Fraction(-2038061, 2500000), Fraction(1341237, 1700000))",,,,,,,
+path-1000-4,2,1000,4,interval,heap,exact,19336490,"(Fraction(-2038061, 2500000), Fraction(1341237, 1700000))",,,,,,,
+path-1000-4,3,1000,4,threshold,B,exact,1409977,51517195,114544,,,,,,
+path-1000-4,3,1000,4,threshold,sweep,exact,1338530,51517195,156920,202997,182635,357069,31187,451031,4
+path-1000-4,3,1000,4,threshold,monge,exact,1815730,51517195,313048,176586,721128,391451,30366,361695,4
+path-1000-4,3,1000,4,threshold,heap,exact,1587185,51517195,313064,195935,697963,153292,37807,364169,6
+path-1000-4,3,1000,4,threshold,sort,exact,1712354,51517195,313064,176847,693777,302246,39299,346363,6
+path-1000-4,3,1000,4,interval,heap,exact,15807835,"(Fraction(-887407, 1150000), Fraction(150479, 190000))",,,,,,,
+path-1000-4,3,1000,4,interval,B,exact,14789298,"(Fraction(-887407, 1150000), Fraction(150479, 190000))",,,,,,,
+path-1000-4,3,1000,4,interval,sweep,exact,14494183,"(Fraction(-887407, 1150000), Fraction(150479, 190000))",,,,,,,
+path-1000-4,3,1000,4,interval,monge,exact,16870729,"(Fraction(-887407, 1150000), Fraction(150479, 190000))",,,,,,,
+path-1000-4,3,1000,4,interval,sort,exact,16779122,"(Fraction(-887407, 1150000), Fraction(150479, 190000))",,,,,,,
+path-1000-4,4,1000,4,threshold,monge,exact,1850342,51398851,313400,169676,684673,382838,29414,389458,4
+path-1000-4,4,1000,4,threshold,heap,exact,1555548,51398851,313416,183026,687558,152620,38228,351250,6
+path-1000-4,4,1000,4,threshold,sweep,exact,1276827,51398851,156824,183677,185350,366833,29995,365973,4
+path-1000-4,4,1000,4,threshold,B,exact,1412181,51398851,114672,,,,,,
+path-1000-4,4,1000,4,threshold,sort,exact,1869992,51398851,313416,201184,803302,318320,41453,369377,6
+path-1000-4,4,1000,4,interval,heap,exact,16117673,"(Fraction(-170967, 212500), Fraction(53527, 65625))",,,,,,,
+path-1000-4,4,1000,4,interval,sort,exact,17918480,"(Fraction(-170967, 212500), Fraction(53527, 65625))",,,,,,,
+path-1000-4,4,1000,4,interval,sweep,exact,14690590,"(Fraction(-170967, 212500), Fraction(53527, 65625))",,,,,,,
+path-1000-4,4,1000,4,interval,monge,exact,17246356,"(Fraction(-170967, 212500), Fraction(53527, 65625))",,,,,,,
+path-1000-4,4,1000,4,interval,B,exact,15119527,"(Fraction(-170967, 212500), Fraction(53527, 65625))",,,,,,,
+path-1000-4,5,1000,4,threshold,sort,exact,1766421,47295554,310920,172480,713920,299393,66290,382328,8
+path-1000-4,5,1000,4,threshold,sweep,exact,1293517,47295554,156792,199051,181664,375618,29865,357832,4
+path-1000-4,5,1000,4,threshold,monge,exact,1806322,47295554,310888,178119,709623,406865,29205,344270,4
+path-1000-4,5,1000,4,threshold,B,exact,1437924,47295554,114032,,,,,,
+path-1000-4,5,1000,4,threshold,heap,exact,1622774,47295554,310920,186492,746329,150467,48924,352684,8
+path-1000-4,5,1000,4,interval,sort,exact,13141454,"(Fraction(-20659, 25000), Fraction(326297, 400000))",,,,,,,
+path-1000-4,5,1000,4,interval,B,exact,11847787,"(Fraction(-20659, 25000), Fraction(326297, 400000))",,,,,,,
+path-1000-4,5,1000,4,interval,sweep,exact,12020778,"(Fraction(-20659, 25000), Fraction(326297, 400000))",,,,,,,
+path-1000-4,5,1000,4,interval,monge,exact,13101133,"(Fraction(-20659, 25000), Fraction(326297, 400000))",,,,,,,
+path-1000-4,5,1000,4,interval,heap,exact,12008169,"(Fraction(-20659, 25000), Fraction(326297, 400000))",,,,,,,
+path-1000-4,6,1000,4,threshold,sweep,exact,1304994,51661362,156952,234244,210598,358312,28604,353995,4
+path-1000-4,6,1000,4,threshold,monge,exact,1777107,51661362,310312,175826,696052,408488,26059,338532,4
+path-1000-4,6,1000,4,threshold,B,exact,1384985,51661362,113888,,,,,,
+path-1000-4,6,1000,4,threshold,sort,exact,1852902,51661362,310072,184479,818858,331922,36425,349809,6
+path-1000-4,6,1000,4,threshold,heap,exact,1578257,51661362,310072,181664,713669,157148,35424,341736,6
+path-1000-4,6,1000,4,interval,heap,exact,19598297,"(Fraction(-73033, 92000), Fraction(1879261, 2400000))",,,,,,,
+path-1000-4,6,1000,4,interval,sort,exact,21884825,"(Fraction(-73033, 92000), Fraction(1879261, 2400000))",,,,,,,
+path-1000-4,6,1000,4,interval,sweep,exact,17495758,"(Fraction(-73033, 92000), Fraction(1879261, 2400000))",,,,,,,
+path-1000-4,6,1000,4,interval,monge,exact,22126741,"(Fraction(-73033, 92000), Fraction(1879261, 2400000))",,,,,,,
+path-1000-4,6,1000,4,interval,B,exact,18893011,"(Fraction(-73033, 92000), Fraction(1879261, 2400000))",,,,,,,
+path-1000-4,7,1000,4,threshold,sort,exact,1831730,47913048,310272,173632,723554,314085,50747,440206,8
+path-1000-4,7,1000,4,threshold,monge,exact,1951471,47913048,310240,181594,831027,421547,31117,344602,4
+path-1000-4,7,1000,4,threshold,heap,exact,1592749,47913048,310272,180983,704646,155505,49134,357521,8
+path-1000-4,7,1000,4,threshold,B,exact,1428059,47913048,113816,,,,,,
+path-1000-4,7,1000,4,threshold,sweep,exact,1258694,47913048,156888,180613,186372,375738,31397,357201,4
+path-1000-4,7,1000,4,interval,monge,exact,17316897,"(Fraction(-227173, 287500), Fraction(35617, 42500))",,,,,,,
+path-1000-4,7,1000,4,interval,sweep,exact,14582092,"(Fraction(-227173, 287500), Fraction(35617, 42500))",,,,,,,
+path-1000-4,7,1000,4,interval,sort,exact,17649090,"(Fraction(-227173, 287500), Fraction(35617, 42500))",,,,,,,
+path-1000-4,7,1000,4,interval,heap,exact,16877493,"(Fraction(-227173, 287500), Fraction(35617, 42500))",,,,,,,
+path-1000-4,7,1000,4,interval,B,exact,14991702,"(Fraction(-227173, 287500), Fraction(35617, 42500))",,,,,,,
+path-1000-4,8,1000,4,threshold,heap,exact,1644757,52129976,313312,173252,729033,146361,47001,415639,8
+path-1000-4,8,1000,4,threshold,sort,exact,1775215,52129976,313312,181865,719097,308226,46000,372724,8
+path-1000-4,8,1000,4,threshold,B,exact,1417574,52129976,114672,,,,,,
+path-1000-4,8,1000,4,threshold,monge,exact,1958121,52129976,313280,179852,726189,407997,29644,459465,4
+path-1000-4,8,1000,4,threshold,sweep,exact,1291383,52129976,156632,179281,205470,381798,28473,371241,4
+path-1000-4,8,1000,4,interval,B,exact,13888764,"(Fraction(-1511557, 1800000), Fraction(279977, 340000))",,,,,,,
+path-1000-4,8,1000,4,interval,monge,exact,17617843,"(Fraction(-1511557, 1800000), Fraction(279977, 340000))",,,,,,,
+path-1000-4,8,1000,4,interval,sweep,exact,14971551,"(Fraction(-1511557, 1800000), Fraction(279977, 340000))",,,,,,,
+path-1000-4,8,1000,4,interval,heap,exact,15883570,"(Fraction(-1511557, 1800000), Fraction(279977, 340000))",,,,,,,
+path-1000-4,8,1000,4,interval,sort,exact,17487675,"(Fraction(-1511557, 1800000), Fraction(279977, 340000))",,,,,,,
+path-1000-4,9,1000,4,threshold,B,exact,1395912,49583802,113600,,,,,,
+path-1000-4,9,1000,4,threshold,sweep,exact,1258403,49583802,156888,181675,209597,362738,31758,356459,4
+path-1000-4,9,1000,4,threshold,monge,exact,1798680,49583802,309888,173562,707810,388348,29344,361847,4
+path-1000-4,9,1000,4,threshold,heap,exact,1577405,49583802,309904,177950,726078,157659,40391,342298,6
+path-1000-4,9,1000,4,threshold,sort,exact,1726501,49583802,309904,181995,693078,318802,39009,338943,6
+path-1000-4,9,1000,4,interval,B,exact,14560590,"(Fraction(-216543, 287500), Fraction(1246307, 1550000))",,,,,,,
+path-1000-4,9,1000,4,interval,heap,exact,15105102,"(Fraction(-216543, 287500), Fraction(1246307, 1550000))",,,,,,,
+path-1000-4,9,1000,4,interval,sweep,exact,14258002,"(Fraction(-216543, 287500), Fraction(1246307, 1550000))",,,,,,,
+path-1000-4,9,1000,4,interval,sort,exact,17352471,"(Fraction(-216543, 287500), Fraction(1246307, 1550000))",,,,,,,
+path-1000-4,9,1000,4,interval,monge,exact,17079358,"(Fraction(-216543, 287500), Fraction(1246307, 1550000))",,,,,,,
+path-1000-4,10,1000,4,threshold,monge,exact,1847374,49883550,310776,169015,738998,383950,32710,383049,4
+path-1000-4,10,1000,4,threshold,heap,exact,1601161,49883550,310808,186692,682682,170869,48133,340124,8
+path-1000-4,10,1000,4,threshold,sweep,exact,1279925,49883550,156920,185670,191580,385663,29304,354036,4
+path-1000-4,10,1000,4,threshold,B,exact,1456543,49883550,113936,,,,,,
+path-1000-4,10,1000,4,threshold,sort,exact,2009619,49883550,310808,201975,758447,468308,51478,385773,8
+path-1000-4,10,1000,4,interval,sweep,exact,14367848,"(Fraction(-169553, 210000), Fraction(1766027, 2200000))",,,,,,,
+path-1000-4,10,1000,4,interval,B,exact,14787383,"(Fraction(-169553, 210000), Fraction(1766027, 2200000))",,,,,,,
+path-1000-4,10,1000,4,interval,sort,exact,17794380,"(Fraction(-169553, 210000), Fraction(1766027, 2200000))",,,,,,,
+path-1000-4,10,1000,4,interval,heap,exact,15908467,"(Fraction(-169553, 210000), Fraction(1766027, 2200000))",,,,,,,
+path-1000-4,10,1000,4,interval,monge,exact,17045928,"(Fraction(-169553, 210000), Fraction(1766027, 2200000))",,,,,,,
+path-1000-7,0,1000,7,threshold,sweep,exact,1902587,53102585,176896,247954,180123,383470,537763,427637,7
+path-1000-7,0,1000,7,threshold,sort,exact,3214401,53102585,457752,260935,1199864,479765,708582,379774,10
+path-1000-7,0,1000,7,threshold,heap,exact,2926776,53102585,457752,247884,1092893,308507,699297,383210,10
+path-1000-7,0,1000,7,threshold,B,exact,2820705,53102585,129272,,,,,,
+path-1000-7,0,1000,7,threshold,monge,exact,3384579,53102585,457728,274355,1341478,662252,523281,402409,7
+path-1000-7,0,1000,7,interval,heap,exact,27657374,"(Fraction(-451667, 575000), Fraction(1823327, 2300000))",423036,,,,,,
+path-1000-7,0,1000,7,interval,sort,exact,29535755,"(Fraction(-451667, 575000), Fraction(1823327, 2300000))",447276,,,,,,
+path-1000-7,0,1000,7,interval,B,exact,22466816,"(Fraction(-451667, 575000), Fraction(1823327, 2300000))",177256,,,,,,
+path-1000-7,0,1000,7,interval,sweep,exact,21117114,"(Fraction(-451667, 575000), Fraction(1823327, 2300000))",228932,,,,,,
+path-1000-7,0,1000,7,interval,monge,exact,28935127,"(Fraction(-451667, 575000), Fraction(1823327, 2300000))",425808,,,,,,
+path-1000-7,1,1000,7,threshold,monge,exact,3143263,49082028,454664,236538,1115076,661280,536872,411392,7
+path-1000-7,1,1000,7,threshold,sort,exact,3179348,49082028,454704,243688,1076037,522511,783494,366775,11
+path-1000-7,1,1000,7,threshold,heap,exact,3346240,49082028,454704,240754,1115878,268336,1053723,451293,11
+path-1000-7,1,1000,7,threshold,sweep,exact,1824929,49082028,173832,242487,187163,368387,533156,346013,7
+path-1000-7,1,1000,7,threshold,B,exact,3549288,49082028,128424,,,,,,
+path-1000-7,1,1000,7,interval,sweep,exact,22831006,"(Fraction(-1777047, 2200000), Fraction(34681, 44000))",,,,,,,
+path-1000-7,1,1000,7,interval,sort,exact,33961718,"(Fraction(-1777047, 2200000), Fraction(34681, 44000))",,,,,,,
+path-1000-7,1,1000,7,interval,heap,exact,30858296,"(Fraction(-1777047, 2200000), Fraction(34681, 44000))",,,,,,,
+path-1000-7,1,1000,7,interval,monge,exact,33241730,"(Fraction(-1777047, 2200000), Fraction(34681, 44000))",,,,,,,
+path-1000-7,1,1000,7,interval,B,exact,30782561,"(Fraction(-1777047, 2200000), Fraction(34681, 44000))",,,,,,,
+path-1000-7,2,1000,7,threshold,sweep,exact,1987566,49363051,172144,239382,182326,427947,543702,476501,7
+path-1000-7,2,1000,7,threshold,heap,exact,3704942,49363051,453016,295526,1490605,277259,1004349,409829,11
+path-1000-7,2,1000,7,threshold,sort,exact,4253302,49363051,453016,245571,1124951,1431315,902845,361076,11
+path-1000-7,2,1000,7,threshold,B,exact,3401725,49363051,128976,,,,,,
+path-1000-7,2,1000,7,threshold,monge,exact,3274833,49363051,452976,252271,1247367,673739,570362,356940,7
+path-1000-7,2,1000,7,interval,heap,exact,31503240,"(Fraction(-472393, 575000), Fraction(106037, 130000))",,,,,,,
+path-1000-7,2,1000,7,interval,monge,exact,32451004,"(Fraction(-472393, 575000), Fraction(106037, 130000))",,,,,,,
+path-1000-7,2,1000,7,interval,B,exact,34050881,"(Fraction(-472393, 575000), Fraction(106037, 130000))",,,,,,,
+path-1000-7,2,1000,7,interval,sort,exact,34568916,"(Fraction(-472393, 575000), Fraction(106037, 130000))",,,,,,,
+path-1000-7,2,1000,7,interval,sweep,exact,21675450,"(Fraction(-472393, 575000), Fraction(106037, 130000))",,,,,,,
+path-1000-7,3,1000,7,threshold,heap,exact,2940858,49633284,453656,243636,1097233,272580,813946,350508,11
+path-1000-7,3,1000,7,threshold,sort,exact,3174039,49633284,453656,241864,1060547,544510,818112,339992,11
+path-1000-7,3,1000,7,threshold,monge,exact,3066438,49633284,453616,262495,1065585,668196,543999,339021,7
+path-1000-7,3,1000,7,threshold,B,exact,3941395,49633284,126672,,,,,,
+path-1000-7,3,1000,7,threshold,sweep,exact,1860672,49633284,172784,250087,211819,382145,533654,338029,7
+path-1000-7,3,1000,7,interval,heap,exact,27540665,"(Fraction(-191599, 237500), Fraction(1979563, 2400000))",,,,,,,
+path-1000-7,3,1000,7,interval,monge,exact,29762972,"(Fraction(-191599, 237500), Fraction(1979563, 2400000))",,,,,,,
+path-1000-7,3,1000,7,interval,B,exact,27178610,"(Fraction(-191599, 237500), Fraction(1979563, 2400000))",,,,,,,
+path-1000-7,3,1000,7,interval,sweep,exact,20463887,"(Fraction(-191599, 237500), Fraction(1979563, 2400000))",,,,,,,
+path-1000-7,3,1000,7,interval,sort,exact,52694004,"(Fraction(-191599, 237500), Fraction(1979563, 2400000))",,,,,,,
+path-1000-7,4,1000,7,threshold,monge,exact,5115123,48826174,456424,364258,1859810,1032626,774075,810090,7
+path-1000-7,4,1000,7,threshold,sort,exact,5118789,48826174,456448,377468,1902135,823039,1094659,599723,10
+path-1000-7,4,1000,7,threshold,B,exact,2801539,48826174,128768,,,,,,
+path-1000-7,4,1000,7,threshold,heap,exact,3631509,48826174,456448,290808,1477535,279360,907918,440814,10
+path-1000-7,4,1000,7,threshold,sweep,exact,3226799,48826174,175592,409477,317588,600685,1107167,583819,7
+path-1000-7,4,1000,7,interval,B,exact,39109627,"(Fraction(-1641317, 2000000), Fraction(1512827, 1900000))",,,,,,,
+path-1000-7,4,1000,7,interval,sweep,exact,18572770,"(Fraction(-1641317, 2000000), Fraction(1512827, 1900000))",,,,,,,
+path-1000-7,4,1000,7,interval,heap,exact,23329323,"(Fraction(-1641317, 2000000), Fraction(1512827, 1900000))",,,,,,,
+path-1000-7,4,1000,7,interval,sort,exact,25728727,"(Fraction(-1641317, 2000000), Fraction(1512827, 1900000))",,,,,,,
+path-1000-7,4,1000,7,interval,monge,exact,24921621,"(Fraction(-1641317, 2000000), Fraction(1512827, 1900000))",,,,,,,
+path-1000-7,5,1000,7,threshold,monge,exact,3251907,49437533,456200,253462,1120808,651911,562227,488816,7
+path-1000-7,5,1000,7,threshold,heap,exact,3010504,49437533,456240,250307,1095610,296126,802889,381414,11
+path-1000-7,5,1000,7,threshold,sweep,exact,1900251,49437533,175368,246060,189325,417749,540114,353823,7
+path-1000-7,5,1000,7,threshold,sort,exact,3476195,49437533,456240,253102,1300118,532982,801187,379501,11
+path-1000-7,5,1000,7,threshold,B,exact,3671038,49437533,128992,,,,,,
+path-1000-7,5,1000,7,interval,heap,exact,30821215,"(Fraction(-1435553, 1800000), Fraction(1821837, 2300000))",,,,,,,
+path-1000-7,5,1000,7,interval,sweep,exact,22862980,"(Fraction(-1435553, 1800000), Fraction(1821837, 2300000))",,,,,,,
+path-1000-7,5,1000,7,interval,B,exact,31752828,"(Fraction(-1435553, 1800000), Fraction(1821837, 2300000))",,,,,,,
+path-1000-7,5,1000,7,interval,monge,exact,33569154,"(Fraction(-1435553, 1800000), Fraction(1821837, 2300000))",,,,,,,
+path-1000-7,5,1000,7,interval,sort,exact,34506324,"(Fraction(-1435553, 1800000), Fraction(1821837, 2300000))",,,,,,,
+path-1000-7,6,1000,7,threshold,monge,exact,3106048,54045512,456664,228094,1056421,657670,510879,487074,7
+path-1000-7,6,1000,7,threshold,heap,exact,2920658,54045512,456688,248154,1085254,270477,723950,356838,10
+path-1000-7,6,1000,7,threshold,sort,exact,3285587,54045512,456688,253201,1093126,504389,710700,422727,10
+path-1000-7,6,1000,7,threshold,sweep,exact,1953562,54045512,175832,250377,187312,401845,557960,399271,7
+path-1000-7,6,1000,7,threshold,B,exact,3242263,54045512,129128,,,,,,
+path-1000-7,6,1000,7,interval,sort,exact,43490004,"(Fraction(-1608257, 2000000), Fraction(940821, 1150000))",,,,,,,
+path-1000-7,6,1000,7,interval,monge,exact,40656277,"(Fraction(-1608257, 2000000), Fraction(940821, 1150000))",,,,,,,
+path-1000-7,6,1000,7,interval,sweep,exact,26761382,"(Fraction(-1608257, 2000000), Fraction(940821, 1150000))",,,,,,,
+path-1000-7,6,1000,7,interval,B,exact,53611321,"(Fraction(-1608257, 2000000), Fraction(940821, 1150000))",,,,,,,
+path-1000-7,6,1000,7,interval,heap,exact,63240378,"(Fraction(-1608257, 2000000), Fraction(940821, 1150000))",,,,,,,
+path-1000-7,7,1000,7,threshold,heap,exact,3779952,50044997,453872,357558,1619689,269876,794557,518921,11
+path-1000-7,7,1000,7,threshold,B,exact,2722650,50044997,128016,,,,,,
+path-1000-7,7,1000,7,threshold,sweep,exact,1892109,50044997,175048,257769,225109,382847,521034,370558,7
+path-1000-7,7,1000,7,threshold,monge,exact,3210365,50044997,455880,245690,1246998,660495,513023,363046,7
+path-1000-7,7,1000,7,threshold,sort,exact,3140770,50044997,453872,246221,1072936,512201,749299,372340,11
+path-1000-7,7,1000,7,interval,monge,exact,33969687,"(Fraction(-2112267, 2800000), Fraction(458943, 575000))",,,,,,,
+path-1000-7,7,1000,7,interval,heap,exact,31637013,"(Fraction(-2112267, 2800000), Fraction(458943, 575000))",,,,,,,
+path-1000-7,7,1000,7,interval,sort,exact,34396870,"(Fraction(-2112267, 2800000), Fraction(458943, 575000))",,,,,,,
+path-1000-7,7,1000,7,interval,sweep,exact,22890582,"(Fraction(-2112267, 2800000), Fraction(458943, 575000))",,,,,,,
+path-1000-7,7,1000,7,interval,B,exact,29790273,"(Fraction(-2112267, 2800000), Fraction(458943, 575000))",,,,,,,
+path-1000-7,8,1000,7,threshold,heap,exact,3025506,49453683,456744,242445,1261570,270017,679483,412511,9
+path-1000-7,8,1000,7,threshold,sweep,exact,1877418,49453683,175888,261343,186281,362726,552682,347814,7
+path-1000-7,8,1000,7,threshold,sort,exact,3178256,49453683,456744,262585,1191575,515586,662738,356828,9
+path-1000-7,8,1000,7,threshold,B,exact,2937504,49453683,129168,,,,,,
+path-1000-7,8,1000,7,threshold,monge,exact,4775611,49453683,456720,478451,1561271,894216,678222,878242,7
+path-1000-7,8,1000,7,interval,sort,exact,35557178,"(Fraction(-447389, 550000), Fraction(632343, 800000))",,,,,,,
+path-1000-7,8,1000,7,interval,B,exact,27010216,"(Fraction(-447389, 550000), Fraction(632343, 800000))",,,,,,,
+path-1000-7,8,1000,7,interval,monge,exact,34393395,"(Fraction(-447389, 550000), Fraction(632343, 800000))",,,,,,,
+path-1000-7,8,1000,7,interval,heap,exact,32336062,"(Fraction(-447389, 550000), Fraction(632343, 800000))",,,,,,,
+path-1000-7,8,1000,7,interval,sweep,exact,22932828,"(Fraction(-447389, 550000), Fraction(632343, 800000))",,,,,,,
+path-1000-7,9,1000,7,threshold,B,exact,3145375,49633974,129184,,,,,,
+path-1000-7,9,1000,7,threshold,monge,exact,3367811,49633974,455976,276458,1315008,674390,509069,393145,7
+path-1000-7,9,1000,7,threshold,sort,exact,3241000,49633974,452944,249347,1149408,552715,764266,351491,12
+path-1000-7,9,1000,7,threshold,heap,exact,2947366,49633974,452944,250980,1075877,301416,764325,366254,12
+path-1000-7,9,1000,7,threshold,sweep,exact,1847372,49633974,175144,270449,207474,366944,490251,362618,7
+path-1000-7,9,1000,7,interval,B,exact,38173166,"(Fraction(-1716331, 2200000), Fraction(981193, 1200000))",,,,,,,
+path-1000-7,9,1000,7,interval,sweep,exact,24543331,"(Fraction(-1716331, 2200000), Fraction(981193, 1200000))",,,,,,,
+path-1000-7,9,1000,7,interval,monge,exact,38998113,"(Fraction(-1716331, 2200000), Fraction(981193, 1200000))",,,,,,,
+path-1000-7,9,1000,7,interval,heap,exact,34658934,"(Fraction(-1716331, 2200000), Fraction(981193, 1200000))",,,,,,,
+path-1000-7,9,1000,7,interval,sort,exact,37655122,"(Fraction(-1716331, 2200000), Fraction(981193, 1200000))",,,,,,,
+path-1000-7,10,1000,7,threshold,sweep,exact,1882806,49424212,173472,231430,182135,364862,530592,432854,7
+path-1000-7,10,1000,7,threshold,heap,exact,2964902,49424212,452280,242336,1200965,287585,702522,361256,10
+path-1000-7,10,1000,7,threshold,sort,exact,3118354,49424212,452280,243988,1104330,507767,727951,352102,10
+path-1000-7,10,1000,7,threshold,B,exact,3688565,49424212,128344,,,,,,
+path-1000-7,10,1000,7,threshold,monge,exact,3455844,49424212,454304,256318,1405274,682442,551043,382047,7
+path-1000-7,10,1000,7,interval,B,exact,36438914,"(Fraction(-2154363, 2600000), Fraction(1833029, 2300000))",,,,,,,
+path-1000-7,10,1000,7,interval,monge,exact,37942326,"(Fraction(-2154363, 2600000), Fraction(1833029, 2300000))",,,,,,,
+path-1000-7,10,1000,7,interval,sort,exact,38167967,"(Fraction(-2154363, 2600000), Fraction(1833029, 2300000))",,,,,,,
+path-1000-7,10,1000,7,interval,heap,exact,38104832,"(Fraction(-2154363, 2600000), Fraction(1833029, 2300000))",,,,,,,
+path-1000-7,10,1000,7,interval,sweep,exact,33876931,"(Fraction(-2154363, 2600000), Fraction(1833029, 2300000))",,,,,,,
+star-32-9,0,32,9,threshold,monge,exact,4592332,2040128,170292,468128,33681,21452,3953176,24587,9
+star-32-9,0,32,9,threshold,B,exact,13078551,2040128,96448,,,,,,
+star-32-9,0,32,9,threshold,sweep,exact,4937084,2040128,166732,609402,6891,38368,4203895,23505,9
+star-32-9,0,32,9,threshold,sort,exact,5810323,2040128,170364,431262,34672,17387,5240482,25138,13
+star-32-9,0,32,9,threshold,heap,exact,5860049,2040128,170364,449379,35083,39440,5219200,21582,13
+star-32-9,0,32,9,interval,sweep,exact,3253808,"(Fraction(-186369, 350000), Fraction(426911, 900000))",71816,,,,,,
+star-32-9,0,32,9,interval,monge,exact,3311035,"(Fraction(-186369, 350000), Fraction(426911, 900000))",75144,,,,,,
+star-32-9,0,32,9,interval,B,exact,6393055,"(Fraction(-186369, 350000), Fraction(426911, 900000))",33824,,,,,,
+star-32-9,0,32,9,interval,sort,exact,4122271,"(Fraction(-186369, 350000), Fraction(426911, 900000))",75200,,,,,,
+star-32-9,0,32,9,interval,heap,exact,4453872,"(Fraction(-186369, 350000), Fraction(426911, 900000))",75200,,,,,,
+star-32-9,1,32,9,threshold,monge,exact,4397898,2247920,166888,492705,41403,22373,3668126,123066,9
+star-32-9,1,32,9,threshold,B,exact,7864459,2247920,95704,,,,,,
+star-32-9,1,32,9,threshold,heap,exact,6307505,2247920,166212,607889,39781,42484,5523390,24326,14
+star-32-9,1,32,9,threshold,sort,exact,6127423,2247920,166212,483000,38979,17126,5514876,23786,14
+star-32-9,1,32,9,threshold,sweep,exact,4548166,2247920,163268,465964,6841,39810,3957833,23966,9
+star-32-9,1,32,9,interval,monge,exact,999541,"(Fraction(-195183, 400000), Fraction(13596, 21875))",,,,,,,
+star-32-9,1,32,9,interval,sort,exact,1177280,"(Fraction(-195183, 400000), Fraction(13596, 21875))",,,,,,,
+star-32-9,1,32,9,interval,B,exact,1640621,"(Fraction(-195183, 400000), Fraction(13596, 21875))",,,,,,,
+star-32-9,1,32,9,interval,sweep,exact,863205,"(Fraction(-195183, 400000), Fraction(13596, 21875))",,,,,,,
+star-32-9,1,32,9,interval,heap,exact,1250079,"(Fraction(-195183, 400000), Fraction(13596, 21875))",,,,,,,
+star-32-9,2,32,9,threshold,sweep,exact,4759094,1328099,162316,452644,6089,29274,4193660,32058,9
+star-32-9,2,32,9,threshold,B,exact,17525994,1328099,93232,,,,,,
+star-32-9,2,32,9,threshold,sort,exact,6389198,1328099,165948,522450,42815,17597,5715189,23065,13
+star-32-9,2,32,9,threshold,monge,exact,4328674,1328099,165876,457492,34923,23866,3743078,19329,9
+star-32-9,2,32,9,threshold,heap,exact,5842612,1328099,165948,457281,34853,38568,5226080,20071,13
+star-32-9,2,32,9,interval,sweep,exact,8266226,"(Fraction(-96077, 175000), Fraction(38769, 100000))",,,,,,,
+star-32-9,2,32,9,interval,heap,exact,12419534,"(Fraction(-96077, 175000), Fraction(38769, 100000))",,,,,,,
+star-32-9,2,32,9,interval,B,exact,32634543,"(Fraction(-96077, 175000), Fraction(38769, 100000))",,,,,,,
+star-32-9,2,32,9,interval,sort,exact,11177557,"(Fraction(-96077, 175000), Fraction(38769, 100000))",,,,,,,
+star-32-9,2,32,9,interval,monge,exact,7905560,"(Fraction(-96077, 175000), Fraction(38769, 100000))",,,,,,,
+star-32-9,3,32,9,threshold,monge,exact,4267962,2047756,167988,423841,34202,19109,3722828,18638,9
+star-32-9,3,32,9,threshold,heap,exact,6143207,2047756,168060,457672,34633,38498,5535628,22444,13
+star-32-9,3,32,9,threshold,sort,exact,5814810,2047756,168060,455158,35083,16244,5234333,21733,13
+star-32-9,3,32,9,threshold,B,exact,8341309,2047756,91872,,,,,,
+star-32-9,3,32,9,threshold,sweep,exact,4684291,2047756,164428,519225,7061,39139,4038234,22634,9
+star-32-9,3,32,9,interval,B,exact,4460322,"(Fraction(-384083, 600000), Fraction(104399, 200000))",,,,,,,
+star-32-9,3,32,9,interval,heap,exact,2259115,"(Fraction(-384083, 600000), Fraction(104399, 200000))",,,,,,,
+star-32-9,3,32,9,interval,monge,exact,2060315,"(Fraction(-384083, 600000), Fraction(104399, 200000))",,,,,,,
+star-32-9,3,32,9,interval,sweep,exact,1868114,"(Fraction(-384083, 600000), Fraction(104399, 200000))",,,,,,,
+star-32-9,3,32,9,interval,sort,exact,1948866,"(Fraction(-384083, 600000), Fraction(104399, 200000))",,,,,,,
+star-32-9,4,32,9,threshold,monge,exact,4620755,927503,170996,441107,33230,19650,4042911,17096,9
+star-32-9,4,32,9,threshold,sweep,exact,4716289,927503,167436,464923,6871,42063,4117073,20752,9
+star-32-9,4,32,9,threshold,heap,exact,7581601,927503,171132,440847,49665,42003,6979000,16945,17
+star-32-9,4,32,9,threshold,sort,exact,8350613,927503,171132,446555,33801,17467,7776104,21402,17
+star-32-9,4,32,9,threshold,B,exact,13037938,927503,93544,,,,,,
+star-32-9,4,32,9,interval,heap,exact,4948030,"(Fraction(-65113, 120000), Fraction(238459, 600000))",,,,,,,
+star-32-9,4,32,9,interval,sweep,exact,3616967,"(Fraction(-65113, 120000), Fraction(238459, 600000))",,,,,,,
+star-32-9,4,32,9,interval,monge,exact,3725381,"(Fraction(-65113, 120000), Fraction(238459, 600000))",,,,,,,
+star-32-9,4,32,9,interval,sort,exact,4743600,"(Fraction(-65113, 120000), Fraction(238459, 600000))",,,,,,,
+star-32-9,4,32,9,interval,B,exact,11013478,"(Fraction(-65113, 120000), Fraction(238459, 600000))",,,,,,,
+star-32-9,5,32,9,threshold,sweep,exact,4879496,1816757,168844,488859,5909,29484,4277466,22384,9
+star-32-9,5,32,9,threshold,sort,exact,7083817,1816757,172500,549070,35043,17516,6398892,23055,14
+star-32-9,5,32,9,threshold,monge,exact,4707907,1816757,172460,475448,34473,23034,4088540,22885,9
+star-32-9,5,32,9,threshold,heap,exact,6696482,1816757,172500,451793,35404,40060,6060872,23175,14
+star-32-9,5,32,9,threshold,B,exact,9899363,1816757,92792,,,,,,
+star-32-9,5,32,9,interval,monge,exact,9169711,"(Fraction(-309969, 700000), Fraction(78691, 175000))",,,,,,,
+star-32-9,5,32,9,interval,B,exact,16827035,"(Fraction(-309969, 700000), Fraction(78691, 175000))",,,,,,,
+star-32-9,5,32,9,interval,sort,exact,12947662,"(Fraction(-309969, 700000), Fraction(78691, 175000))",,,,,,,
+star-32-9,5,32,9,interval,heap,exact,15698770,"(Fraction(-309969, 700000), Fraction(78691, 175000))",,,,,,,
+star-32-9,5,32,9,interval,sweep,exact,12543971,"(Fraction(-309969, 700000), Fraction(78691, 175000))",,,,,,,
+star-32-9,6,32,9,threshold,monge,exact,5034630,1189717,166100,506425,33942,20320,4370407,29624,9
+star-32-9,6,32,9,threshold,sort,exact,6587447,1189717,166204,444211,33741,17095,6019770,20421,15
+star-32-9,6,32,9,threshold,B,exact,8878771,1189717,93152,,,,,,
+star-32-9,6,32,9,threshold,sweep,exact,4726665,1189717,162540,523412,7612,41633,4075290,21372,9
+star-32-9,6,32,9,threshold,heap,exact,7308628,1189717,166204,461818,34933,224890,6491683,24276,15
+star-32-9,6,32,9,interval,B,exact,26323540,"(Fraction(-82067, 125000), Fraction(270139, 600000))",,,,,,,
+star-32-9,6,32,9,interval,sweep,exact,11565792,"(Fraction(-82067, 125000), Fraction(270139, 600000))",,,,,,,
+star-32-9,6,32,9,interval,sort,exact,11838285,"(Fraction(-82067, 125000), Fraction(270139, 600000))",,,,,,,
+star-32-9,6,32,9,interval,monge,exact,7609973,"(Fraction(-82067, 125000), Fraction(270139, 600000))",,,,,,,
+star-32-9,6,32,9,interval,heap,exact,10086506,"(Fraction(-82067, 125000), Fraction(270139, 600000))",,,,,,,
+star-32-9,7,32,9,threshold,heap,exact,7382199,1557604,171236,446124,33580,34633,6740018,22293,16
+star-32-9,7,32,9,threshold,monge,exact,7063858,1557604,171124,700509,80081,33020,6132130,30856,9
+star-32-9,7,32,9,threshold,sweep,exact,4529807,1557604,167564,454366,6841,41803,3951082,18668,9
+star-32-9,7,32,9,threshold,sort,exact,7071119,1557604,171236,439505,35704,16935,6468688,36826,16
+star-32-9,7,32,9,threshold,B,exact,9742947,1557604,91040,,,,,,
+star-32-9,7,32,9,interval,sort,exact,2134036,"(Fraction(-58849, 120000), Fraction(308831, 600000))",,,,,,,
+star-32-9,7,32,9,interval,monge,exact,1712649,"(Fraction(-58849, 120000), Fraction(308831, 600000))",,,,,,,
+star-32-9,7,32,9,interval,B,exact,6735101,"(Fraction(-58849, 120000), Fraction(308831, 600000))",,,,,,,
+star-32-9,7,32,9,interval,sweep,exact,1626379,"(Fraction(-58849, 120000), Fraction(308831, 600000))",,,,,,,
+star-32-9,7,32,9,interval,heap,exact,2067315,"(Fraction(-58849, 120000), Fraction(308831, 600000))",,,,,,,
+star-32-9,8,32,9,threshold,heap,exact,6438122,1930277,171836,445564,33761,33190,5849633,23365,13
+star-32-9,8,32,9,threshold,sweep,exact,4571410,1930277,168204,443731,6831,40611,3994909,21903,9
+star-32-9,8,32,9,threshold,sort,exact,8689465,1930277,171836,449138,201674,23316,7850847,49495,13
+star-32-9,8,32,9,threshold,B,exact,11533103,1930277,92912,,,,,,
+star-32-9,8,32,9,threshold,monge,exact,4991325,1930277,171764,559365,43736,32870,4181120,23625,9
+star-32-9,8,32,9,interval,B,exact,11461615,"(Fraction(-21247, 40000), Fraction(185903, 350000))",,,,,,,
+star-32-9,8,32,9,interval,sweep,exact,2007895,"(Fraction(-21247, 40000), Fraction(185903, 350000))",,,,,,,
+star-32-9,8,32,9,interval,heap,exact,3042199,"(Fraction(-21247, 40000), Fraction(185903, 350000))",,,,,,,
+star-32-9,8,32,9,interval,monge,exact,2252115,"(Fraction(-21247, 40000), Fraction(185903, 350000))",,,,,,,
+star-32-9,8,32,9,interval,sort,exact,3119395,"(Fraction(-21247, 40000), Fraction(185903, 350000))",,,,,,,
+star-32-9,9,32,9,threshold,heap,exact,5846457,2277092,167844,528168,34743,33250,5167120,24838,12
+star-32-9,9,32,9,threshold,B,exact,8286606,2277092,91984,,,,,,
+star-32-9,9,32,9,threshold,sort,exact,6130867,2277092,167844,508309,41032,15824,5486804,24637,12
+star-32-9,9,32,9,threshold,sweep,exact,5214372,2277092,164236,496070,7021,62154,4570859,24707,9
+star-32-9,9,32,9,threshold,monge,exact,4681647,2277092,167796,571654,35254,23746,3974698,23235,9
+star-32-9,9,32,9,interval,sort,exact,1138001,"(Fraction(-69959, 120000), Fraction(487601, 900000))",,,,,,,
+star-32-9,9,32,9,interval,monge,exact,1108596,"(Fraction(-69959, 120000), Fraction(487601, 900000))",,,,,,,
+star-32-9,9,32,9,interval,heap,exact,1105932,"(Fraction(-69959, 120000), Fraction(487601, 900000))",,,,,,,
+star-32-9,9,32,9,interval,B,exact,1697375,"(Fraction(-69959, 120000), Fraction(487601, 900000))",,,,,,,
+star-32-9,9,32,9,interval,sweep,exact,926531,"(Fraction(-69959, 120000), Fraction(487601, 900000))",,,,,,,
+star-32-9,10,32,9,threshold,heap,exact,7301898,1298516,173988,496090,36205,34572,6654689,21443,15
+star-32-9,10,32,9,threshold,sweep,exact,4523026,1298516,170316,451112,7021,42274,3941548,20581,9
+star-32-9,10,32,9,threshold,monge,exact,4757432,1298516,173932,434547,34071,23296,4187499,20712,9
+star-32-9,10,32,9,threshold,sort,exact,6731925,1298516,173988,432554,47642,17036,6147853,20250,15
+star-32-9,10,32,9,threshold,B,exact,13442860,1298516,98400,,,,,,
+star-32-9,10,32,9,interval,monge,exact,3583196,"(Fraction(-280527, 500000), Fraction(246903, 500000))",,,,,,,
+star-32-9,10,32,9,interval,B,exact,17433242,"(Fraction(-280527, 500000), Fraction(246903, 500000))",,,,,,,
+star-32-9,10,32,9,interval,sweep,exact,3331365,"(Fraction(-280527, 500000), Fraction(246903, 500000))",,,,,,,
+star-32-9,10,32,9,interval,heap,exact,4905515,"(Fraction(-280527, 500000), Fraction(246903, 500000))",,,,,,,
+star-32-9,10,32,9,interval,sort,exact,4558361,"(Fraction(-280527, 500000), Fraction(246903, 500000))",,,,,,,
+clique-32-9,0,32,9,threshold,sweep,exact,1437112,1812926,107084,175515,5588,30076,1166854,20481,9
+clique-32-9,0,32,9,threshold,sort,exact,1986933,1812926,110716,182897,35624,16715,1535501,23445,13
+clique-32-9,0,32,9,threshold,heap,exact,1951680,1812926,110716,176827,35514,41443,1585757,22043,13
+clique-32-9,0,32,9,threshold,B,exact,1485576,1812926,54792,,,,,,
+clique-32-9,0,32,9,threshold,monge,exact,1527809,1812926,110644,238921,34952,22905,1166834,22374,9
+clique-32-9,0,32,9,interval,sort,exact,41818231,"(Fraction(-39537, 130000), Fraction(387347, 1000000))",77424,,,,,,
+clique-32-9,0,32,9,interval,sweep,exact,31620811,"(Fraction(-39537, 130000), Fraction(387347, 1000000))",74032,,,,,,
+clique-32-9,0,32,9,interval,monge,exact,31821053,"(Fraction(-39537, 130000), Fraction(387347, 1000000))",77248,,,,,,
+clique-32-9,0,32,9,interval,heap,exact,41824345,"(Fraction(-39537, 130000), Fraction(387347, 1000000))",77312,,,,,,
+clique-32-9,0,32,9,interval,B,exact,108217868,"(Fraction(-39537, 130000), Fraction(387347, 1000000))",96948,,,,,,
+clique-32-9,1,32,9,threshold,sort,exact,2540740,1480052,113788,197148,49635,15794,2172935,24106,15
+clique-32-9,1,32,9,threshold,sweep,exact,1583834,1480052,110124,177338,6740,40381,1295718,20451,9
+clique-32-9,1,32,9,threshold,heap,exact,3724258,1480052,113788,283098,57347,65279,3206035,39610,15
+clique-32-9,1,32,9,threshold,B,exact,1651296,1480052,51176,,,,,,
+clique-32-9,1,32,9,threshold,monge,exact,2060885,1480052,113684,287214,36726,24978,1639998,23736,9
+clique-32-9,1,32,9,interval,monge,exact,10502783,"(Fraction(-31097, 100000), Fraction(50819, 150000))",,,,,,,
+clique-32-9,1,32,9,interval,sort,exact,10304223,"(Fraction(-31097, 100000), Fraction(50819, 150000))",,,,,,,
+clique-32-9,1,32,9,interval,B,exact,16300926,"(Fraction(-31097, 100000), Fraction(50819, 150000))",,,,,,,
+clique-32-9,1,32,9,interval,heap,exact,10699601,"(Fraction(-31097, 100000), Fraction(50819, 150000))",,,,,,,
+clique-32-9,1,32,9,interval,sweep,exact,8961393,"(Fraction(-31097, 100000), Fraction(50819, 150000))",,,,,,,
+clique-32-9,2,32,9,threshold,B,exact,1465194,1829677,51360,,,,,,
+clique-32-9,2,32,9,threshold,sweep,exact,1575111,1829677,109260,215546,6319,32379,1262408,21853,9
+clique-32-9,2,32,9,threshold,monge,exact,1434599,1829677,112820,170157,34262,23044,1149488,20992,9
+clique-32-9,2,32,9,threshold,sort,exact,1877187,1829677,112892,175976,34152,17406,1583733,22454,13
+clique-32-9,2,32,9,threshold,heap,exact,1919030,1829677,112892,176447,34472,37376,1579698,50947,13
+clique-32-9,2,32,9,interval,sort,exact,175902477,"(Fraction(-179381, 650000), Fraction(105419, 280000))",,,,,,,
+clique-32-9,2,32,9,interval,monge,exact,139549957,"(Fraction(-179381, 650000), Fraction(105419, 280000))",,,,,,,
+clique-32-9,2,32,9,interval,B,exact,192887647,"(Fraction(-179381, 650000), Fraction(105419, 280000))",,,,,,,
+clique-32-9,2,32,9,interval,heap,exact,178663360,"(Fraction(-179381, 650000), Fraction(105419, 280000))",,,,,,,
+clique-32-9,2,32,9,interval,sweep,exact,152577731,"(Fraction(-179381, 650000), Fraction(105419, 280000))",,,,,,,
+clique-32-9,3,32,9,threshold,sort,exact,2103409,1128960,112548,159451,34402,16165,1831738,19029,16
+clique-32-9,3,32,9,threshold,monge,exact,1498335,1128960,112436,204399,35954,24507,1141936,20291,9
+clique-32-9,3,32,9,threshold,heap,exact,2296300,1128960,112548,243528,36084,43476,1907864,20511,16
+clique-32-9,3,32,9,threshold,B,exact,1539917,1128960,50960,,,,,,
+clique-32-9,3,32,9,threshold,sweep,exact,1503793,1128960,108876,205831,6770,40001,1190078,20591,9
+clique-32-9,3,32,9,interval,sweep,exact,160383904,"(Fraction(-384883, 1100000), Fraction(318803, 900000))",,,,,,,
+clique-32-9,3,32,9,interval,sort,exact,189299777,"(Fraction(-384883, 1100000), Fraction(318803, 900000))",,,,,,,
+clique-32-9,3,32,9,interval,heap,exact,189560438,"(Fraction(-384883, 1100000), Fraction(318803, 900000))",,,,,,,
+clique-32-9,3,32,9,interval,monge,exact,119332037,"(Fraction(-384883, 1100000), Fraction(318803, 900000))",,,,,,,
+clique-32-9,3,32,9,interval,B,exact,397824571,"(Fraction(-384883, 1100000), Fraction(318803, 900000))",,,,,,,
+clique-32-9,4,32,9,threshold,heap,exact,1996954,1348967,112676,188505,34322,36274,1659845,35103,12
+clique-32-9,4,32,9,threshold,B,exact,1494696,1348967,50208,,,,,,
+clique-32-9,4,32,9,threshold,sweep,exact,1565703,1348967,109036,178109,6539,37707,1281935,21062,9
+clique-32-9,4,32,9,threshold,sort,exact,2285920,1348967,112676,190898,34923,18788,1973609,23746,12
+clique-32-9,4,32,9,threshold,monge,exact,1532914,1348967,112596,197879,47431,23947,1201673,19820,9
+clique-32-9,4,32,9,interval,B,exact,155910029,"(Fraction(-473983, 1300000), Fraction(9887, 32500))",,,,,,,
+clique-32-9,4,32,9,interval,sweep,exact,103854751,"(Fraction(-473983, 1300000), Fraction(9887, 32500))",,,,,,,
+clique-32-9,4,32,9,interval,monge,exact,143617217,"(Fraction(-473983, 1300000), Fraction(9887, 32500))",,,,,,,
+clique-32-9,4,32,9,interval,heap,exact,126856484,"(Fraction(-473983, 1300000), Fraction(9887, 32500))",,,,,,,
+clique-32-9,4,32,9,interval,sort,exact,126810574,"(Fraction(-473983, 1300000), Fraction(9887, 32500))",,,,,,,
+clique-32-9,5,32,9,threshold,B,exact,2280782,1372388,53056,,,,,,
+clique-32-9,5,32,9,threshold,heap,exact,2331939,1372388,117604,207363,37307,36445,1973598,24657,14
+clique-32-9,5,32,9,threshold,sort,exact,2099128,1372388,117604,190858,36425,17266,1782941,22073,14
+clique-32-9,5,32,9,threshold,monge,exact,1551231,1372388,117564,172961,36635,23075,1248845,21262,9
+clique-32-9,5,32,9,threshold,sweep,exact,1706195,1372388,113948,242426,7111,42654,1343277,22815,9
+clique-32-9,5,32,9,interval,heap,exact,56920030,"(Fraction(-430623, 1000000), Fraction(386357, 1300000))",,,,,,,
+clique-32-9,5,32,9,interval,sweep,exact,73124801,"(Fraction(-430623, 1000000), Fraction(386357, 1300000))",,,,,,,
+clique-32-9,5,32,9,interval,sort,exact,97915198,"(Fraction(-430623, 1000000), Fraction(386357, 1300000))",,,,,,,
+clique-32-9,5,32,9,interval,B,exact,123286115,"(Fraction(-430623, 1000000), Fraction(386357, 1300000))",,,,,,,
+clique-32-9,5,32,9,interval,monge,exact,44742532,"(Fraction(-430623, 1000000), Fraction(386357, 1300000))",,,,,,,
+clique-32-9,6,32,9,threshold,sort,exact,2577199,673349,114308,160963,34462,13641,2297497,21542,16
+clique-32-9,6,32,9,threshold,heap,exact,2404027,673349,114308,177208,35052,39069,2086429,20100,16
+clique-32-9,6,32,9,threshold,sweep,exact,1652164,673349,110636,184168,6971,63375,1298991,48803,9
+clique-32-9,6,32,9,threshold,monge,exact,1627756,673349,114196,173291,34612,22374,1328475,22784,9
+clique-32-9,6,32,9,threshold,B,exact,1781428,673349,51360,,,,,,
+clique-32-9,6,32,9,interval,sort,exact,18062830,"(Fraction(-101671, 220000), Fraction(198337, 1200000))",,,,,,,
+clique-32-9,6,32,9,interval,monge,exact,14357407,"(Fraction(-101671, 220000), Fraction(198337, 1200000))",,,,,,,
+clique-32-9,6,32,9,interval,B,exact,40352047,"(Fraction(-101671, 220000), Fraction(198337, 1200000))",,,,,,,
+clique-32-9,6,32,9,interval,heap,exact,18110192,"(Fraction(-101671, 220000), Fraction(198337, 1200000))",,,,,,,
+clique-32-9,6,32,9,interval,sweep,exact,13431389,"(Fraction(-101671, 220000), Fraction(198337, 1200000))",,,,,,,
+clique-32-9,7,32,9,threshold,B,exact,1673846,1519397,51000,,,,,,
+clique-32-9,7,32,9,threshold,heap,exact,2426993,1519397,114492,193973,38799,34712,2091457,25198,13
+clique-32-9,7,32,9,threshold,monge,exact,1775960,1519397,114420,266722,34863,24567,1376167,25228,9
+clique-32-9,7,32,9,threshold,sweep,exact,1720166,1519397,110860,233592,7171,41263,1368675,23566,9
+clique-32-9,7,32,9,threshold,sort,exact,2141842,1519397,114492,171849,58058,17015,1829611,24207,13
+clique-32-9,7,32,9,interval,monge,exact,118720856,"(Fraction(-405661, 1000000), Fraction(20367, 80000))",,,,,,,
+clique-32-9,7,32,9,interval,B,exact,403594408,"(Fraction(-405661, 1000000), Fraction(20367, 80000))",,,,,,,
+clique-32-9,7,32,9,interval,sweep,exact,115172471,"(Fraction(-405661, 1000000), Fraction(20367, 80000))",,,,,,,
+clique-32-9,7,32,9,interval,sort,exact,168755886,"(Fraction(-405661, 1000000), Fraction(20367, 80000))",,,,,,,
+clique-32-9,7,32,9,interval,heap,exact,166467251,"(Fraction(-405661, 1000000), Fraction(20367, 80000))",,,,,,,
+clique-32-9,8,32,9,threshold,heap,exact,1817362,1324083,114364,180282,33711,26269,1513454,21543,11
+clique-32-9,8,32,9,threshold,B,exact,1951265,1324083,50928,,,,,,
+clique-32-9,8,32,9,threshold,monge,exact,1585513,1324083,114324,194834,35143,23746,1266230,21683,9
+clique-32-9,8,32,9,threshold,sweep,exact,1575597,1324083,110764,174754,6510,55183,1276466,20711,9
+clique-32-9,8,32,9,threshold,sort,exact,3967687,1324083,114364,280133,58148,24957,3443617,44117,11
+clique-32-9,8,32,9,interval,monge,exact,145449983,"(Fraction(-350723, 900000), Fraction(370959, 1300000))",,,,,,,
+clique-32-9,8,32,9,interval,heap,exact,207201670,"(Fraction(-350723, 900000), Fraction(370959, 1300000))",,,,,,,
+clique-32-9,8,32,9,interval,sort,exact,193927262,"(Fraction(-350723, 900000), Fraction(370959, 1300000))",,,,,,,
+clique-32-9,8,32,9,interval,sweep,exact,146858119,"(Fraction(-350723, 900000), Fraction(370959, 1300000))",,,,,,,
+clique-32-9,8,32,9,interval,B,exact,697305878,"(Fraction(-350723, 900000), Fraction(370959, 1300000))",,,,,,,
+clique-32-9,9,32,9,threshold,B,exact,1442880,1576831,50272,,,,,,
+clique-32-9,9,32,9,threshold,heap,exact,2318193,1576831,112764,199090,34772,36055,1978749,24017,15
+clique-32-9,9,32,9,threshold,sort,exact,2105761,1576831,112764,176587,35243,16896,1813470,20160,15
+clique-32-9,9,32,9,threshold,monge,exact,1438844,1576831,112660,175715,35264,23185,1141124,20841,9
+clique-32-9,9,32,9,threshold,sweep,exact,2257331,1576831,109100,187854,6650,43165,1946251,26039,9
+clique-32-9,9,32,9,interval,heap,exact,33883694,"(Fraction(-164859, 500000), Fraction(480439, 1200000))",,,,,,,
+clique-32-9,9,32,9,interval,sweep,exact,60313344,"(Fraction(-164859, 500000), Fraction(480439, 1200000))",,,,,,,
+clique-32-9,9,32,9,interval,sort,exact,32855680,"(Fraction(-164859, 500000), Fraction(480439, 1200000))",,,,,,,
+clique-32-9,9,32,9,interval,B,exact,109349572,"(Fraction(-164859, 500000), Fraction(480439, 1200000))",,,,,,,
+clique-32-9,9,32,9,interval,monge,exact,56026418,"(Fraction(-164859, 500000), Fraction(480439, 1200000))",,,,,,,
+clique-32-9,10,32,9,threshold,B,exact,1712227,1958982,51040,,,,,,
+clique-32-9,10,32,9,threshold,monge,exact,1662411,1958982,115436,202355,35313,22184,1317911,23115,9
+clique-32-9,10,32,9,threshold,heap,exact,3033082,1958982,113948,240293,40471,58489,2475209,116807,13
+clique-32-9,10,32,9,threshold,sort,exact,2988686,1958982,113948,264420,52369,23415,2535250,39230,13
+clique-32-9,10,32,9,threshold,sweep,exact,1504003,1958982,111820,174954,6730,38689,1201555,34993,9
+clique-32-9,10,32,9,interval,sweep,exact,29769618,"(Fraction(-6043, 16000), Fraction(104837, 280000))",,,,,,,
+clique-32-9,10,32,9,interval,monge,exact,30929029,"(Fraction(-6043, 16000), Fraction(104837, 280000))",,,,,,,
+clique-32-9,10,32,9,interval,B,exact,72581930,"(Fraction(-6043, 16000), Fraction(104837, 280000))",,,,,,,
+clique-32-9,10,32,9,interval,sort,exact,41060747,"(Fraction(-6043, 16000), Fraction(104837, 280000))",,,,,,,
+clique-32-9,10,32,9,interval,heap,exact,40369322,"(Fraction(-6043, 16000), Fraction(104837, 280000))",,,,,,,
+matching-32-8,0,32,8,threshold,sort,exact,2832048,1293269,65812,192741,30616,13010,2546587,18799,14
+matching-32-8,0,32,8,threshold,heap,exact,2801633,1293269,65812,236006,32980,35714,2445545,18398,14
+matching-32-8,0,32,8,threshold,sweep,exact,1831097,1293269,61988,229837,6530,57457,1488609,16575,8
+matching-32-8,0,32,8,threshold,monge,exact,2152152,1293269,65764,212390,32389,24096,1828122,19389,8
+matching-32-8,0,32,8,threshold,B,exact,2083898,1293269,36048,,,,,,
+matching-32-8,0,32,8,interval,monge,exact,3349120,"(Fraction(-2803, 5000), Fraction(275409, 700000))",70208,,,,,,
+matching-32-8,0,32,8,interval,heap,exact,4502523,"(Fraction(-2803, 5000), Fraction(275409, 700000))",70272,,,,,,
+matching-32-8,0,32,8,interval,sort,exact,4003118,"(Fraction(-2803, 5000), Fraction(275409, 700000))",70272,,,,,,
+matching-32-8,0,32,8,interval,sweep,exact,3159064,"(Fraction(-2803, 5000), Fraction(275409, 700000))",66880,,,,,,
+matching-32-8,0,32,8,interval,B,exact,3721632,"(Fraction(-2803, 5000), Fraction(275409, 700000))",41968,,,,,,
+matching-32-8,1,32,8,threshold,heap,exact,2976937,2078059,70108,424371,36746,36495,2417683,24547,11
+matching-32-8,1,32,8,threshold,monge,exact,1950918,2078059,70076,226403,32479,23525,1614119,21643,8
+matching-32-8,1,32,8,threshold,sweep,exact,2228487,2078059,66300,210798,6801,36855,1916636,23395,8
+matching-32-8,1,32,8,threshold,sort,exact,2635492,2078059,70108,207023,32639,17657,2323010,23375,11
+matching-32-8,1,32,8,threshold,B,exact,2929166,2078059,37128,,,,,,
+matching-32-8,1,32,8,interval,sweep,exact,4981277,"(Fraction(-333767, 600000), Fraction(10913, 20000))",,,,,,,
+matching-32-8,1,32,8,interval,monge,exact,5025313,"(Fraction(-333767, 600000), Fraction(10913, 20000))",,,,,,,
+matching-32-8,1,32,8,interval,heap,exact,6525288,"(Fraction(-333767, 600000), Fraction(10913, 20000))",,,,,,,
+matching-32-8,1,32,8,interval,sort,exact,6297654,"(Fraction(-333767, 600000), Fraction(10913, 20000))",,,,,,,
+matching-32-8,1,32,8,interval,B,exact,17233047,"(Fraction(-333767, 600000), Fraction(10913, 20000))",,,,,,,
+matching-32-8,2,32,8,threshold,heap,exact,5211634,547911,71100,318802,84347,46831,4682474,29575,15
+matching-32-8,2,32,8,threshold,sort,exact,3290923,547911,71100,225140,32379,17096,2964710,18317,15
+matching-32-8,2,32,8,threshold,B,exact,4526949,547911,39184,,,,,,
+matching-32-8,2,32,8,threshold,monge,exact,2029817,547911,71036,233513,33741,24547,1684996,18378,8
+matching-32-8,2,32,8,threshold,sweep,exact,2014543,547911,67260,213622,6480,38528,1707029,16425,8
+matching-32-8,2,32,8,interval,sort,exact,4554874,"(Fraction(-47041, 100000), Fraction(1547, 6250))",,,,,,,
+matching-32-8,2,32,8,interval,heap,exact,4533051,"(Fraction(-47041, 100000), Fraction(1547, 6250))",,,,,,,
+matching-32-8,2,32,8,interval,sweep,exact,3030354,"(Fraction(-47041, 100000), Fraction(1547, 6250))",,,,,,,
+matching-32-8,2,32,8,interval,B,exact,6406218,"(Fraction(-47041, 100000), Fraction(1547, 6250))",,,,,,,
+matching-32-8,2,32,8,interval,monge,exact,3565612,"(Fraction(-47041, 100000), Fraction(1547, 6250))",,,,,,,
+matching-32-8,3,32,8,threshold,B,exact,1953117,1972399,36552,,,,,,
+matching-32-8,3,32,8,threshold,monge,exact,2772475,1972399,70396,316558,191098,129756,2013379,29895,8
+matching-32-8,3,32,8,threshold,heap,exact,2969411,1972399,70444,208074,32128,37196,2638493,21562,14
+matching-32-8,3,32,8,threshold,sweep,exact,2025116,1972399,66620,251820,7121,61523,1648398,22263,8
+matching-32-8,3,32,8,threshold,sort,exact,2941809,1972399,70444,213232,32589,15413,2612493,35153,14
+matching-32-8,3,32,8,interval,sweep,exact,2659975,"(Fraction(-83301, 250000), Fraction(877, 1600))",,,,,,,
+matching-32-8,3,32,8,interval,sort,exact,3110545,"(Fraction(-83301, 250000), Fraction(877, 1600))",,,,,,,
+matching-32-8,3,32,8,interval,B,exact,8100486,"(Fraction(-83301, 250000), Fraction(877, 1600))",,,,,,,
+matching-32-8,3,32,8,interval,monge,exact,2468666,"(Fraction(-83301, 250000), Fraction(877, 1600))",,,,,,,
+matching-32-8,3,32,8,interval,heap,exact,3205177,"(Fraction(-83301, 250000), Fraction(877, 1600))",,,,,,,
+matching-32-8,4,32,8,threshold,B,exact,1891485,1400926,38448,,,,,,
+matching-32-8,4,32,8,threshold,sweep,exact,1928210,1400926,66684,222947,6269,34312,1614517,20320,8
+matching-32-8,4,32,8,threshold,sort,exact,2851383,1400926,70556,209937,32158,16625,2542277,19971,14
+matching-32-8,4,32,8,threshold,heap,exact,2918555,1400926,70556,210468,33580,38408,2583340,21001,14
+matching-32-8,4,32,8,threshold,monge,exact,2035613,1400926,70460,213432,32930,40511,1698423,19259,8
+matching-32-8,4,32,8,interval,B,exact,2423638,"(Fraction(-157493, 400000), Fraction(50341, 120000))",,,,,,,
+matching-32-8,4,32,8,interval,monge,exact,1526183,"(Fraction(-157493, 400000), Fraction(50341, 120000))",,,,,,,
+matching-32-8,4,32,8,interval,sort,exact,1836332,"(Fraction(-157493, 400000), Fraction(50341, 120000))",,,,,,,
+matching-32-8,4,32,8,interval,heap,exact,1721389,"(Fraction(-157493, 400000), Fraction(50341, 120000))",,,,,,,
+matching-32-8,4,32,8,interval,sweep,exact,1463749,"(Fraction(-157493, 400000), Fraction(50341, 120000))",,,,,,,
+matching-32-8,5,32,8,threshold,heap,exact,2785784,1545957,71940,196717,31157,27802,2478450,20461,11
+matching-32-8,5,32,8,threshold,sweep,exact,2171127,1545957,68132,226812,7421,38448,1843883,20511,8
+matching-32-8,5,32,8,threshold,monge,exact,2100440,1545957,71908,207072,32259,22073,1787147,19330,8
+matching-32-8,5,32,8,threshold,B,exact,3763511,1545957,38440,,,,,,
+matching-32-8,5,32,8,threshold,sort,exact,2766335,1545957,71940,238741,33190,17226,2400814,39599,11
+matching-32-8,5,32,8,interval,sort,exact,9408219,"(Fraction(-256041, 500000), Fraction(7303, 15000))",,,,,,,
+matching-32-8,5,32,8,interval,heap,exact,9555892,"(Fraction(-256041, 500000), Fraction(7303, 15000))",,,,,,,
+matching-32-8,5,32,8,interval,monge,exact,6255552,"(Fraction(-256041, 500000), Fraction(7303, 15000))",,,,,,,
+matching-32-8,5,32,8,interval,sweep,exact,6105745,"(Fraction(-256041, 500000), Fraction(7303, 15000))",,,,,,,
+matching-32-8,5,32,8,interval,B,exact,15416097,"(Fraction(-256041, 500000), Fraction(7303, 15000))",,,,,,,
+matching-32-8,6,32,8,threshold,monge,exact,2864403,1486839,69420,354886,51367,29695,2341794,35294,8
+matching-32-8,6,32,8,threshold,heap,exact,3418179,1486839,69484,215996,33590,66841,3041531,21792,16
+matching-32-8,6,32,8,threshold,sort,exact,3239619,1486839,69484,212160,33130,17046,2921669,20481,16
+matching-32-8,6,32,8,threshold,sweep,exact,2852845,1486839,65644,366544,10145,53892,2350618,27671,8
+matching-32-8,6,32,8,threshold,B,exact,2221033,1486839,37048,,,,,,
+matching-32-8,6,32,8,interval,sort,exact,6403985,"(Fraction(-53117, 125000), Fraction(7674, 15625))",,,,,,,
+matching-32-8,6,32,8,interval,sweep,exact,5340841,"(Fraction(-53117, 125000), Fraction(7674, 15625))",,,,,,,
+matching-32-8,6,32,8,interval,B,exact,10993362,"(Fraction(-53117, 125000), Fraction(7674, 15625))",,,,,,,
+matching-32-8,6,32,8,interval,monge,exact,5131815,"(Fraction(-53117, 125000), Fraction(7674, 15625))",,,,,,,
+matching-32-8,6,32,8,interval,heap,exact,8048958,"(Fraction(-53117, 125000), Fraction(7674, 15625))",,,,,,,
+matching-32-8,7,32,8,threshold,B,exact,2212950,1561184,39128,,,,,,
+matching-32-8,7,32,8,threshold,sweep,exact,1998396,1561184,68884,254965,9504,86390,1588488,21733,8
+matching-32-8,7,32,8,threshold,monge,exact,2075152,1561184,72660,223417,32639,23345,1738745,21382,8
+matching-32-8,7,32,8,threshold,sort,exact,3799074,1561184,72724,212310,31928,16856,3478630,21432,16
+matching-32-8,7,32,8,threshold,heap,exact,3532231,1561184,72724,214123,31998,37697,3190315,20591,16
+matching-32-8,7,32,8,interval,heap,exact,3893306,"(Fraction(-93231, 200000), Fraction(242483, 600000))",,,,,,,
+matching-32-8,7,32,8,interval,monge,exact,3220631,"(Fraction(-93231, 200000), Fraction(242483, 600000))",,,,,,,
+matching-32-8,7,32,8,interval,sweep,exact,3448755,"(Fraction(-93231, 200000), Fraction(242483, 600000))",,,,,,,
+matching-32-8,7,32,8,interval,B,exact,6054828,"(Fraction(-93231, 200000), Fraction(242483, 600000))",,,,,,,
+matching-32-8,7,32,8,interval,sort,exact,3848158,"(Fraction(-93231, 200000), Fraction(242483, 600000))",,,,,,,
+matching-32-8,8,32,8,threshold,sweep,exact,1993910,1025407,63836,195225,5448,29435,1716811,16294,8
+matching-32-8,8,32,8,threshold,B,exact,2690241,1025407,37936,,,,,,
+matching-32-8,8,32,8,threshold,heap,exact,3348073,1025407,67708,255585,33461,39179,2936622,23466,14
+matching-32-8,8,32,8,threshold,monge,exact,2405450,1025407,67612,286743,64387,24087,1974730,21673,8
+matching-32-8,8,32,8,threshold,sort,exact,3624050,1025407,67708,325462,36846,51477,3037115,23405,14
+matching-32-8,8,32,8,interval,sweep,exact,5765541,"(Fraction(-225773, 400000), Fraction(227249, 500000))",,,,,,,
+matching-32-8,8,32,8,interval,B,exact,11779949,"(Fraction(-225773, 400000), Fraction(227249, 500000))",,,,,,,
+matching-32-8,8,32,8,interval,monge,exact,5375203,"(Fraction(-225773, 400000), Fraction(227249, 500000))",,,,,,,
+matching-32-8,8,32,8,interval,sort,exact,6826693,"(Fraction(-225773, 400000), Fraction(227249, 500000))",,,,,,,
+matching-32-8,8,32,8,interval,heap,exact,7119325,"(Fraction(-225773, 400000), Fraction(227249, 500000))",,,,,,,
+matching-32-8,9,32,8,threshold,sweep,exact,1826276,2125675,69076,197648,6060,34502,1536348,20942,8
+matching-32-8,9,32,8,threshold,sort,exact,3001890,2125675,70300,208525,31978,17266,2689710,22153,14
+matching-32-8,9,32,8,threshold,monge,exact,2031175,2125675,72852,209506,32369,24257,1709089,21593,8
+matching-32-8,9,32,8,threshold,heap,exact,3171176,2125675,70300,285320,41112,38128,2749069,24527,14
+matching-32-8,9,32,8,threshold,B,exact,2085688,2125675,36824,,,,,,
+matching-32-8,9,32,8,interval,B,exact,4814416,"(Fraction(-46919, 100000), Fraction(422589, 700000))",,,,,,,
+matching-32-8,9,32,8,interval,sweep,exact,3591701,"(Fraction(-46919, 100000), Fraction(422589, 700000))",,,,,,,
+matching-32-8,9,32,8,interval,monge,exact,3107109,"(Fraction(-46919, 100000), Fraction(422589, 700000))",,,,,,,
+matching-32-8,9,32,8,interval,sort,exact,3695818,"(Fraction(-46919, 100000), Fraction(422589, 700000))",,,,,,,
+matching-32-8,9,32,8,interval,heap,exact,3638461,"(Fraction(-46919, 100000), Fraction(422589, 700000))",,,,,,,
+matching-32-8,10,32,8,threshold,sweep,exact,2058767,802689,62172,192621,5628,40602,1772074,18368,8
+matching-32-8,10,32,8,threshold,heap,exact,3191807,802689,66036,281775,33981,37307,2785333,20431,13
+matching-32-8,10,32,8,threshold,monge,exact,2030485,802689,65948,213522,32589,24627,1711984,16475,8
+matching-32-8,10,32,8,threshold,B,exact,2216205,802689,37056,,,,,,
+matching-32-8,10,32,8,threshold,sort,exact,3059157,802689,66036,242045,33460,17327,2685022,21472,13
+matching-32-8,10,32,8,interval,monge,exact,4291978,"(Fraction(-64043, 120000), Fraction(67931, 200000))",,,,,,,
+matching-32-8,10,32,8,interval,sort,exact,5262032,"(Fraction(-64043, 120000), Fraction(67931, 200000))",,,,,,,
+matching-32-8,10,32,8,interval,heap,exact,5089361,"(Fraction(-64043, 120000), Fraction(67931, 200000))",,,,,,,
+matching-32-8,10,32,8,interval,B,exact,6697088,"(Fraction(-64043, 120000), Fraction(67931, 200000))",,,,,,,
+matching-32-8,10,32,8,interval,sweep,exact,3850212,"(Fraction(-64043, 120000), Fraction(67931, 200000))",,,,,,,
+ABB,iofrol_all:65,39,5,threshold,sweep,exact,218069,879641529,11748,36355,9595,28082,92339,24217,5
+ABB,iofrol_all:65,39,5,threshold,B,exact,334504,879641529,10240,,,,,,
+ABB,iofrol_all:65,39,5,threshold,monge,exact,244749,879641529,17164,33561,62094,26179,86951,20341,5
+ABB,iofrol_all:65,39,5,threshold,sort,exact,237057,879641529,17172,31117,30546,13731,127072,19589,6
+ABB,iofrol_all:65,39,5,threshold,heap,exact,214434,879641529,17172,30315,30476,23075,96455,18749,6
+ABB,iofrol_all:65,39,5,interval,B,exact,549389,"(Fraction(-146941963, 206157072), Fraction(147828509, 240516584))",10560,,,,,,
+ABB,iofrol_all:65,39,5,interval,heap,exact,477681,"(Fraction(-146941963, 206157072), Fraction(147828509, 240516584))",12400,,,,,,
+ABB,iofrol_all:65,39,5,interval,sort,exact,429118,"(Fraction(-146941963, 206157072), Fraction(147828509, 240516584))",12400,,,,,,
+ABB,iofrol_all:65,39,5,interval,sweep,exact,443730,"(Fraction(-146941963, 206157072), Fraction(147828509, 240516584))",8768,,,,,,
+ABB,iofrol_all:65,39,5,interval,monge,exact,431031,"(Fraction(-146941963, 206157072), Fraction(147828509, 240516584))",12376,,,,,,
+ABB,iofrol_all:65,39,5,session,heap,exact,2214763,"[(Fraction(-146941963, 206157072), Fraction(5812951, 9370776)), (26, 27), (Fraction(-113881313, 171797560), Fraction(5812951, 9370776)), (26, 38), (Fraction(-2567293, 4294939), Fraction(5812951, 9370776)), (26, 32), (Fraction(-36242601, 68719024), Fraction(5812951, 9370776))]",14032,,,,,,
+ABB,iofrol_all:65,39,5,session,sweep,exact,2086168,"[(Fraction(-146941963, 206157072), Fraction(5812951, 9370776)), (26, 27), (Fraction(-113881313, 171797560), Fraction(5812951, 9370776)), (26, 38), (Fraction(-2567293, 4294939), Fraction(5812951, 9370776)), (26, 32), (Fraction(-36242601, 68719024), Fraction(5812951, 9370776))]",13784,,,,,,
+ABB,iofrol_all:65,39,5,session,B,exact,2069813,"[(Fraction(-146941963, 206157072), Fraction(5812951, 9370776)), (26, 27), (Fraction(-113881313, 171797560), Fraction(5812951, 9370776)), (26, 38), (Fraction(-2567293, 4294939), Fraction(5812951, 9370776)), (26, 32), (Fraction(-36242601, 68719024), Fraction(5812951, 9370776))]",13712,,,,,,
+ABB,iofrol_all:65,39,5,session,monge,exact,2127391,"[(Fraction(-146941963, 206157072), Fraction(5812951, 9370776)), (26, 27), (Fraction(-113881313, 171797560), Fraction(5812951, 9370776)), (26, 38), (Fraction(-2567293, 4294939), Fraction(5812951, 9370776)), (26, 32), (Fraction(-36242601, 68719024), Fraction(5812951, 9370776))]",13680,,,,,,
+ABB,iofrol_all:65,39,5,session,sort,exact,1964535,"[(Fraction(-146941963, 206157072), Fraction(5812951, 9370776)), (26, 27), (Fraction(-113881313, 171797560), Fraction(5812951, 9370776)), (26, 38), (Fraction(-2567293, 4294939), Fraction(5812951, 9370776)), (26, 32), (Fraction(-36242601, 68719024), Fraction(5812951, 9370776))]",13680,,,,,,
+ABB,iofrol_all:71,10,5,threshold,heap,exact,129215,-2,7028,36265,8693,2164,60661,7752,5
+ABB,iofrol_all:71,10,5,threshold,sort,exact,100763,-2,7028,24928,7241,801,52509,5969,5
+ABB,iofrol_all:71,10,5,threshold,B,exact,124297,-2,6576,,,,,,
+ABB,iofrol_all:71,10,5,threshold,sweep,exact,106931,-2,7508,23956,2003,12418,53882,5989,5
+ABB,iofrol_all:71,10,5,threshold,monge,exact,93981,-2,7028,21493,6630,841,51799,5568,5
+ABB,iofrol_all:71,10,5,interval,B,exact,148594,"(Fraction(0, 1), Fraction(0, 1))",5808,,,,,,
+ABB,iofrol_all:71,10,5,interval,heap,exact,123577,"(Fraction(0, 1), Fraction(0, 1))",4392,,,,,,
+ABB,iofrol_all:71,10,5,interval,sort,exact,105500,"(Fraction(0, 1), Fraction(0, 1))",4392,,,,,,
+ABB,iofrol_all:71,10,5,interval,monge,exact,213873,"(Fraction(0, 1), Fraction(0, 1))",4384,,,,,,
+ABB,iofrol_all:71,10,5,interval,sweep,exact,147183,"(Fraction(0, 1), Fraction(0, 1))",4328,,,,,,
+ABB,iofrol_all:71,10,5,session,sort,exact,680577,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6040,,,,,,
+ABB,iofrol_all:71,10,5,session,heap,exact,669781,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6040,,,,,,
+ABB,iofrol_all:71,10,5,session,monge,exact,684233,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6032,,,,,,
+ABB,iofrol_all:71,10,5,session,B,exact,832908,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8296,,,,,,
+ABB,iofrol_all:71,10,5,session,sweep,exact,709031,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6072,,,,,,
+ABB,iofrol_all:74,34,4,threshold,monge,exact,117016,46163861,11700,18808,24617,16766,29855,14021,4
+ABB,iofrol_all:74,34,4,threshold,heap,exact,111949,46163861,11596,16675,21933,17627,32569,12859,5
+ABB,iofrol_all:74,34,4,threshold,sweep,exact,97126,46163861,7900,20411,6921,19009,27872,12619,4
+ABB,iofrol_all:74,34,4,threshold,sort,exact,101313,46163861,11596,15954,22204,9414,31638,12509,5
+ABB,iofrol_all:74,34,4,threshold,B,exact,136186,46163861,8072,,,,,,
+ABB,iofrol_all:74,34,4,interval,sweep,exact,550190,"(Fraction(-17478571, 32230956), Fraction(9744047, 64461912))",9336,,,,,,
+ABB,iofrol_all:74,34,4,interval,sort,exact,747638,"(Fraction(-17478571, 32230956), Fraction(9744047, 64461912))",12912,,,,,,
+ABB,iofrol_all:74,34,4,interval,monge,exact,641779,"(Fraction(-17478571, 32230956), Fraction(9744047, 64461912))",12824,,,,,,
+ABB,iofrol_all:74,34,4,interval,heap,exact,676231,"(Fraction(-17478571, 32230956), Fraction(9744047, 64461912))",12856,,,,,,
+ABB,iofrol_all:74,34,4,interval,B,exact,875983,"(Fraction(-17478571, 32230956), Fraction(9744047, 64461912))",11788,,,,,,
+ABB,iofrol_all:74,34,4,session,heap,exact,2429727,"[(Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 33), (Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 23), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304)), (8, 28), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304))]",20304,,,,,,
+ABB,iofrol_all:74,34,4,session,sort,exact,2376907,"[(Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 33), (Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 23), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304)), (8, 28), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304))]",20360,,,,,,
+ABB,iofrol_all:74,34,4,session,sweep,exact,2232369,"[(Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 33), (Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 23), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304)), (8, 28), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304))]",16128,,,,,,
+ABB,iofrol_all:74,34,4,session,B,exact,2507525,"[(Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 33), (Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 23), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304)), (8, 28), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304))]",18696,,,,,,
+ABB,iofrol_all:74,34,4,session,monge,exact,2883723,"[(Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 33), (Fraction(-46835659, 80577390), Fraction(8287279, 48346434)), (3, 23), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304)), (8, 28), (Fraction(-11564359, 21487304), Fraction(2220253, 21487304))]",20264,,,,,,
+ABB,iofrol_all:75,37,5,threshold,B,exact,210568,-2,8296,,,,,,
+ABB,iofrol_all:75,37,5,threshold,sort,exact,158079,-2,14260,30446,27912,7572,54522,9404,5
+ABB,iofrol_all:75,37,5,threshold,heap,exact,142525,-2,14260,27071,25960,15823,53852,8603,5
+ABB,iofrol_all:75,37,5,threshold,sweep,exact,128934,-2,9476,25529,5479,25879,53981,8082,5
+ABB,iofrol_all:75,37,5,threshold,monge,exact,146331,-2,14252,27512,26159,18137,54463,8422,5
+ABB,iofrol_all:75,37,5,interval,sort,exact,205370,"(Fraction(0, 1), Fraction(0, 1))",10616,,,,,,
+ABB,iofrol_all:75,37,5,interval,B,exact,205420,"(Fraction(0, 1), Fraction(0, 1))",8296,,,,,,
+ABB,iofrol_all:75,37,5,interval,heap,exact,192571,"(Fraction(0, 1), Fraction(0, 1))",10616,,,,,,
+ABB,iofrol_all:75,37,5,interval,sweep,exact,168754,"(Fraction(0, 1), Fraction(0, 1))",7192,,,,,,
+ABB,iofrol_all:75,37,5,interval,monge,exact,189376,"(Fraction(0, 1), Fraction(0, 1))",10608,,,,,,
+ABB,iofrol_all:75,37,5,session,heap,exact,834029,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8416,,,,,,
+ABB,iofrol_all:75,37,5,session,sort,exact,791023,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8416,,,,,,
+ABB,iofrol_all:75,37,5,session,B,exact,764814,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8416,,,,,,
+ABB,iofrol_all:75,37,5,session,monge,exact,1322536,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8416,,,,,,
+ABB,iofrol_all:75,37,5,session,sweep,exact,813839,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8416,,,,,,
+ABB,iofrol_all:78,11,5,threshold,heap,exact,157037,-2,7164,34331,10155,13641,78168,7651,5
+ABB,iofrol_all:78,11,5,threshold,monge,exact,102375,-2,7156,22584,7051,7291,51037,5689,5
+ABB,iofrol_all:78,11,5,threshold,sort,exact,96636,-2,7164,22353,6600,4186,50767,5368,5
+ABB,iofrol_all:78,11,5,threshold,B,exact,139661,-2,6664,,,,,,
+ABB,iofrol_all:78,11,5,threshold,sweep,exact,113541,-2,7500,25318,2074,16054,54873,5788,5
+ABB,iofrol_all:78,11,5,interval,heap,exact,137397,"(Fraction(0, 1), Fraction(0, 1))",4840,,,,,,
+ABB,iofrol_all:78,11,5,interval,sweep,exact,106140,"(Fraction(0, 1), Fraction(0, 1))",4680,,,,,,
+ABB,iofrol_all:78,11,5,interval,B,exact,126841,"(Fraction(0, 1), Fraction(0, 1))",5800,,,,,,
+ABB,iofrol_all:78,11,5,interval,monge,exact,120001,"(Fraction(0, 1), Fraction(0, 1))",4832,,,,,,
+ABB,iofrol_all:78,11,5,interval,sort,exact,102214,"(Fraction(0, 1), Fraction(0, 1))",4840,,,,,,
+ABB,iofrol_all:78,11,5,session,sweep,exact,748660,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6744,,,,,,
+ABB,iofrol_all:78,11,5,session,sort,exact,908441,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6744,,,,,,
+ABB,iofrol_all:78,11,5,session,heap,exact,742380,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6744,,,,,,
+ABB,iofrol_all:78,11,5,session,B,exact,876643,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8640,,,,,,
+ABB,iofrol_all:78,11,5,session,monge,exact,757473,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",6736,,,,,,
+ABB,iofrol_all:79,6,4,threshold,heap,exact,49314,-2,4036,14542,3866,661,13651,5658,2
+ABB,iofrol_all:79,6,4,threshold,B,exact,56635,-2,4072,,,,,,
+ABB,iofrol_all:79,6,4,threshold,sweep,exact,48844,-2,4548,14502,1573,8142,12158,4727,2
+ABB,iofrol_all:79,6,4,threshold,monge,exact,37457,-2,4036,12369,3425,621,10866,4166,2
+ABB,iofrol_all:79,6,4,threshold,sort,exact,35103,-2,4036,11107,3105,541,10876,3786,2
+ABB,iofrol_all:79,6,4,interval,sweep,exact,222696,"(Fraction(0, 1), Fraction(0, 1))",5296,,,,,,
+ABB,iofrol_all:79,6,4,interval,monge,exact,177438,"(Fraction(0, 1), Fraction(0, 1))",4784,,,,,,
+ABB,iofrol_all:79,6,4,interval,sort,exact,172410,"(Fraction(0, 1), Fraction(0, 1))",4784,,,,,,
+ABB,iofrol_all:79,6,4,interval,heap,exact,243938,"(Fraction(0, 1), Fraction(0, 1))",4784,,,,,,
+ABB,iofrol_all:79,6,4,interval,B,exact,238780,"(Fraction(0, 1), Fraction(0, 1))",6008,,,,,,
+ABB,iofrol_all:79,6,4,session,heap,exact,515277,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",5120,,,,,,
+ABB,iofrol_all:79,6,4,session,sort,exact,458472,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",5120,,,,,,
+ABB,iofrol_all:79,6,4,session,monge,exact,443038,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",5120,,,,,,
+ABB,iofrol_all:79,6,4,session,B,exact,469379,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",7208,,,,,,
+ABB,iofrol_all:79,6,4,session,sweep,exact,529629,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",5504,,,,,,
+ABB,iofrol_all:81,6,4,threshold,B,exact,53140,-2,4136,,,,,,
+ABB,iofrol_all:81,6,4,threshold,sweep,exact,46841,-2,4548,14863,1652,3776,12619,5228,2
+ABB,iofrol_all:81,6,4,threshold,heap,exact,47812,-2,4036,16535,4417,721,12950,5067,2
+ABB,iofrol_all:81,6,4,threshold,monge,exact,37497,-2,4036,12299,3535,551,10927,4026,2
+ABB,iofrol_all:81,6,4,threshold,sort,exact,57647,-2,4036,11317,2964,441,10916,25529,2
+ABB,iofrol_all:81,6,4,interval,B,exact,234323,"(Fraction(0, 1), Fraction(0, 1))",6064,,,,,,
+ABB,iofrol_all:81,6,4,interval,monge,exact,216987,"(Fraction(0, 1), Fraction(0, 1))",4784,,,,,,
+ABB,iofrol_all:81,6,4,interval,sort,exact,258490,"(Fraction(0, 1), Fraction(0, 1))",4784,,,,,,
+ABB,iofrol_all:81,6,4,interval,sweep,exact,293804,"(Fraction(0, 1), Fraction(0, 1))",5296,,,,,,
+ABB,iofrol_all:81,6,4,interval,heap,exact,387665,"(Fraction(0, 1), Fraction(0, 1))",4784,,,,,,
+ABB,iofrol_all:81,6,4,session,monge,exact,314374,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",3272,,,,,,
+ABB,iofrol_all:81,6,4,session,sweep,exact,182986,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",3272,,,,,,
+ABB,iofrol_all:81,6,4,session,B,exact,210658,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",3272,,,,,,
+ABB,iofrol_all:81,6,4,session,heap,exact,191629,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",3272,,,,,,
+ABB,iofrol_all:81,6,4,session,sort,exact,263768,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",3272,,,,,,
+ABB,iofrol_all:83,14,5,threshold,sort,exact,228795,-2,8316,130036,12128,6009,58448,7942,5
+ABB,iofrol_all:83,14,5,threshold,heap,exact,114182,-2,8316,24116,9494,11828,53200,6610,5
+ABB,iofrol_all:83,14,5,threshold,monge,exact,108183,-2,8308,23456,9334,8303,52920,5899,5
+ABB,iofrol_all:83,14,5,threshold,B,exact,146171,-2,6664,,,,,,
+ABB,iofrol_all:83,14,5,threshold,sweep,exact,116295,-2,7852,26740,2784,15083,54923,6640,5
+ABB,iofrol_all:83,14,5,interval,B,exact,144608,"(Fraction(0, 1), Fraction(0, 1))",6648,,,,,,
+ABB,iofrol_all:83,14,5,interval,heap,exact,135324,"(Fraction(0, 1), Fraction(0, 1))",5656,,,,,,
+ABB,iofrol_all:83,14,5,interval,monge,exact,122144,"(Fraction(0, 1), Fraction(0, 1))",5648,,,,,,
+ABB,iofrol_all:83,14,5,interval,sort,exact,106490,"(Fraction(0, 1), Fraction(0, 1))",5656,,,,,,
+ABB,iofrol_all:83,14,5,interval,sweep,exact,108393,"(Fraction(0, 1), Fraction(0, 1))",5016,,,,,,
+ABB,iofrol_all:83,14,5,session,sort,exact,824204,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8480,,,,,,
+ABB,iofrol_all:83,14,5,session,heap,exact,956663,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8480,,,,,,
+ABB,iofrol_all:83,14,5,session,B,exact,804304,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8760,,,,,,
+ABB,iofrol_all:83,14,5,session,monge,exact,1177758,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8472,,,,,,
+ABB,iofrol_all:83,14,5,session,sweep,exact,821650,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8032,,,,,,
+ABB,iofrol_all:86,6,4,threshold,sort,exact,52840,2373914,4668,14632,4036,811,15453,6971,2
+ABB,iofrol_all:86,6,4,threshold,heap,exact,40931,2373914,4668,12289,3164,541,13080,5468,2
+ABB,iofrol_all:86,6,4,threshold,sweep,exact,48944,2373914,5180,15133,1542,3946,14201,6130,2
+ABB,iofrol_all:86,6,4,threshold,B,exact,57066,2373914,4768,,,,,,
+ABB,iofrol_all:86,6,4,threshold,monge,exact,44768,2373914,4668,13501,3846,741,13560,6140,2
+ABB,iofrol_all:86,6,4,interval,monge,exact,199311,"(Fraction(-1641699, 6367840), Fraction(395653, 3183920))",4420,,,,,,
+ABB,iofrol_all:86,6,4,interval,sort,exact,218119,"(Fraction(-1641699, 6367840), Fraction(395653, 3183920))",4340,,,,,,
+ABB,iofrol_all:86,6,4,interval,sweep,exact,188375,"(Fraction(-1641699, 6367840), Fraction(395653, 3183920))",4668,,,,,,
+ABB,iofrol_all:86,6,4,interval,heap,exact,192590,"(Fraction(-1641699, 6367840), Fraction(395653, 3183920))",4284,,,,,,
+ABB,iofrol_all:86,6,4,interval,B,exact,245009,"(Fraction(-1641699, 6367840), Fraction(395653, 3183920))",5964,,,,,,
+ABB,iofrol_all:86,6,4,session,sort,exact,353844,"[(Fraction(-231111, 795980), Fraction(253409, 795980)), (3, 4), (Fraction(-231111, 795980), Fraction(46991, 318392)), (3, 5), (Fraction(-606803, 2387940), Fraction(28479, 795980)), (0, 1), (Fraction(-606803, 2387940), Fraction(-8021, 159196))]",5388,,,,,,
+ABB,iofrol_all:86,6,4,session,heap,exact,300484,"[(Fraction(-231111, 795980), Fraction(253409, 795980)), (3, 4), (Fraction(-231111, 795980), Fraction(46991, 318392)), (3, 5), (Fraction(-606803, 2387940), Fraction(28479, 795980)), (0, 1), (Fraction(-606803, 2387940), Fraction(-8021, 159196))]",5388,,,,,,
+ABB,iofrol_all:86,6,4,session,sweep,exact,310018,"[(Fraction(-231111, 795980), Fraction(253409, 795980)), (3, 4), (Fraction(-231111, 795980), Fraction(46991, 318392)), (3, 5), (Fraction(-606803, 2387940), Fraction(28479, 795980)), (0, 1), (Fraction(-606803, 2387940), Fraction(-8021, 159196))]",5644,,,,,,
+ABB,iofrol_all:86,6,4,session,B,exact,340854,"[(Fraction(-231111, 795980), Fraction(253409, 795980)), (3, 4), (Fraction(-231111, 795980), Fraction(46991, 318392)), (3, 5), (Fraction(-606803, 2387940), Fraction(28479, 795980)), (0, 1), (Fraction(-606803, 2387940), Fraction(-8021, 159196))]",6780,,,,,,
+ABB,iofrol_all:86,6,4,session,monge,exact,310098,"[(Fraction(-231111, 795980), Fraction(253409, 795980)), (3, 4), (Fraction(-231111, 795980), Fraction(46991, 318392)), (3, 5), (Fraction(-606803, 2387940), Fraction(28479, 795980)), (0, 1), (Fraction(-606803, 2387940), Fraction(-8021, 159196))]",5388,,,,,,
+ABB,iofrol_all:88,8,4,threshold,B,exact,67663,5832091,5368,,,,,,
+ABB,iofrol_all:88,8,4,threshold,heap,exact,66581,5832091,5084,16665,5658,731,25980,8072,4
+ABB,iofrol_all:88,8,4,threshold,sort,exact,52099,5832091,5084,12589,5017,561,21032,6440,4
+ABB,iofrol_all:88,8,4,threshold,monge,exact,48884,5832091,5084,11167,4266,441,20711,6771,4
+ABB,iofrol_all:88,8,4,threshold,sweep,exact,51738,5832091,5596,11428,1633,5939,20821,5779,4
+ABB,iofrol_all:88,8,4,interval,monge,exact,253723,"(Fraction(-3481085, 8737584), Fraction(1723147, 8737584))",4948,,,,,,
+ABB,iofrol_all:88,8,4,interval,B,exact,288124,"(Fraction(-3481085, 8737584), Fraction(1723147, 8737584))",7028,,,,,,
+ABB,iofrol_all:88,8,4,interval,sort,exact,260443,"(Fraction(-3481085, 8737584), Fraction(1723147, 8737584))",4900,,,,,,
+ABB,iofrol_all:88,8,4,interval,sweep,exact,233323,"(Fraction(-3481085, 8737584), Fraction(1723147, 8737584))",5028,,,,,,
+ABB,iofrol_all:88,8,4,interval,heap,exact,258460,"(Fraction(-3481085, 8737584), Fraction(1723147, 8737584))",4900,,,,,,
+ABB,iofrol_all:88,8,4,session,monge,exact,710833,"[(Fraction(-3636271, 8737584), Fraction(2602927, 6553188)), (5, 7), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 5), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 7), (Fraction(-1316021, 4368792), Fraction(1263403, 4368792))]",7064,,,,,,
+ABB,iofrol_all:88,8,4,session,sort,exact,681769,"[(Fraction(-3636271, 8737584), Fraction(2602927, 6553188)), (5, 7), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 5), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 7), (Fraction(-1316021, 4368792), Fraction(1263403, 4368792))]",7128,,,,,,
+ABB,iofrol_all:88,8,4,session,heap,exact,698314,"[(Fraction(-3636271, 8737584), Fraction(2602927, 6553188)), (5, 7), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 5), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 7), (Fraction(-1316021, 4368792), Fraction(1263403, 4368792))]",7016,,,,,,
+ABB,iofrol_all:88,8,4,session,sweep,exact,754679,"[(Fraction(-3636271, 8737584), Fraction(2602927, 6553188)), (5, 7), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 5), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 7), (Fraction(-1316021, 4368792), Fraction(1263403, 4368792))]",7144,,,,,,
+ABB,iofrol_all:88,8,4,session,B,exact,896904,"[(Fraction(-3636271, 8737584), Fraction(2602927, 6553188)), (5, 7), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 5), (Fraction(-1316021, 4368792), Fraction(2602927, 6553188)), (3, 7), (Fraction(-1316021, 4368792), Fraction(1263403, 4368792))]",9276,,,,,,
+ABB,iofrol_all:92,32,5,threshold,sweep,exact,174043,223668401,10356,31858,7632,23265,84187,11477,5
+ABB,iofrol_all:92,32,5,threshold,B,exact,252612,223668401,9672,,,,,,
+ABB,iofrol_all:92,32,5,threshold,sort,exact,168214,223668401,14340,30597,24998,9304,79750,11117,5
+ABB,iofrol_all:92,32,5,threshold,heap,exact,165099,223668401,14340,25629,22865,20451,75804,9475,5
+ABB,iofrol_all:92,32,5,threshold,monge,exact,167012,223668401,14332,29004,23546,17396,74793,10035,5
+ABB,iofrol_all:92,32,5,interval,heap,exact,287595,"(Fraction(-277757897, 331543740), Fraction(4970409, 16074848))",9692,,,,,,
+ABB,iofrol_all:92,32,5,interval,sweep,exact,259622,"(Fraction(-277757897, 331543740), Fraction(4970409, 16074848))",6940,,,,,,
+ABB,iofrol_all:92,32,5,interval,sort,exact,277249,"(Fraction(-277757897, 331543740), Fraction(4970409, 16074848))",9636,,,,,,
+ABB,iofrol_all:92,32,5,interval,B,exact,313113,"(Fraction(-277757897, 331543740), Fraction(4970409, 16074848))",8204,,,,,,
+ABB,iofrol_all:92,32,5,interval,monge,exact,276176,"(Fraction(-277757897, 331543740), Fraction(4970409, 16074848))",9628,,,,,,
+ABB,iofrol_all:92,32,5,session,sweep,exact,1706846,"[(Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 26), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 7), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 28), (Fraction(-41553501, 50233900), Fraction(25392461, 180842040))]",12128,,,,,,
+ABB,iofrol_all:92,32,5,session,B,exact,1827048,"[(Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 26), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 7), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 28), (Fraction(-41553501, 50233900), Fraction(25392461, 180842040))]",12532,,,,,,
+ABB,iofrol_all:92,32,5,session,sort,exact,1921210,"[(Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 26), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 7), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 28), (Fraction(-41553501, 50233900), Fraction(25392461, 180842040))]",13788,,,,,,
+ABB,iofrol_all:92,32,5,session,heap,exact,1811404,"[(Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 26), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 7), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 28), (Fraction(-41553501, 50233900), Fraction(25392461, 180842040))]",13788,,,,,,
+ABB,iofrol_all:92,32,5,session,monge,exact,1733476,"[(Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 26), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 7), (Fraction(-277757897, 331543740), Fraction(18887273, 45210510)), (5, 28), (Fraction(-41553501, 50233900), Fraction(25392461, 180842040))]",13780,,,,,,
+ABB,iofrol_all:94,34,5,threshold,B,exact,225020,142921884,9912,,,,,,
+ABB,iofrol_all:94,34,5,threshold,monge,exact,187984,142921884,15076,32379,26299,18248,81323,14942,5
+ABB,iofrol_all:94,34,5,threshold,sweep,exact,182134,142921884,10780,30376,7051,47171,71839,13059,5
+ABB,iofrol_all:94,34,5,threshold,heap,exact,184889,142921884,15084,27551,25759,24056,82495,12869,6
+ABB,iofrol_all:94,34,5,threshold,sort,exact,170958,142921884,15084,28613,25689,11287,79981,13089,6
+ABB,iofrol_all:94,34,5,interval,monge,exact,510470,"(Fraction(-42272977, 59903667), Fraction(31472751, 93183482))",10276,,,,,,
+ABB,iofrol_all:94,34,5,interval,heap,exact,507436,"(Fraction(-42272977, 59903667), Fraction(31472751, 93183482))",10204,,,,,,
+ABB,iofrol_all:94,34,5,interval,B,exact,551001,"(Fraction(-42272977, 59903667), Fraction(31472751, 93183482))",8892,,,,,,
+ABB,iofrol_all:94,34,5,interval,sort,exact,468327,"(Fraction(-42272977, 59903667), Fraction(31472751, 93183482))",10204,,,,,,
+ABB,iofrol_all:94,34,5,interval,sweep,exact,449649,"(Fraction(-42272977, 59903667), Fraction(31472751, 93183482))",7260,,,,,,
+ABB,iofrol_all:94,34,5,session,B,exact,2424870,"[(Fraction(-84950645, 119807334), Fraction(29745653, 79871556)), (1, 29), (Fraction(-73242727, 106495408), Fraction(25724363, 79871556)), (6, 31), (Fraction(-73242727, 106495408), Fraction(20363379, 66559630)), (6, 28), (Fraction(-4124748, 6655963), Fraction(20363379, 66559630))]",12708,,,,,,
+ABB,iofrol_all:94,34,5,session,monge,exact,2257266,"[(Fraction(-84950645, 119807334), Fraction(29745653, 79871556)), (1, 29), (Fraction(-73242727, 106495408), Fraction(25724363, 79871556)), (6, 31), (Fraction(-73242727, 106495408), Fraction(20363379, 66559630)), (6, 28), (Fraction(-4124748, 6655963), Fraction(20363379, 66559630))]",13404,,,,,,
+ABB,iofrol_all:94,34,5,session,sort,exact,2331078,"[(Fraction(-84950645, 119807334), Fraction(29745653, 79871556)), (1, 29), (Fraction(-73242727, 106495408), Fraction(25724363, 79871556)), (6, 31), (Fraction(-73242727, 106495408), Fraction(20363379, 66559630)), (6, 28), (Fraction(-4124748, 6655963), Fraction(20363379, 66559630))]",13404,,,,,,
+ABB,iofrol_all:94,34,5,session,heap,exact,2203085,"[(Fraction(-84950645, 119807334), Fraction(29745653, 79871556)), (1, 29), (Fraction(-73242727, 106495408), Fraction(25724363, 79871556)), (6, 31), (Fraction(-73242727, 106495408), Fraction(20363379, 66559630)), (6, 28), (Fraction(-4124748, 6655963), Fraction(20363379, 66559630))]",13404,,,,,,
+ABB,iofrol_all:94,34,5,session,sweep,exact,2086950,"[(Fraction(-84950645, 119807334), Fraction(29745653, 79871556)), (1, 29), (Fraction(-73242727, 106495408), Fraction(25724363, 79871556)), (6, 31), (Fraction(-73242727, 106495408), Fraction(20363379, 66559630)), (6, 28), (Fraction(-4124748, 6655963), Fraction(20363379, 66559630))]",12208,,,,,,
+ABB,iofrol_all:105,21,4,threshold,B,exact,158719,36347413,6808,,,,,,
+ABB,iofrol_all:105,21,4,threshold,sort,exact,167513,36347413,8884,20331,15924,7481,95224,15433,6
+ABB,iofrol_all:105,21,4,threshold,heap,exact,100061,36347413,8884,16234,13881,12659,36405,11537,6
+ABB,iofrol_all:105,21,4,threshold,monge,exact,87162,36347413,8868,15143,13551,11868,26840,11047,4
+ABB,iofrol_all:105,21,4,threshold,sweep,exact,119670,36347413,7108,18368,4917,42605,30536,12318,4
+ABB,iofrol_all:105,21,4,interval,sweep,exact,315907,"(Fraction(-4662742, 9840825), Fraction(9237143, 27554310))",6620,,,,,,
+ABB,iofrol_all:105,21,4,interval,monge,exact,332823,"(Fraction(-4662742, 9840825), Fraction(9237143, 27554310))",8036,,,,,,
+ABB,iofrol_all:105,21,4,interval,heap,exact,328306,"(Fraction(-4662742, 9840825), Fraction(9237143, 27554310))",7852,,,,,,
+ABB,iofrol_all:105,21,4,interval,sort,exact,411261,"(Fraction(-4662742, 9840825), Fraction(9237143, 27554310))",7852,,,,,,
+ABB,iofrol_all:105,21,4,interval,B,exact,537211,"(Fraction(-4662742, 9840825), Fraction(9237143, 27554310))",8436,,,,,,
+ABB,iofrol_all:105,21,4,session,sort,exact,2645893,"[(Fraction(-4662742, 9840825), Fraction(3585413, 9840825)), (2, 6), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 20), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 9), (Fraction(-1900723, 5904495), Fraction(31296, 102053))]",15752,,,,,,
+ABB,iofrol_all:105,21,4,session,heap,exact,2943903,"[(Fraction(-4662742, 9840825), Fraction(3585413, 9840825)), (2, 6), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 20), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 9), (Fraction(-1900723, 5904495), Fraction(31296, 102053))]",15752,,,,,,
+ABB,iofrol_all:105,21,4,session,sweep,exact,2825505,"[(Fraction(-4662742, 9840825), Fraction(3585413, 9840825)), (2, 6), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 20), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 9), (Fraction(-1900723, 5904495), Fraction(31296, 102053))]",14376,,,,,,
+ABB,iofrol_all:105,21,4,session,monge,exact,2744733,"[(Fraction(-4662742, 9840825), Fraction(3585413, 9840825)), (2, 6), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 20), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 9), (Fraction(-1900723, 5904495), Fraction(31296, 102053))]",15752,,,,,,
+ABB,iofrol_all:105,21,4,session,B,exact,2861269,"[(Fraction(-4662742, 9840825), Fraction(3585413, 9840825)), (2, 6), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 20), (Fraction(-4662742, 9840825), Fraction(31296, 102053)), (6, 9), (Fraction(-1900723, 5904495), Fraction(31296, 102053))]",19240,,,,,,
+ABB,iofrol_all:107,18,4,threshold,sort,exact,89425,-2,6716,22344,13330,6530,23335,8012,4
+ABB,iofrol_all:107,18,4,threshold,B,exact,84187,-2,4768,,,,,,
+ABB,iofrol_all:107,18,4,threshold,sweep,exact,102455,-2,5596,19129,3495,40452,21742,7281,4
+ABB,iofrol_all:107,18,4,threshold,heap,exact,68423,-2,6716,14512,11146,9695,19249,6049,4
+ABB,iofrol_all:107,18,4,threshold,monge,exact,72098,-2,6716,17426,11247,9695,18808,6269,4
+ABB,iofrol_all:107,18,4,interval,B,exact,159721,"(Fraction(0, 1), Fraction(0, 1))",6296,,,,,,
+ABB,iofrol_all:107,18,4,interval,sweep,exact,135164,"(Fraction(0, 1), Fraction(0, 1))",5208,,,,,,
+ABB,iofrol_all:107,18,4,interval,heap,exact,126592,"(Fraction(0, 1), Fraction(0, 1))",6232,,,,,,
+ABB,iofrol_all:107,18,4,interval,sort,exact,122324,"(Fraction(0, 1), Fraction(0, 1))",6232,,,,,,
+ABB,iofrol_all:107,18,4,interval,monge,exact,172470,"(Fraction(0, 1), Fraction(0, 1))",6224,,,,,,
+ABB,iofrol_all:107,18,4,session,monge,exact,1375566,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",9288,,,,,,
+ABB,iofrol_all:107,18,4,session,B,exact,2821899,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",9680,,,,,,
+ABB,iofrol_all:107,18,4,session,heap,exact,1727908,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",9296,,,,,,
+ABB,iofrol_all:107,18,4,session,sort,exact,1165870,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",9296,,,,,,
+ABB,iofrol_all:107,18,4,session,sweep,exact,1191068,"[(Fraction(0, 1), Fraction(0, 1)), (0, 1), (Fraction(0, 1), Fraction(0, 1)), (0, 2), (Fraction(0, 1), Fraction(0, 1)), (0, 3), (Fraction(0, 1), Fraction(0, 1))]",8464,,,,,,
+ABB,iofrol_all:110,34,5,threshold,B,exact,401166,121691389,10952,,,,,,
+ABB,iofrol_all:110,34,5,threshold,monge,exact,297739,121691389,15788,32669,35995,89034,112780,11798,5
+ABB,iofrol_all:110,34,5,threshold,sweep,exact,166542,121691389,11492,28864,6600,22844,85750,10455,5
+ABB,iofrol_all:110,34,5,threshold,heap,exact,260393,121691389,15796,29885,78208,27672,99050,11948,6
+ABB,iofrol_all:110,34,5,threshold,sort,exact,257088,121691389,15796,28553,25308,10756,167252,12499,6
+ABB,iofrol_all:110,34,5,interval,sort,exact,400084,"(Fraction(-91903345, 114322714), Fraction(4642103, 20785948))",9820,,,,,,
+ABB,iofrol_all:110,34,5,interval,heap,exact,369618,"(Fraction(-91903345, 114322714), Fraction(4642103, 20785948))",9820,,,,,,
+ABB,iofrol_all:110,34,5,interval,B,exact,441487,"(Fraction(-91903345, 114322714), Fraction(4642103, 20785948))",8524,,,,,,
+ABB,iofrol_all:110,34,5,interval,sweep,exact,384129,"(Fraction(-91903345, 114322714), Fraction(4642103, 20785948))",6820,,,,,,
+ABB,iofrol_all:110,34,5,interval,monge,exact,376728,"(Fraction(-91903345, 114322714), Fraction(4642103, 20785948))",9756,,,,,,
+ABB,iofrol_all:110,34,5,session,monge,exact,1691663,"[(Fraction(-91903345, 114322714), Fraction(40579451, 124715688)), (1, 32), (Fraction(-182265439, 228645428), Fraction(12826579, 83143792)), (7, 16), (Fraction(-182265439, 228645428), Fraction(2919133, 41571896)), (7, 33), (Fraction(-164046509, 207859480), Fraction(673345, 20785948))]",12656,,,,,,
+ABB,iofrol_all:110,34,5,session,sort,exact,1711323,"[(Fraction(-91903345, 114322714), Fraction(40579451, 124715688)), (1, 32), (Fraction(-182265439, 228645428), Fraction(12826579, 83143792)), (7, 16), (Fraction(-182265439, 228645428), Fraction(2919133, 41571896)), (7, 33), (Fraction(-164046509, 207859480), Fraction(673345, 20785948))]",12712,,,,,,
+ABB,iofrol_all:110,34,5,session,sweep,exact,1624542,"[(Fraction(-91903345, 114322714), Fraction(40579451, 124715688)), (1, 32), (Fraction(-182265439, 228645428), Fraction(12826579, 83143792)), (7, 16), (Fraction(-182265439, 228645428), Fraction(2919133, 41571896)), (7, 33), (Fraction(-164046509, 207859480), Fraction(673345, 20785948))]",12600,,,,,,
+ABB,iofrol_all:110,34,5,session,B,exact,1731262,"[(Fraction(-91903345, 114322714), Fraction(40579451, 124715688)), (1, 32), (Fraction(-182265439, 228645428), Fraction(12826579, 83143792)), (7, 16), (Fraction(-182265439, 228645428), Fraction(2919133, 41571896)), (7, 33), (Fraction(-164046509, 207859480), Fraction(673345, 20785948))]",12600,,,,,,
+ABB,iofrol_all:110,34,5,session,heap,exact,1821479,"[(Fraction(-91903345, 114322714), Fraction(40579451, 124715688)), (1, 32), (Fraction(-182265439, 228645428), Fraction(12826579, 83143792)), (7, 16), (Fraction(-182265439, 228645428), Fraction(2919133, 41571896)), (7, 33), (Fraction(-164046509, 207859480), Fraction(673345, 20785948))]",12600,,,,,,
+ABB,paintcontrol_all:90,8,4,threshold,sweep,exact,95885,42517346,5940,28903,2544,10886,29404,10777,4
+ABB,paintcontrol_all:90,8,4,threshold,heap,exact,60371,42517346,5428,14492,5038,1462,22734,8243,4
+ABB,paintcontrol_all:90,8,4,threshold,B,exact,70376,42517346,5400,,,,,,
+ABB,paintcontrol_all:90,8,4,threshold,monge,exact,58017,42517346,5428,14572,4767,661,22584,7802,4
+ABB,paintcontrol_all:90,8,4,threshold,sort,exact,52169,42517346,5428,12269,4737,491,20842,7220,4
+ABB,paintcontrol_all:90,8,4,interval,sweep,exact,66610,"(Fraction(-250675, 1288868), Fraction(11663791, 19333020))",1708,,,,,,
+ABB,paintcontrol_all:90,8,4,interval,sort,exact,45599,"(Fraction(-250675, 1288868), Fraction(11663791, 19333020))",1708,,,,,,
+ABB,paintcontrol_all:90,8,4,interval,heap,exact,47191,"(Fraction(-250675, 1288868), Fraction(11663791, 19333020))",1652,,,,,,
+ABB,paintcontrol_all:90,8,4,interval,B,exact,49705,"(Fraction(-250675, 1288868), Fraction(11663791, 19333020))",2276,,,,,,
+ABB,paintcontrol_all:90,8,4,interval,monge,exact,43195,"(Fraction(-250675, 1288868), Fraction(11663791, 19333020))",1652,,,,,,
+ABB,paintcontrol_all:90,8,4,session,sort,exact,195375,"[(Fraction(-250675, 1288868), Fraction(11663791, 19333020)), (0, 4), (Fraction(561905, 3866604), Fraction(8952277, 15466416))]",3840,,,,,,
+ABB,paintcontrol_all:90,8,4,session,monge,exact,173913,"[(Fraction(-250675, 1288868), Fraction(11663791, 19333020)), (0, 4), (Fraction(561905, 3866604), Fraction(8952277, 15466416))]",3840,,,,,,
+ABB,paintcontrol_all:90,8,4,session,heap,exact,172871,"[(Fraction(-250675, 1288868), Fraction(11663791, 19333020)), (0, 4), (Fraction(561905, 3866604), Fraction(8952277, 15466416))]",3840,,,,,,
+ABB,paintcontrol_all:90,8,4,session,sweep,exact,171058,"[(Fraction(-250675, 1288868), Fraction(11663791, 19333020)), (0, 4), (Fraction(561905, 3866604), Fraction(8952277, 15466416))]",3784,,,,,,
+ABB,paintcontrol_all:90,8,4,session,B,exact,188395,"[(Fraction(-250675, 1288868), Fraction(11663791, 19333020)), (0, 4), (Fraction(561905, 3866604), Fraction(8952277, 15466416))]",3784,,,,,,
+ABB,paintcontrol_all:99,15,5,threshold,sweep,exact,193543,3930264,9116,28593,4177,18808,87953,41172,5
+ABB,paintcontrol_all:99,15,5,threshold,heap,exact,163607,3930264,9740,27913,11417,15754,87552,10116,6
+ABB,paintcontrol_all:99,15,5,threshold,B,exact,242025,3930264,8056,,,,,,
+ABB,paintcontrol_all:99,15,5,threshold,sort,exact,159691,3930264,9740,29545,11828,5798,90437,10466,6
+ABB,paintcontrol_all:99,15,5,threshold,monge,exact,145099,3930264,9732,26820,10946,9515,76024,9595,5
+ABB,paintcontrol_all:99,15,5,interval,sweep,exact,210808,"(Fraction(-478873, 1781397), Fraction(76583, 395866))",6168,,,,,,
+ABB,paintcontrol_all:99,15,5,interval,B,exact,248124,"(Fraction(-478873, 1781397), Fraction(76583, 395866))",8144,,,,,,
+ABB,paintcontrol_all:99,15,5,interval,monge,exact,202506,"(Fraction(-478873, 1781397), Fraction(76583, 395866))",6896,,,,,,
+ABB,paintcontrol_all:99,15,5,interval,sort,exact,193101,"(Fraction(-478873, 1781397), Fraction(76583, 395866))",6920,,,,,,
+ABB,paintcontrol_all:99,15,5,interval,heap,exact,190608,"(Fraction(-478873, 1781397), Fraction(76583, 395866))",6920,,,,,,
+ABB,paintcontrol_all:99,15,5,session,B,exact,1816021,"[(Fraction(-478873, 1781397), Fraction(76583, 395866)), (1, 2), (Fraction(-478873, 1781397), Fraction(76583, 395866)), (2, 4), (Fraction(-67079, 593799), Fraction(207101, 1187598)), (8, 13), (Fraction(-36544, 593799), Fraction(207101, 1187598))]",14924,,,,,,
+ABB,paintcontrol_all:99,15,5,session,sort,exact,1686756,"[(Fraction(-478873, 1781397), Fraction(76583, 395866)), (1, 2), (Fraction(-478873, 1781397), Fraction(76583, 395866)), (2, 4), (Fraction(-67079, 593799), Fraction(207101, 1187598)), (8, 13), (Fraction(-36544, 593799), Fraction(207101, 1187598))]",12068,,,,,,
+ABB,paintcontrol_all:99,15,5,session,sweep,exact,1778013,"[(Fraction(-478873, 1781397), Fraction(76583, 395866)), (1, 2), (Fraction(-478873, 1781397), Fraction(76583, 395866)), (2, 4), (Fraction(-67079, 593799), Fraction(207101, 1187598)), (8, 13), (Fraction(-36544, 593799), Fraction(207101, 1187598))]",11412,,,,,,
+ABB,paintcontrol_all:99,15,5,session,monge,exact,1583670,"[(Fraction(-478873, 1781397), Fraction(76583, 395866)), (1, 2), (Fraction(-478873, 1781397), Fraction(76583, 395866)), (2, 4), (Fraction(-67079, 593799), Fraction(207101, 1187598)), (8, 13), (Fraction(-36544, 593799), Fraction(207101, 1187598))]",11948,,,,,,
+ABB,paintcontrol_all:99,15,5,session,heap,exact,1595648,"[(Fraction(-478873, 1781397), Fraction(76583, 395866)), (1, 2), (Fraction(-478873, 1781397), Fraction(76583, 395866)), (2, 4), (Fraction(-67079, 593799), Fraction(207101, 1187598)), (8, 13), (Fraction(-36544, 593799), Fraction(207101, 1187598))]",11956,,,,,,
+ABB,paintcontrol_all:100,34,4,threshold,sort,exact,120743,57008232,12068,19549,24357,7661,30276,23315,4
+ABB,paintcontrol_all:100,34,4,threshold,B,exact,139571,57008232,7600,,,,,,
+ABB,paintcontrol_all:100,34,4,threshold,sweep,exact,140021,57008232,8388,45098,7852,22394,30596,21393,4
+ABB,paintcontrol_all:100,34,4,threshold,monge,exact,113080,57008232,12068,18468,22214,16374,27482,17126,4
+ABB,paintcontrol_all:100,34,4,threshold,heap,exact,106671,57008232,12068,16955,21482,14492,26480,16555,4
+ABB,paintcontrol_all:100,34,4,interval,sweep,exact,636711,"(Fraction(-2398337, 5133012), Fraction(2755531, 5133012))",7916,,,,,,
+ABB,paintcontrol_all:100,34,4,interval,sort,exact,663742,"(Fraction(-2398337, 5133012), Fraction(2755531, 5133012))",10780,,,,,,
+ABB,paintcontrol_all:100,34,4,interval,heap,exact,725294,"(Fraction(-2398337, 5133012), Fraction(2755531, 5133012))",10780,,,,,,
+ABB,paintcontrol_all:100,34,4,interval,B,exact,751595,"(Fraction(-2398337, 5133012), Fraction(2755531, 5133012))",10604,,,,,,
+ABB,paintcontrol_all:100,34,4,interval,monge,exact,941761,"(Fraction(-2398337, 5133012), Fraction(2755531, 5133012))",10772,,,,,,
+ABB,paintcontrol_all:100,34,4,session,sweep,exact,1607165,"[(Fraction(-719236, 1283253), Fraction(6542051, 10266024)), (3, 6), (Fraction(-608101, 1283253), Fraction(6542051, 10266024)), (3, 7), (Fraction(-2962297, 7699518), Fraction(6542051, 10266024)), (2, 28), (Fraction(-707161, 2566506), Fraction(1808643, 3422008))]",12144,,,,,,
+ABB,paintcontrol_all:100,34,4,session,monge,exact,1623871,"[(Fraction(-719236, 1283253), Fraction(6542051, 10266024)), (3, 6), (Fraction(-608101, 1283253), Fraction(6542051, 10266024)), (3, 7), (Fraction(-2962297, 7699518), Fraction(6542051, 10266024)), (2, 28), (Fraction(-707161, 2566506), Fraction(1808643, 3422008))]",12144,,,,,,
+ABB,paintcontrol_all:100,34,4,session,heap,exact,2483949,"[(Fraction(-719236, 1283253), Fraction(6542051, 10266024)), (3, 6), (Fraction(-608101, 1283253), Fraction(6542051, 10266024)), (3, 7), (Fraction(-2962297, 7699518), Fraction(6542051, 10266024)), (2, 28), (Fraction(-707161, 2566506), Fraction(1808643, 3422008))]",12144,,,,,,
+ABB,paintcontrol_all:100,34,4,session,sort,exact,2523459,"[(Fraction(-719236, 1283253), Fraction(6542051, 10266024)), (3, 6), (Fraction(-608101, 1283253), Fraction(6542051, 10266024)), (3, 7), (Fraction(-2962297, 7699518), Fraction(6542051, 10266024)), (2, 28), (Fraction(-707161, 2566506), Fraction(1808643, 3422008))]",12144,,,,,,
+ABB,paintcontrol_all:100,34,4,session,B,exact,1625374,"[(Fraction(-719236, 1283253), Fraction(6542051, 10266024)), (3, 6), (Fraction(-608101, 1283253), Fraction(6542051, 10266024)), (3, 7), (Fraction(-2962297, 7699518), Fraction(6542051, 10266024)), (2, 28), (Fraction(-707161, 2566506), Fraction(1808643, 3422008))]",12144,,,,,,
+ABB,paintcontrol_all:149,40,5,threshold,sweep,exact,396549,74416423,11628,217939,9685,33711,77927,37877,5
+ABB,paintcontrol_all:149,40,5,threshold,monge,exact,199751,74416423,17204,29505,30866,21723,81974,21933,5
+ABB,paintcontrol_all:149,40,5,threshold,sort,exact,206792,74416423,17212,31348,30206,11828,87382,31547,6
+ABB,paintcontrol_all:149,40,5,threshold,heap,exact,183597,74416423,17212,25979,29295,20651,74522,20611,6
+ABB,paintcontrol_all:149,40,5,threshold,B,exact,223527,74416423,9968,,,,,,
+ABB,paintcontrol_all:149,40,5,interval,sweep,exact,475728,"(Fraction(-561207, 1314611), Fraction(13018611, 26292220))",8540,,,,,,
+ABB,paintcontrol_all:149,40,5,interval,B,exact,541057,"(Fraction(-561207, 1314611), Fraction(13018611, 26292220))",10284,,,,,,
+ABB,paintcontrol_all:149,40,5,interval,heap,exact,494075,"(Fraction(-561207, 1314611), Fraction(13018611, 26292220))",12268,,,,,,
+ABB,paintcontrol_all:149,40,5,interval,monge,exact,513144,"(Fraction(-561207, 1314611), Fraction(13018611, 26292220))",12244,,,,,,
+ABB,paintcontrol_all:149,40,5,interval,sort,exact,498362,"(Fraction(-561207, 1314611), Fraction(13018611, 26292220))",12268,,,,,,
+ABB,paintcontrol_all:149,40,5,session,sort,exact,2324899,"[(Fraction(-1140235, 2629222), Fraction(6756151, 13146110)), (14, 21), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 16), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 33), (Fraction(-3578107, 21033776), Fraction(5149139, 10516888))]",16076,,,,,,
+ABB,paintcontrol_all:149,40,5,session,B,exact,2409196,"[(Fraction(-1140235, 2629222), Fraction(6756151, 13146110)), (14, 21), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 16), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 33), (Fraction(-3578107, 21033776), Fraction(5149139, 10516888))]",13468,,,,,,
+ABB,paintcontrol_all:149,40,5,session,sweep,exact,2450709,"[(Fraction(-1140235, 2629222), Fraction(6756151, 13146110)), (14, 21), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 16), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 33), (Fraction(-3578107, 21033776), Fraction(5149139, 10516888))]",12648,,,,,,
+ABB,paintcontrol_all:149,40,5,session,monge,exact,2333001,"[(Fraction(-1140235, 2629222), Fraction(6756151, 13146110)), (14, 21), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 16), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 33), (Fraction(-3578107, 21033776), Fraction(5149139, 10516888))]",16004,,,,,,
+ABB,paintcontrol_all:149,40,5,session,heap,exact,2293973,"[(Fraction(-1140235, 2629222), Fraction(6756151, 13146110)), (14, 21), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 16), (Fraction(-354747, 1314611), Fraction(5958271, 11831499)), (0, 33), (Fraction(-3578107, 21033776), Fraction(5149139, 10516888))]",15676,,,,,,
+ABB,paintcontrol_all:150,33,5,threshold,sort,exact,207143,63144939,14636,48764,26970,9034,89405,16124,6
+ABB,paintcontrol_all:150,33,5,threshold,sweep,exact,161133,63144939,10492,26650,6420,27762,74583,14401,5
+ABB,paintcontrol_all:150,33,5,threshold,heap,exact,174954,63144939,14636,26610,25017,16726,81473,13891,6
+ABB,paintcontrol_all:150,33,5,threshold,B,exact,333664,63144939,9320,,,,,,
+ABB,paintcontrol_all:150,33,5,threshold,monge,exact,205120,63144939,14628,30026,25479,17636,101994,15814,5
+ABB,paintcontrol_all:150,33,5,interval,heap,exact,361836,"(Fraction(-8167099, 15016416), Fraction(3805969, 6569682))",10148,,,,,,
+ABB,paintcontrol_all:150,33,5,interval,monge,exact,344940,"(Fraction(-8167099, 15016416), Fraction(3805969, 6569682))",10044,,,,,,
+ABB,paintcontrol_all:150,33,5,interval,sweep,exact,331851,"(Fraction(-8167099, 15016416), Fraction(3805969, 6569682))",7204,,,,,,
+ABB,paintcontrol_all:150,33,5,interval,sort,exact,439744,"(Fraction(-8167099, 15016416), Fraction(3805969, 6569682))",10068,,,,,,
+ABB,paintcontrol_all:150,33,5,interval,B,exact,399293,"(Fraction(-8167099, 15016416), Fraction(3805969, 6569682))",8972,,,,,,
+ABB,paintcontrol_all:150,33,5,session,monge,exact,2124677,"[(Fraction(-8167099, 15016416), Fraction(3653591, 5631156)), (15, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (24, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (20, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156))]",14356,,,,,,
+ABB,paintcontrol_all:150,33,5,session,sort,exact,2074921,"[(Fraction(-8167099, 15016416), Fraction(3653591, 5631156)), (15, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (24, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (20, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156))]",14356,,,,,,
+ABB,paintcontrol_all:150,33,5,session,B,exact,2137536,"[(Fraction(-8167099, 15016416), Fraction(3653591, 5631156)), (15, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (24, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (20, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156))]",14060,,,,,,
+ABB,paintcontrol_all:150,33,5,session,sweep,exact,2090956,"[(Fraction(-8167099, 15016416), Fraction(3653591, 5631156)), (15, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (24, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (20, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156))]",13304,,,,,,
+ABB,paintcontrol_all:150,33,5,session,heap,exact,3396776,"[(Fraction(-8167099, 15016416), Fraction(3653591, 5631156)), (15, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (24, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156)), (20, 29), (Fraction(-2498143, 5161893), Fraction(3653591, 5631156))]",14356,,,,,,
+ABB,paintcontrol_all:151,33,5,threshold,sort,exact,335887,23389903,14780,40381,66720,13651,158008,35284,6
+ABB,paintcontrol_all:151,33,5,threshold,monge,exact,243978,23389903,14772,38318,37777,23716,107872,19079,5
+ABB,paintcontrol_all:151,33,5,threshold,B,exact,310759,23389903,9408,,,,,,
+ABB,paintcontrol_all:151,33,5,threshold,heap,exact,215254,23389903,14780,32940,25088,37096,91197,14733,6
+ABB,paintcontrol_all:151,33,5,threshold,sweep,exact,164278,23389903,10636,28383,6930,24697,77487,13831,5
+ABB,paintcontrol_all:151,33,5,interval,B,exact,399643,"(Fraction(-6255919, 11262312), Fraction(5218939, 18770520))",8804,,,,,,
+ABB,paintcontrol_all:151,33,5,interval,sweep,exact,294865,"(Fraction(-6255919, 11262312), Fraction(5218939, 18770520))",7004,,,,,,
+ABB,paintcontrol_all:151,33,5,interval,heap,exact,306342,"(Fraction(-6255919, 11262312), Fraction(5218939, 18770520))",9676,,,,,,
+ABB,paintcontrol_all:151,33,5,interval,monge,exact,301345,"(Fraction(-6255919, 11262312), Fraction(5218939, 18770520))",9844,,,,,,
+ABB,paintcontrol_all:151,33,5,interval,sort,exact,314424,"(Fraction(-6255919, 11262312), Fraction(5218939, 18770520))",9676,,,,,,
+ABB,paintcontrol_all:151,33,5,session,sweep,exact,2335214,"[(Fraction(-6255919, 11262312), Fraction(5870651, 18770520)), (15, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (24, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (20, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520))]",11880,,,,,,
+ABB,paintcontrol_all:151,33,5,session,sort,exact,2060190,"[(Fraction(-6255919, 11262312), Fraction(5870651, 18770520)), (15, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (24, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (20, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520))]",12464,,,,,,
+ABB,paintcontrol_all:151,33,5,session,B,exact,2194552,"[(Fraction(-6255919, 11262312), Fraction(5870651, 18770520)), (15, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (24, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (20, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520))]",13744,,,,,,
+ABB,paintcontrol_all:151,33,5,session,monge,exact,2237180,"[(Fraction(-6255919, 11262312), Fraction(5870651, 18770520)), (15, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (24, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (20, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520))]",12464,,,,,,
+ABB,paintcontrol_all:151,33,5,session,heap,exact,2101705,"[(Fraction(-6255919, 11262312), Fraction(5870651, 18770520)), (15, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (24, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520)), (20, 29), (Fraction(-945275, 1877052), Fraction(5870651, 18770520))]",12464,,,,,,
+ABB,paintcontrol_all:152,33,5,threshold,heap,exact,228906,27392768,14604,28734,27000,17076,125760,15694,7
+ABB,paintcontrol_all:152,33,5,threshold,sweep,exact,184669,27392768,10956,40220,6510,27261,83756,14743,5
+ABB,paintcontrol_all:152,33,5,threshold,B,exact,343098,27392768,9888,,,,,,
+ABB,paintcontrol_all:152,33,5,threshold,sort,exact,208745,27392768,14604,31277,25829,10316,111328,15984,7
+ABB,paintcontrol_all:152,33,5,threshold,monge,exact,179912,27392768,15092,27592,24847,17196,83616,14082,5
+ABB,paintcontrol_all:152,33,5,interval,sort,exact,330839,"(Fraction(-509416, 919001), Fraction(3328055, 11028012))",9932,,,,,,
+ABB,paintcontrol_all:152,33,5,interval,heap,exact,329989,"(Fraction(-509416, 919001), Fraction(3328055, 11028012))",9852,,,,,,
+ABB,paintcontrol_all:152,33,5,interval,monge,exact,332853,"(Fraction(-509416, 919001), Fraction(3328055, 11028012))",9956,,,,,,
+ABB,paintcontrol_all:152,33,5,interval,B,exact,423409,"(Fraction(-509416, 919001), Fraction(3328055, 11028012))",8716,,,,,,
+ABB,paintcontrol_all:152,33,5,interval,sweep,exact,316277,"(Fraction(-509416, 919001), Fraction(3328055, 11028012))",7116,,,,,,
+ABB,paintcontrol_all:152,33,5,session,heap,exact,2128826,"[(Fraction(-509416, 919001), Fraction(2890691, 9190010)), (15, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (24, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (20, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010))]",13908,,,,,,
+ABB,paintcontrol_all:152,33,5,session,monge,exact,2151239,"[(Fraction(-509416, 919001), Fraction(2890691, 9190010)), (15, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (24, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (20, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010))]",13908,,,,,,
+ABB,paintcontrol_all:152,33,5,session,B,exact,2206333,"[(Fraction(-509416, 919001), Fraction(2890691, 9190010)), (15, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (24, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (20, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010))]",14904,,,,,,
+ABB,paintcontrol_all:152,33,5,session,sort,exact,2091649,"[(Fraction(-509416, 919001), Fraction(2890691, 9190010)), (15, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (24, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (20, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010))]",13908,,,,,,
+ABB,paintcontrol_all:152,33,5,session,sweep,exact,2109376,"[(Fraction(-509416, 919001), Fraction(2890691, 9190010)), (15, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (24, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010)), (20, 29), (Fraction(-23996227, 47788052), Fraction(2890691, 9190010))]",13040,,,,,,
+ABB,paintcontrol_all:156,7,5,threshold,heap,exact,88944,11824304,7300,26320,4427,871,38438,7241,2
+ABB,paintcontrol_all:156,7,5,threshold,B,exact,118970,11824304,7360,,,,,,
+ABB,paintcontrol_all:156,7,5,threshold,sort,exact,80111,11824304,7300,24648,4156,722,34842,6881,2
+ABB,paintcontrol_all:156,7,5,threshold,sweep,exact,76706,11824304,7940,22274,1242,5628,33882,6049,2
+ABB,paintcontrol_all:156,7,5,threshold,monge,exact,71548,11824304,7300,21702,3725,571,33050,5909,2
+ABB,paintcontrol_all:156,7,5,interval,heap,exact,268806,"(Fraction(201861, 9574550), Fraction(493206, 957455))",5040,,,,,,
+ABB,paintcontrol_all:156,7,5,interval,B,exact,328827,"(Fraction(201861, 9574550), Fraction(493206, 957455))",6804,,,,,,
+ABB,paintcontrol_all:156,7,5,interval,sweep,exact,278681,"(Fraction(201861, 9574550), Fraction(493206, 957455))",5224,,,,,,
+ABB,paintcontrol_all:156,7,5,interval,monge,exact,278070,"(Fraction(201861, 9574550), Fraction(493206, 957455))",4896,,,,,,
+ABB,paintcontrol_all:156,7,5,interval,sort,exact,250518,"(Fraction(201861, 9574550), Fraction(493206, 957455))",4904,,,,,,
+ABB,paintcontrol_all:156,7,5,session,monge,exact,184990,"[(Fraction(-776339, 5744730), Fraction(494259, 957455)), (1, 2), (Fraction(9011, 1914910), Fraction(785049, 1914910))]",3856,,,,,,
+ABB,paintcontrol_all:156,7,5,session,heap,exact,158589,"[(Fraction(-776339, 5744730), Fraction(494259, 957455)), (1, 2), (Fraction(9011, 1914910), Fraction(785049, 1914910))]",3856,,,,,,
+ABB,paintcontrol_all:156,7,5,session,sort,exact,153182,"[(Fraction(-776339, 5744730), Fraction(494259, 957455)), (1, 2), (Fraction(9011, 1914910), Fraction(785049, 1914910))]",3856,,,,,,
+ABB,paintcontrol_all:156,7,5,session,B,exact,154814,"[(Fraction(-776339, 5744730), Fraction(494259, 957455)), (1, 2), (Fraction(9011, 1914910), Fraction(785049, 1914910))]",3856,,,,,,
+ABB,paintcontrol_all:156,7,5,session,sweep,exact,152921,"[(Fraction(-776339, 5744730), Fraction(494259, 957455)), (1, 2), (Fraction(9011, 1914910), Fraction(785049, 1914910))]",3856,,,,,,
+ABB,paintcontrol_all:162,6,4,threshold,B,exact,53140,11625937,4680,,,,,,
+ABB,paintcontrol_all:162,6,4,threshold,monge,exact,52659,11625937,4708,16204,3966,741,15624,7441,2
+ABB,paintcontrol_all:162,6,4,threshold,heap,exact,41663,11625937,4708,12479,3275,531,12889,6029,2
+ABB,paintcontrol_all:162,6,4,threshold,sort,exact,36726,11625937,4708,10817,2894,461,11838,5598,2
+ABB,paintcontrol_all:162,6,4,threshold,sweep,exact,53200,11625937,5220,16104,1923,5619,14351,6811,2
+ABB,paintcontrol_all:162,6,4,interval,sweep,exact,291881,"(Fraction(835047, 15382480), Fraction(2911493, 11536860))",6624,,,,,,
+ABB,paintcontrol_all:162,6,4,interval,B,exact,395347,"(Fraction(835047, 15382480), Fraction(2911493, 11536860))",7684,,,,,,
+ABB,paintcontrol_all:162,6,4,interval,sort,exact,287404,"(Fraction(835047, 15382480), Fraction(2911493, 11536860))",5944,,,,,,
+ABB,paintcontrol_all:162,6,4,interval,monge,exact,251570,"(Fraction(835047, 15382480), Fraction(2911493, 11536860))",5944,,,,,,
+ABB,paintcontrol_all:162,6,4,interval,heap,exact,250989,"(Fraction(835047, 15382480), Fraction(2911493, 11536860))",5944,,,,,,
+ABB,paintcontrol_all:162,6,4,session,sort,exact,185991,"[(Fraction(-186629, 3845620), Fraction(149480, 576843)), (4, 5), (Fraction(20303, 1922810), Fraction(176919, 769124))]",3720,,,,,,
+ABB,paintcontrol_all:162,6,4,session,B,exact,148585,"[(Fraction(-186629, 3845620), Fraction(149480, 576843)), (4, 5), (Fraction(20303, 1922810), Fraction(176919, 769124))]",3720,,,,,,
+ABB,paintcontrol_all:162,6,4,session,monge,exact,138599,"[(Fraction(-186629, 3845620), Fraction(149480, 576843)), (4, 5), (Fraction(20303, 1922810), Fraction(176919, 769124))]",3720,,,,,,
+ABB,paintcontrol_all:162,6,4,session,heap,exact,156547,"[(Fraction(-186629, 3845620), Fraction(149480, 576843)), (4, 5), (Fraction(20303, 1922810), Fraction(176919, 769124))]",3720,,,,,,
+ABB,paintcontrol_all:162,6,4,session,sweep,exact,147804,"[(Fraction(-186629, 3845620), Fraction(149480, 576843)), (4, 5), (Fraction(20303, 1922810), Fraction(176919, 769124))]",3720,,,,,,
+ABB,paintcontrol_all:172,17,5,threshold,B,exact,210598,19137942,8608,,,,,,
+ABB,paintcontrol_all:172,17,5,threshold,sweep,exact,163126,19137942,9556,28173,3936,16464,91509,11457,5
+ABB,paintcontrol_all:172,17,5,threshold,monge,exact,150106,19137942,10492,24427,12609,9784,83447,10425,5
+ABB,paintcontrol_all:172,17,5,threshold,sort,exact,150737,19137942,10500,23266,11958,6660,90106,9605,6
+ABB,paintcontrol_all:172,17,5,threshold,heap,exact,155585,19137942,10500,23095,11547,14272,88654,9534,6
+ABB,paintcontrol_all:172,17,5,interval,sweep,exact,323509,"(Fraction(-1539863, 4667018), Fraction(4305893, 14001054))",6496,,,,,,
+ABB,paintcontrol_all:172,17,5,interval,heap,exact,294164,"(Fraction(-1539863, 4667018), Fraction(4305893, 14001054))",7312,,,,,,
+ABB,paintcontrol_all:172,17,5,interval,sort,exact,249236,"(Fraction(-1539863, 4667018), Fraction(4305893, 14001054))",7312,,,,,,
+ABB,paintcontrol_all:172,17,5,interval,monge,exact,239562,"(Fraction(-1539863, 4667018), Fraction(4305893, 14001054))",7416,,,,,,
+ABB,paintcontrol_all:172,17,5,interval,B,exact,326853,"(Fraction(-1539863, 4667018), Fraction(4305893, 14001054))",9080,,,,,,
+ABB,paintcontrol_all:172,17,5,session,heap,exact,1570061,"[(Fraction(-1539863, 4667018), Fraction(3045689, 9334036)), (1, 3), (Fraction(-1539863, 4667018), Fraction(804125, 4667018)), (1, 9), (Fraction(-9792775, 37336144), Fraction(804125, 4667018)), (6, 9), (Fraction(-9730935, 37336144), Fraction(1730213, 14001054))]",11820,,,,,,
+ABB,paintcontrol_all:172,17,5,session,monge,exact,1557242,"[(Fraction(-1539863, 4667018), Fraction(3045689, 9334036)), (1, 3), (Fraction(-1539863, 4667018), Fraction(804125, 4667018)), (1, 9), (Fraction(-9792775, 37336144), Fraction(804125, 4667018)), (6, 9), (Fraction(-9730935, 37336144), Fraction(1730213, 14001054))]",11820,,,,,,
+ABB,paintcontrol_all:172,17,5,session,sort,exact,1565594,"[(Fraction(-1539863, 4667018), Fraction(3045689, 9334036)), (1, 3), (Fraction(-1539863, 4667018), Fraction(804125, 4667018)), (1, 9), (Fraction(-9792775, 37336144), Fraction(804125, 4667018)), (6, 9), (Fraction(-9730935, 37336144), Fraction(1730213, 14001054))]",11820,,,,,,
+ABB,paintcontrol_all:172,17,5,session,B,exact,1658205,"[(Fraction(-1539863, 4667018), Fraction(3045689, 9334036)), (1, 3), (Fraction(-1539863, 4667018), Fraction(804125, 4667018)), (1, 9), (Fraction(-9792775, 37336144), Fraction(804125, 4667018)), (6, 9), (Fraction(-9730935, 37336144), Fraction(1730213, 14001054))]",12988,,,,,,
+ABB,paintcontrol_all:172,17,5,session,sweep,exact,1593637,"[(Fraction(-1539863, 4667018), Fraction(3045689, 9334036)), (1, 3), (Fraction(-1539863, 4667018), Fraction(804125, 4667018)), (1, 9), (Fraction(-9792775, 37336144), Fraction(804125, 4667018)), (6, 9), (Fraction(-9730935, 37336144), Fraction(1730213, 14001054))]",11228,,,,,,
+ABB,paintcontrol_all:179,15,5,threshold,B,exact,198820,46474848,8352,,,,,,
+ABB,paintcontrol_all:179,15,5,threshold,sweep,exact,156066,46474848,10252,28724,3745,13601,86030,11958,5
+ABB,paintcontrol_all:179,15,5,threshold,sort,exact,222707,46474848,10876,28172,12068,6901,150607,12719,6
+ABB,paintcontrol_all:179,15,5,threshold,monge,exact,147072,46474848,10868,26570,11176,9966,77977,10306,5
+ABB,paintcontrol_all:179,15,5,threshold,heap,exact,173893,46474848,10876,22725,10827,13380,91598,10116,6
+ABB,paintcontrol_all:179,15,5,interval,monge,exact,215555,"(Fraction(-4810199, 12419136), Fraction(11592983, 24838272))",6492,,,,,,
+ABB,paintcontrol_all:179,15,5,interval,sort,exact,199371,"(Fraction(-4810199, 12419136), Fraction(11592983, 24838272))",6436,,,,,,
+ABB,paintcontrol_all:179,15,5,interval,heap,exact,202145,"(Fraction(-4810199, 12419136), Fraction(11592983, 24838272))",6436,,,,,,
+ABB,paintcontrol_all:179,15,5,interval,B,exact,271200,"(Fraction(-4810199, 12419136), Fraction(11592983, 24838272))",7316,,,,,,
+ABB,paintcontrol_all:179,15,5,interval,sweep,exact,204319,"(Fraction(-4810199, 12419136), Fraction(11592983, 24838272))",5700,,,,,,
+ABB,paintcontrol_all:179,15,5,session,heap,exact,1562730,"[(Fraction(-4810199, 12419136), Fraction(9155491, 16558848)), (4, 9), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 4), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 9), (Fraction(-884531, 2759808), Fraction(3836369, 8279424))]",10396,,,,,,
+ABB,paintcontrol_all:179,15,5,session,monge,exact,1577953,"[(Fraction(-4810199, 12419136), Fraction(9155491, 16558848)), (4, 9), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 4), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 9), (Fraction(-884531, 2759808), Fraction(3836369, 8279424))]",10452,,,,,,
+ABB,paintcontrol_all:179,15,5,session,sort,exact,1501589,"[(Fraction(-4810199, 12419136), Fraction(9155491, 16558848)), (4, 9), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 4), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 9), (Fraction(-884531, 2759808), Fraction(3836369, 8279424))]",10340,,,,,,
+ABB,paintcontrol_all:179,15,5,session,sweep,exact,1521899,"[(Fraction(-4810199, 12419136), Fraction(9155491, 16558848)), (4, 9), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 4), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 9), (Fraction(-884531, 2759808), Fraction(3836369, 8279424))]",9812,,,,,,
+ABB,paintcontrol_all:179,15,5,session,B,exact,1668120,"[(Fraction(-4810199, 12419136), Fraction(9155491, 16558848)), (4, 9), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 4), (Fraction(-4810199, 12419136), Fraction(3836369, 8279424)), (0, 9), (Fraction(-884531, 2759808), Fraction(3836369, 8279424))]",13180,,,,,,
+ABB,paintcontrol_all:201,33,5,threshold,monge,exact,190227,84390782,15052,31137,28973,16956,73361,22053,5
+ABB,paintcontrol_all:201,33,5,threshold,heap,exact,167132,84390782,15060,26300,25278,17647,69415,16695,5
+ABB,paintcontrol_all:201,33,5,threshold,sort,exact,154554,84390782,15060,25949,25299,8362,67632,16175,5
+ABB,paintcontrol_all:201,33,5,threshold,sweep,exact,150848,84390782,10916,24738,6139,24217,68654,16404,5
+ABB,paintcontrol_all:201,33,5,threshold,B,exact,215346,84390782,10096,,,,,,
+ABB,paintcontrol_all:201,33,5,interval,sweep,exact,341476,"(Fraction(-67325, 243834), Fraction(16922299, 30560528))",7688,,,,,,
+ABB,paintcontrol_all:201,33,5,interval,B,exact,536661,"(Fraction(-67325, 243834), Fraction(16922299, 30560528))",10152,,,,,,
+ABB,paintcontrol_all:201,33,5,interval,heap,exact,355928,"(Fraction(-67325, 243834), Fraction(16922299, 30560528))",10440,,,,,,
+ABB,paintcontrol_all:201,33,5,interval,monge,exact,343950,"(Fraction(-67325, 243834), Fraction(16922299, 30560528))",10528,,,,,,
+ABB,paintcontrol_all:201,33,5,interval,sort,exact,329547,"(Fraction(-67325, 243834), Fraction(16922299, 30560528))",10440,,,,,,
+ABB,paintcontrol_all:201,33,5,session,monge,exact,2226113,"[(Fraction(-67325, 243834), Fraction(16922299, 30560528)), (4, 17), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (14, 18), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (9, 18), (Fraction(-2911831, 30560528), Fraction(13973717, 26740462))]",13172,,,,,,
+ABB,paintcontrol_all:201,33,5,session,B,exact,2342538,"[(Fraction(-67325, 243834), Fraction(16922299, 30560528)), (4, 17), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (14, 18), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (9, 18), (Fraction(-2911831, 30560528), Fraction(13973717, 26740462))]",13032,,,,,,
+ABB,paintcontrol_all:201,33,5,session,heap,exact,2110248,"[(Fraction(-67325, 243834), Fraction(16922299, 30560528)), (4, 17), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (14, 18), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (9, 18), (Fraction(-2911831, 30560528), Fraction(13973717, 26740462))]",13180,,,,,,
+ABB,paintcontrol_all:201,33,5,session,sweep,exact,2110148,"[(Fraction(-67325, 243834), Fraction(16922299, 30560528)), (4, 17), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (14, 18), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (9, 18), (Fraction(-2911831, 30560528), Fraction(13973717, 26740462))]",13032,,,,,,
+ABB,paintcontrol_all:201,33,5,session,sort,exact,2090768,"[(Fraction(-67325, 243834), Fraction(16922299, 30560528)), (4, 17), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (14, 18), (Fraction(-2214439, 11460198), Fraction(14280743, 26740462)), (9, 18), (Fraction(-2911831, 30560528), Fraction(13973717, 26740462))]",13180,,,,,,
+ABB,paintcontrol_all:216,15,5,threshold,sweep,exact,165601,29011406,9852,26890,3756,15353,94343,12218,5
+ABB,paintcontrol_all:216,15,5,threshold,sort,exact,131479,29011406,10356,23686,11448,5918,70277,10485,5
+ABB,paintcontrol_all:216,15,5,threshold,B,exact,187183,29011406,8480,,,,,,
+ABB,paintcontrol_all:216,15,5,threshold,heap,exact,139400,29011406,10356,25629,11227,12068,68213,11257,5
+ABB,paintcontrol_all:216,15,5,threshold,monge,exact,136496,29011406,10348,26179,11267,9765,68553,10406,5
+ABB,paintcontrol_all:216,15,5,interval,heap,exact,326113,"(Fraction(-1935811, 5730099), Fraction(6191109, 15280264))",8084,,,,,,
+ABB,paintcontrol_all:216,15,5,interval,monge,exact,285110,"(Fraction(-1935811, 5730099), Fraction(6191109, 15280264))",8068,,,,,,
+ABB,paintcontrol_all:216,15,5,interval,sweep,exact,277940,"(Fraction(-1935811, 5730099), Fraction(6191109, 15280264))",7276,,,,,,
+ABB,paintcontrol_all:216,15,5,interval,sort,exact,287634,"(Fraction(-1935811, 5730099), Fraction(6191109, 15280264))",8028,,,,,,
+ABB,paintcontrol_all:216,15,5,interval,B,exact,494637,"(Fraction(-1935811, 5730099), Fraction(6191109, 15280264))",9788,,,,,,
+ABB,paintcontrol_all:216,15,5,session,sweep,exact,1077157,"[(Fraction(-1935811, 5730099), Fraction(934829, 1910033)), (0, 14), (Fraction(-1654943, 7640132), Fraction(934829, 1910033)), (7, 11), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198)), (5, 6), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198))]",8176,,,,,,
+ABB,paintcontrol_all:216,15,5,session,B,exact,1010366,"[(Fraction(-1935811, 5730099), Fraction(934829, 1910033)), (0, 14), (Fraction(-1654943, 7640132), Fraction(934829, 1910033)), (7, 11), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198)), (5, 6), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198))]",8232,,,,,,
+ABB,paintcontrol_all:216,15,5,session,sort,exact,1000341,"[(Fraction(-1935811, 5730099), Fraction(934829, 1910033)), (0, 14), (Fraction(-1654943, 7640132), Fraction(934829, 1910033)), (7, 11), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198)), (5, 6), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198))]",8176,,,,,,
+ABB,paintcontrol_all:216,15,5,session,monge,exact,1004257,"[(Fraction(-1935811, 5730099), Fraction(934829, 1910033)), (0, 14), (Fraction(-1654943, 7640132), Fraction(934829, 1910033)), (7, 11), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198)), (5, 6), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198))]",8176,,,,,,
+ABB,paintcontrol_all:216,15,5,session,heap,exact,1040722,"[(Fraction(-1935811, 5730099), Fraction(934829, 1910033)), (0, 14), (Fraction(-1654943, 7640132), Fraction(934829, 1910033)), (7, 11), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198)), (5, 6), (Fraction(-1317619, 7640132), Fraction(3755735, 11460198))]",8176,,,,,,
+ABB,paintcontrol_all:217,15,5,threshold,sort,exact,153883,2096690,9772,31288,12018,6951,80411,9394,5
+ABB,paintcontrol_all:217,15,5,threshold,monge,exact,132760,2096690,9764,24087,10326,9114,72449,8252,5
+ABB,paintcontrol_all:217,15,5,threshold,B,exact,166711,2096690,8216,,,,,,
+ABB,paintcontrol_all:217,15,5,threshold,heap,exact,141614,2096690,9772,26380,11117,12449,72740,8513,5
+ABB,paintcontrol_all:217,15,5,threshold,sweep,exact,140032,2096690,9148,25047,3045,18478,75614,7972,5
+ABB,paintcontrol_all:217,15,5,interval,sweep,exact,141724,"(Fraction(-8202411, 19100330), Fraction(349449, 7640132))",5336,,,,,,
+ABB,paintcontrol_all:217,15,5,interval,B,exact,231900,"(Fraction(-8202411, 19100330), Fraction(349449, 7640132))",8376,,,,,,
+ABB,paintcontrol_all:217,15,5,interval,monge,exact,139701,"(Fraction(-8202411, 19100330), Fraction(349449, 7640132))",6064,,,,,,
+ABB,paintcontrol_all:217,15,5,interval,heap,exact,135735,"(Fraction(-8202411, 19100330), Fraction(349449, 7640132))",6072,,,,,,
+ABB,paintcontrol_all:217,15,5,interval,sort,exact,135244,"(Fraction(-8202411, 19100330), Fraction(349449, 7640132))",6072,,,,,,
+ABB,paintcontrol_all:217,15,5,session,sort,exact,1329739,"[(Fraction(-8202411, 19100330), Fraction(349449, 7640132)), (2, 8), (Fraction(-8202411, 19100330), Fraction(73568, 1910033)), (2, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033)), (5, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033))]",11392,,,,,,
+ABB,paintcontrol_all:217,15,5,session,B,exact,1503892,"[(Fraction(-8202411, 19100330), Fraction(349449, 7640132)), (2, 8), (Fraction(-8202411, 19100330), Fraction(73568, 1910033)), (2, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033)), (5, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033))]",13620,,,,,,
+ABB,paintcontrol_all:217,15,5,session,monge,exact,1469800,"[(Fraction(-8202411, 19100330), Fraction(349449, 7640132)), (2, 8), (Fraction(-8202411, 19100330), Fraction(73568, 1910033)), (2, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033)), (5, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033))]",11384,,,,,,
+ABB,paintcontrol_all:217,15,5,session,sweep,exact,1318352,"[(Fraction(-8202411, 19100330), Fraction(349449, 7640132)), (2, 8), (Fraction(-8202411, 19100330), Fraction(73568, 1910033)), (2, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033)), (5, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033))]",10752,,,,,,
+ABB,paintcontrol_all:217,15,5,session,heap,exact,1453205,"[(Fraction(-8202411, 19100330), Fraction(349449, 7640132)), (2, 8), (Fraction(-8202411, 19100330), Fraction(73568, 1910033)), (2, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033)), (5, 7), (Fraction(-4916963, 13370231), Fraction(73568, 1910033))]",11392,,,,,,
+ABB,paintcontrol_all:225,16,5,threshold,sweep,exact,152661,12788536,9324,29094,4116,17126,75615,11036,5
+ABB,paintcontrol_all:225,16,5,threshold,sort,exact,149986,12788536,9852,27541,12829,6761,82494,9645,6
+ABB,paintcontrol_all:225,16,5,threshold,monge,exact,135965,12788536,10100,25408,12178,9845,69525,9124,5
+ABB,paintcontrol_all:225,16,5,threshold,B,exact,227394,12788536,8312,,,,,,
+ABB,paintcontrol_all:225,16,5,threshold,heap,exact,155875,12788536,9852,27522,12319,12539,83336,9404,6
+ABB,paintcontrol_all:225,16,5,interval,B,exact,188915,"(Fraction(-366679, 2719846), Fraction(1462477, 5439692))",7624,,,,,,
+ABB,paintcontrol_all:225,16,5,interval,heap,exact,286203,"(Fraction(-366679, 2719846), Fraction(1462477, 5439692))",8680,,,,,,
+ABB,paintcontrol_all:225,16,5,interval,monge,exact,233222,"(Fraction(-366679, 2719846), Fraction(1462477, 5439692))",8576,,,,,,
+ABB,paintcontrol_all:225,16,5,interval,sort,exact,259242,"(Fraction(-366679, 2719846), Fraction(1462477, 5439692))",8624,,,,,,
+ABB,paintcontrol_all:225,16,5,interval,sweep,exact,237619,"(Fraction(-366679, 2719846), Fraction(1462477, 5439692))",7712,,,,,,
+ABB,paintcontrol_all:225,16,5,session,sort,exact,1562871,"[(Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (3, 7), (Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (7, 8), (Fraction(-772383, 13599230), Fraction(1462477, 5439692)), (0, 6), (Fraction(-224945, 5439692), Fraction(892627, 4079769))]",13028,,,,,,
+ABB,paintcontrol_all:225,16,5,session,monge,exact,1572095,"[(Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (3, 7), (Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (7, 8), (Fraction(-772383, 13599230), Fraction(1462477, 5439692)), (0, 6), (Fraction(-224945, 5439692), Fraction(892627, 4079769))]",13076,,,,,,
+ABB,paintcontrol_all:225,16,5,session,B,exact,1629711,"[(Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (3, 7), (Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (7, 8), (Fraction(-772383, 13599230), Fraction(1462477, 5439692)), (0, 6), (Fraction(-224945, 5439692), Fraction(892627, 4079769))]",14076,,,,,,
+ABB,paintcontrol_all:225,16,5,session,heap,exact,1609812,"[(Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (3, 7), (Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (7, 8), (Fraction(-772383, 13599230), Fraction(1462477, 5439692)), (0, 6), (Fraction(-224945, 5439692), Fraction(892627, 4079769))]",13028,,,,,,
+ABB,paintcontrol_all:225,16,5,session,sweep,exact,1540937,"[(Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (3, 7), (Fraction(-366679, 2719846), Fraction(1462477, 5439692)), (7, 8), (Fraction(-772383, 13599230), Fraction(1462477, 5439692)), (0, 6), (Fraction(-224945, 5439692), Fraction(892627, 4079769))]",12388,,,,,,

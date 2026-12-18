@@ -1,0 +1,26 @@
+{
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu_limit": "400000 100000",
+  "memory_limit": "34359738368",
+  "cpu_model": "AMD EPYC 9V74 80-Core Processor",
+  "replay_dependencies": [
+    "absl-py==2.5.1",
+    "freezegun==1.5.5",
+    "immutabledict==4.3.1",
+    "iniconfig==2.3.1",
+    "numpy==2.3.5",
+    "ortools==9.14.6206",
+    "packaging==26.3",
+    "pandas==2.2.3",
+    "pluggy==1.7.0",
+    "pretend==1.0.9",
+    "protobuf==6.31.1",
+    "Pygments==2.21.0",
+    "pytest==8.4.2",
+    "python-dateutil==4.0.0",
+    "pytz==2026.6",
+    "typing_extensions==4.16.0",
+    "tzdata==2026.6"
+  ]
+}

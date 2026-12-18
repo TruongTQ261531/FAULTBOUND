@@ -1,0 +1,8 @@
+project,tests,sites,stable,trials,pairs,singles,joint
+more-itertools,669,30,22,70,12,"{""kept"": 22, ""timeout"": 3, ""empty"": 1, ""duplicate"": 4}","{""size"": 57, ""kept"": 12, ""overlap"": 1}"
+jmespath,42,30,13,78,3,"{""empty"": 16, ""kept"": 13, ""duplicate"": 1}","{""overlap"": 59, ""size"": 16, ""kept"": 3}"
+semantic-version,52,30,23,152,12,"{""kept"": 23, ""empty"": 4, ""duplicate"": 2, ""site not imported"": 1}","{""size"": 28, ""overlap"": 112, ""kept"": 12}"
+pathspec,119,30,20,148,12,"{""kept"": 20, ""empty"": 8, ""process/collection"": 2}","{""overlap"": 99, ""size"": 37, ""kept"": 12}"
+wcwidth,30,30,15,105,2,"{""kept"": 15, ""empty"": 12, ""duplicate"": 3}","{""size"": 40, ""overlap"": 63, ""kept"": 2}"
+packaging,18866,30,11,55,0,"{""kept"": 11, ""site not imported"": 5, ""empty"": 13, ""process/collection"": 1}","{""overlap"": 13, ""size"": 42}"
+itsdangerous,297,30,23,253,1,"{""kept"": 23, ""empty"": 5, ""incomplete"": 2}","{""size"": 42, ""overlap"": 210, ""kept"": 1}"

@@ -1,3 +1,14 @@
+# Next decisions after F04-C
+
+The [F04-C decision](docs/research/F04C_SCIENTIFIC_DECISION.md) is to hold submission. Keep prior panels frozen. The tasks below would require new evidence.
+
+1. Test the vertex-cover result against general coloring with multiple ordered cost functions. Seek a single-exponential cover algorithm or a lower bound. Keep the gross-substitutes derivation of the matching lemma visible.
+2. Recover Closure LFS objects only with authorized access. Check exact revisions and instrumentation against original execution manifests. Analyze any newly eligible versions as a separately dated extension.
+3. Seek full timed suites with natural co-occurring fixes, verified individual and joint attribution, and measured costs of obtaining answers, including failed investigations. Treat correlated mistakes and shared triggers explicitly.
+4. Test a fixed deployment decision and policy on new projects. Require more than a solver speedup, especially where sorted prefixes already tie. Do not use these data to tune a policy and then report them as confirmation.
+
+---
+
 # Next research decisions after F04-B
 
 The [current decision](docs/research/F04B_SCIENTIFIC_DECISION.md) is to hold submission. These proposed experiments are outside the completed F04-B comparison.
