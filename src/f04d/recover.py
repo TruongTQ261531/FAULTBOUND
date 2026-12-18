@@ -41,6 +41,8 @@ def worker(name):
     import pytest
 
     _, tests, mod = LAYOUT[name]
+    if name == "pycodestyle":
+        tests = "tests"  # testing/ holds the changed fixtures
     plug = Reports()
     extra = []
     if name == "marshmallow" and Path("tests/mypy_test_cases").is_dir():

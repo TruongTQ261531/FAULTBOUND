@@ -1,0 +1,88 @@
+[
+  {
+    "url": "https://api.github.com/repos/cpg-fault-localisation/d4j_multi_sfl",
+    "sha256": "efeeb4be87d21e182861596b35968df335100178ed52dd996b6a35139b01fd1e",
+    "size_kb": 9115903
+  },
+  {
+    "url": "https://api.github.com/orgs/cpg-fault-localisation/repos",
+    "sha256": "16672f44bc07b8fd2efffde1f19145d0e94f34e3955263782208ea8693cfc6f0",
+    "n": 2,
+    "names": [
+      "cpg-fault-localisation/d4j_multi_sfl",
+      "cpg-fault-localisation/defects4j-mf"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/SURE-Repo/SURE/git/trees/HEAD?recursive=1",
+    "sha256": "828c78537eaf29aa708cd3454f3ea066fe2a62e70ba444735ff86e395c374810",
+    "commit": "afce7b0c48768d5ab96bbee4b8d1690d687ca693",
+    "truncated": false,
+    "n": 2379,
+    "closure": [
+      "Faulty_Program/Defects4J/Closure",
+      "Faulty_Program/Defects4J/Closure/trans",
+      "Faulty_Program/Defects4J/Closure/trans/FT-1",
+      "Faulty_Program/Defects4J/Closure/trans/FT-10",
+      "Faulty_Program/Defects4J/Closure/trans/FT-11"
+    ],
+    "tables": 0
+  },
+  {
+    "url": "https://api.github.com/repos/DCallaz/flitsr/git/trees/HEAD?recursive=1",
+    "sha256": "f28d9be21051fcde1b0871add2903d7ef7e2b8c0c9e2486b61d5f094082d7d4f",
+    "commit": "f5649699b795bc614fca92d30c488782d051ff04",
+    "truncated": false,
+    "n": 123,
+    "closure": [],
+    "tables": 0
+  },
+  {
+    "url": "https://api.github.com/repos/cpg-fault-localisation/d4j_multi_sfl/commits?path=closure/closure_10.tar.bz2",
+    "sha256": "bbfc8a4e2820262cecf70da463f934c2eef6124094eb52827f52eb90ae339420",
+    "n": 2,
+    "names": [
+      "3814a4b84bb7edbf05a47a838ce9bb6cf5149ba6",
+      "6602b36b71c87a97067dde70bd26b6cc3548d3b6"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/mlresearch/v300/main/assets/hongrui26a/hongrui26a.pdf",
+    "sha256": "1f2f9231cc0d0429fe65d908b638bc9608181375c306f83e2b4bfa4073c327cf"
+  },
+  {
+    "url": "https://api.github.com/repos/mlresearch/v300/branches",
+    "sha256": "1c084299726d1b4d3e4f1e0972d32bb2d062dba598d8b8b563dac394cd6f9195",
+    "n": 2,
+    "names": [
+      "gh-pages",
+      "main"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/DCallaz/flitsr/releases",
+    "sha256": "3e7fc076c62a685c67b643a481e26bd779af7c48417c970556071d58b03437d4",
+    "n": 7,
+    "names": [
+      "3.0.0",
+      "2.4.0",
+      "2.3.0",
+      "2.2.0",
+      "2.1.1",
+      "2.1.0",
+      "2.0.0"
+    ]
+  },
+  {
+    "url": "https://api.github.com/repos/SURE-Repo/SURE/releases",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "n": 0,
+    "names": []
+  },
+  {
+    "url": "https://api.github.com/repos/HumblePLSE/GREClue/releases",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "n": 0,
+    "names": []
+  }
+]

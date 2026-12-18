@@ -1,0 +1,69 @@
+case,project,provenance,secondary,strict,tests,excluded,phase,status,failures
+click.0,click,historical,0,0,0,[],fixed,timeout,
+click.0,click,historical,1,0,1510,"[24, 24]",AB,eligible,15
+click.1,click,historical,0,0,0,[],fixed,timeout,
+click.1,click,historical,1,0,1490,"[26, 26]",AB,eligible,11
+click.2,click,historical,0,1,0,[],fixed,timeout,
+click.2,click,historical,1,1,1396,"[24, 24]",AB,eligible,8
+click.3,click,historical,0,0,881,"[38, 38]",AB,no single signal,1
+click.4,click,historical,0,1,881,"[38, 38]",B,unstable,
+click.5,click,historical,0,1,850,"[46, 46]",A,unstable,
+click.6,click,historical,0,1,737,"[22, 22]",AB,eligible,9
+click.7,click,historical,0,0,608,"[22, 22]",AB,eligible,4
+click.8,click,historical,0,0,559,"[23, 23]",A,timeout,
+click.9,click,historical,0,1,477,"[23, 23]",AB,eligible,4
+jinja.0,jinja,historical,0,1,789,"[1, 1]",AB,eligible,6
+jinja.1,jinja,reconstructed,0,1,815,"[1, 1]",AB,eligible,3
+jinja.2,jinja,reconstructed,0,0,773,"[2, 2]",AB,eligible,5
+jinja.3,jinja,reconstructed,0,0,755,"[2, 2]",AB,no single signal,2
+jinja.4,jinja,reconstructed,0,0,773,"[2, 2]",AB,no single signal,3
+sqlparse.0,sqlparse,historical,0,0,514,"[2, 2]",AB,eligible,7
+sqlparse.1,sqlparse,historical,0,0,495,"[2, 2]",AB,eligible,3
+sqlparse.2,sqlparse,historical,0,1,492,"[2, 2]",AB,eligible,2
+sqlparse.3,sqlparse,historical,0,1,491,"[2, 2]",AB,eligible,2
+sqlparse.4,sqlparse,historical,0,1,478,"[2, 2]",AB,eligible,2
+sqlparse.5,sqlparse,historical,0,1,461,"[2, 2]",AB,eligible,7
+sqlparse.6,sqlparse,historical,0,1,455,"[2, 2]",AB,eligible,2
+sqlparse.7,sqlparse,historical,0,0,453,"[2, 2]",A,incomplete,
+sqlparse.8,sqlparse,historical,0,0,450,"[3, 3]",AB,shared trigger,2
+sqlparse.9,sqlparse,historical,0,1,439,"[3, 3]",AB,eligible,3
+marshmallow.0,marshmallow,historical,0,0,1147,"[2, 2]",AB,no single signal,4
+marshmallow.1,marshmallow,historical,0,0,1147,"[2, 2]",AB,eligible,7
+marshmallow.2,marshmallow,historical,0,1,1139,"[2, 2]",AB,eligible,4
+marshmallow.3,marshmallow,historical,0,1,1136,"[2, 2]",AB,eligible,2
+marshmallow.4,marshmallow,historical,0,1,1135,"[2, 2]",AB,eligible,2
+marshmallow.5,marshmallow,historical,0,0,1135,"[2, 2]",AB,eligible,3
+marshmallow.6,marshmallow,historical,0,1,1130,"[2, 2]",AB,eligible,6
+marshmallow.7,marshmallow,historical,0,0,1225,"[3, 3]",AB,no single signal,1
+marshmallow.8,marshmallow,historical,0,0,925,"[2, 2]",AB,no single signal,1
+marshmallow.9,marshmallow,reconstructed,0,1,1147,"[2, 2]",AB,no single signal,3
+python-semver.0,python-semver,historical,0,0,512,"[1, 1]",AB,eligible,10
+python-semver.1,python-semver,historical,0,0,496,"[1, 1]",AB,eligible,15
+python-semver.2,python-semver,historical,0,0,467,"[1, 1]",AB,eligible,15
+python-semver.3,python-semver,historical,0,0,328,"[0, 0]",AB,eligible,18
+python-semver.4,python-semver,reconstructed,0,0,512,"[1, 1]",AB,eligible,13
+python-semver.5,python-semver,reconstructed,0,0,422,"[1, 1]",AB,eligible,21
+python-semver.6,python-semver,reconstructed,0,0,390,"[1, 1]",AB,eligible,23
+python-semver.7,python-semver,reconstructed,0,1,328,"[0, 0]",AB,no single signal,1
+python-semver.8,python-semver,reconstructed,0,0,649,"[1, 1]",AB,no single signal,1
+python-semver.9,python-semver,reconstructed,0,0,477,"[1, 1]",AB,eligible,12
+pyflakes.0,pyflakes,historical,0,0,705,"[17, 17]",AB,eligible,3
+pyflakes.1,pyflakes,historical,0,1,708,"[41, 41]",AB,eligible,3
+pyflakes.2,pyflakes,historical,0,1,701,"[41, 41]",AB,shared trigger,4
+pyflakes.3,pyflakes,historical,0,1,668,"[38, 38]",AB,eligible,2
+pyflakes.4,pyflakes,historical,0,1,663,"[38, 38]",AB,eligible,2
+pyflakes.5,pyflakes,reconstructed,0,0,765,"[28, 28]",AB,no single signal,0
+pyflakes.6,pyflakes,reconstructed,0,1,707,"[16, 16]",AB,eligible,2
+pyflakes.7,pyflakes,reconstructed,0,1,706,"[41, 41]",AB,eligible,3
+pyflakes.8,pyflakes,reconstructed,0,0,692,"[41, 41]",AB,eligible,5
+pyflakes.9,pyflakes,reconstructed,0,0,687,"[41, 41]",AB,eligible,2
+pycodestyle.0,pycodestyle,historical,0,0,767,"[0, 0]",A,incomplete,
+pycodestyle.1,pycodestyle,historical,0,0,761,"[0, 0]",B,incomplete,
+pycodestyle.2,pycodestyle,reconstructed,0,0,767,"[0, 0]",B,incomplete,
+pycodestyle.3,pycodestyle,reconstructed,0,0,757,"[0, 0]",B,incomplete,
+pycodestyle.4,pycodestyle,reconstructed,0,0,757,"[0, 0]",AB,eligible,2
+pycodestyle.5,pycodestyle,reconstructed,0,0,760,"[0, 0]",A,incomplete,
+pycodestyle.6,pycodestyle,reconstructed,0,0,761,"[0, 0]",A,incomplete,
+pycodestyle.7,pycodestyle,reconstructed,0,0,757,"[0, 0]",B,incomplete,
+pycodestyle.8,pycodestyle,reconstructed,0,0,767,"[0, 0]",A,incomplete,
+pycodestyle.9,pycodestyle,reconstructed,0,0,760,"[0, 0]",AB,eligible,2
