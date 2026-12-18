@@ -1,0 +1,12 @@
+test_fixture (__main__.Test) ... ok
+test_inputs (__main__.Test) ... ok
+test_ties (__main__.Test) ... ok
+test_upstream (__main__.Test) ... C:\Users\Truong\Documents\Codex\2026-12-18\faultbound-f02-r-resume-the-frozen\work\env\lib\site-packages\pandas\core\dtypes\cast.py:1841: DeprecationWarning: np.find_common_type is deprecated.  Please use `np.result_type` or `np.promote_types`.
+See https://numpy.org/devdocs/release/1.25.0-notes.html and the docs for more information.  (Deprecated NumPy 1.25)
+  return np.find_common_type(types, [])
+ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.298s
+
+OK

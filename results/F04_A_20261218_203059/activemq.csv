@@ -1,0 +1,7 @@
+source,pr,build,stage,seed,variant,metric,m,goal,winner,min_links,greedy_links,already_safe,sufficient_pairs,pairs,uniform_fraction,before,after,universal_if_needed
+F03-A local QTF vs ML_fall refit155,1010,1,single,seed_0,d_nofilter,APFDc,2,strict_winner,ML_refit,0,0,True,1,1,1.0,-0.264072205389226,-0.264072205389226,
+F03-A local QTF vs ML_fall refit155,1010,1,single,seed_0,d_nofilter,APFDc,2,exclude_002_reversal,ML_refit,0,0,True,1,1,1.0,-0.264072205389226,-0.264072205389226,
+F03-A local QTF vs ML_fall refit155,1012,1,single,seed_0,d_nofilter,APFDc,18,strict_winner,QTF,1,1,False,17,153,0.1111111111111111,0.0679021902803921,-0.05617412439386968,org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest
+F03-A local QTF vs ML_fall refit155,1012,1,single,seed_0,d_nofilter,APFDc,18,exclude_002_reversal,QTF,1,1,False,17,153,0.1111111111111111,0.0679021902803921,-0.05617412439386968,org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest
+F03-A local QTF vs ML_fall refit155,1013,1,single,seed_0,d_nofilter,APFDc,3,strict_winner,ML_refit,0,0,True,3,3,1.0,-0.2510275006046768,-0.2510275006046768,
+F03-A local QTF vs ML_fall refit155,1013,1,single,seed_0,d_nofilter,APFDc,3,exclude_002_reversal,ML_refit,0,0,True,3,3,1.0,-0.2510275006046768,-0.2510275006046768,

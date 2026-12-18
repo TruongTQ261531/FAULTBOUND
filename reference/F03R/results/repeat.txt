@@ -1,0 +1,7 @@
+Two independent executions of experiment.py on both verified ABB input files.
+Second output directory compared against first using diff -r on the five common files.
+results/abb.json identical
+results/iofrol_all.jsonl identical
+results/iofrol_first.jsonl identical
+results/paintcontrol_all.jsonl identical
+results/paintcontrol_first.jsonl identical

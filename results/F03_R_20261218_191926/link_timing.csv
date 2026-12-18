@@ -1,0 +1,13 @@
+source,pr,build,stage,seed,variant,metric,m,pairs,algorithm,median_us,p95_us
+F03-A QTF vs ML_fall refit155 post hoc,1010,1,single,0,d_nofilter,APFDc,2,1,contract_scan,24.8,26.5
+F03-A QTF vs ML_fall refit155 post hoc,1010,1,single,0,d_nofilter,APFDc,2,1,cached,39.6,43.7
+F03-A QTF vs ML_fall refit155 post hoc,1010,1,single,0,d_nofilter,APFD,2,1,contract_scan,25.7,33.9
+F03-A QTF vs ML_fall refit155 post hoc,1010,1,single,0,d_nofilter,APFD,2,1,cached,39.3,53.6
+F03-A QTF vs ML_fall refit155 post hoc,1012,1,single,0,d_nofilter,APFDc,18,153,contract_scan,20731.7,25148.2
+F03-A QTF vs ML_fall refit155 post hoc,1012,1,single,0,d_nofilter,APFDc,18,153,cached,3347.3,4204.4
+F03-A QTF vs ML_fall refit155 post hoc,1012,1,single,0,d_nofilter,APFD,18,153,contract_scan,23571.7,29049.7
+F03-A QTF vs ML_fall refit155 post hoc,1012,1,single,0,d_nofilter,APFD,18,153,cached,2823.8,4016.2
+F03-A QTF vs ML_fall refit155 post hoc,1013,1,single,0,d_nofilter,APFDc,3,3,contract_scan,94.1,114.1
+F03-A QTF vs ML_fall refit155 post hoc,1013,1,single,0,d_nofilter,APFDc,3,3,cached,88.9,123.1
+F03-A QTF vs ML_fall refit155 post hoc,1013,1,single,0,d_nofilter,APFD,3,3,contract_scan,81.5,182.6
+F03-A QTF vs ML_fall refit155 post hoc,1013,1,single,0,d_nofilter,APFD,3,3,cached,71.6,113.7

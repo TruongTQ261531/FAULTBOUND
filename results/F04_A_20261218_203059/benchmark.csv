@@ -1,0 +1,16 @@
+source,suite,method,median_ms,p95_nearest_rank_ms,samples
+ABB duration-ml APFDc,ABB_146,linear,15.6467,17.3684,9
+ABB duration-ml APFDc,ABB_146,sort,13.5845,33.0603,9
+ABB duration-ml APFDc,ABB_146,fenwick,31.6016,34.6309,9
+synthetic,18,linear,0.0408,0.05176435643564357,9
+synthetic,18,sort,0.033244554455445545,0.04816633663366337,9
+synthetic,18,fenwick,0.06493663366336634,0.08104752475247524,9
+synthetic,1000,linear,2.0332,3.5356,9
+synthetic,1000,sort,1.5104,2.5979,9
+synthetic,1000,fenwick,6.0366,7.0132,9
+synthetic,10000,linear,24.1235,36.0745,9
+synthetic,10000,sort,31.545,37.4823,9
+synthetic,10000,fenwick,122.4259,139.9647,9
+synthetic,100000,linear,255.3636,286.3331,9
+synthetic,100000,sort,244.0464,266.9815,9
+synthetic,100000,fenwick,1419.6726,1836.9301,9

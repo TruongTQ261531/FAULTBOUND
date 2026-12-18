@@ -1,0 +1,237 @@
+{
+  "source": "F03-A local QTF vs ML_fall refit155",
+  "results": {
+    "1010": {
+      "APFDc": {
+        "low": {
+          "delta": "-12828506500000000110451/25169811000000000114451",
+          "k": 2,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ],
+            [
+              "org.apache.activemq.bugs.AMQ6131Test"
+            ]
+          ]
+        },
+        "high": {
+          "delta": "-6646647500000000055451/25169811000000000114451",
+          "k": 1,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ6131Test",
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ]
+          ]
+        }
+      },
+      "APFD": {
+        "low": {
+          "delta": "-821/874",
+          "k": 2,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ],
+            [
+              "org.apache.activemq.bugs.AMQ6131Test"
+            ]
+          ]
+        },
+        "high": {
+          "delta": "-393/437",
+          "k": 1,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ6131Test",
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ]
+          ]
+        }
+      }
+    },
+    "1012": {
+      "APFDc": {
+        "low": {
+          "delta": "-1271422000000000077905/18724315000000000002463",
+          "k": 2,
+          "blocks": [
+            [
+              "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+            ],
+            [
+              "org.apache.activemq.transport.tcp.WireformatNegociationTest",
+              "org.apache.activemq.transport.tcp.SslTransportFactoryTest",
+              "org.apache.activemq.transport.tcp.TcpTransportServerTest",
+              "org.apache.activemq.transport.nio.NIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.tcp.TransportUriTest",
+              "org.apache.activemq.transport.failover.FailoverUriTest",
+              "org.apache.activemq.transport.tcp.TransportConnectorInvalidSocketOptionsTest",
+              "org.apache.activemq.transport.nio.NIOSSLBasicTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOSSLBasicTest",
+              "org.apache.activemq.transport.nio.NIOJmsDurableTopicSendReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsDurableTopicSendReceiveTest",
+              "org.apache.activemq.transport.nio.NIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.usecases.DurableSubscriberWithNetworkRestartTest",
+              "org.apache.activemq.transport.nio.NIOTransportBrokerTest",
+              "org.apache.activemq.transport.failover.TwoBrokerFailoverClusterTest"
+            ]
+          ]
+        },
+        "high": {
+          "delta": "49505591999999999977183/74897260000000000009852",
+          "k": 4,
+          "blocks": [
+            [
+              "org.apache.activemq.transport.nio.NIOJmsDurableTopicSendReceiveTest"
+            ],
+            [
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsDurableTopicSendReceiveTest"
+            ],
+            [
+              "org.apache.activemq.usecases.DurableSubscriberWithNetworkRestartTest"
+            ],
+            [
+              "org.apache.activemq.transport.tcp.WireformatNegociationTest",
+              "org.apache.activemq.transport.tcp.SslTransportFactoryTest",
+              "org.apache.activemq.transport.tcp.TcpTransportServerTest",
+              "org.apache.activemq.transport.nio.NIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.tcp.TransportUriTest",
+              "org.apache.activemq.transport.failover.FailoverUriTest",
+              "org.apache.activemq.transport.tcp.TransportConnectorInvalidSocketOptionsTest",
+              "org.apache.activemq.transport.nio.NIOSSLBasicTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOSSLBasicTest",
+              "org.apache.activemq.transport.nio.NIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.transport.nio.NIOTransportBrokerTest",
+              "org.apache.activemq.transport.failover.TwoBrokerFailoverClusterTest",
+              "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+            ]
+          ]
+        }
+      },
+      "APFD": {
+        "low": {
+          "delta": "-509/874",
+          "k": 4,
+          "blocks": [
+            [
+              "org.apache.activemq.transport.nio.NIOTransportBrokerTest"
+            ],
+            [
+              "org.apache.activemq.transport.failover.TwoBrokerFailoverClusterTest"
+            ],
+            [
+              "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+            ],
+            [
+              "org.apache.activemq.transport.tcp.WireformatNegociationTest",
+              "org.apache.activemq.transport.tcp.SslTransportFactoryTest",
+              "org.apache.activemq.transport.tcp.TcpTransportServerTest",
+              "org.apache.activemq.transport.nio.NIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.tcp.TransportUriTest",
+              "org.apache.activemq.transport.failover.FailoverUriTest",
+              "org.apache.activemq.transport.tcp.TransportConnectorInvalidSocketOptionsTest",
+              "org.apache.activemq.transport.nio.NIOSSLBasicTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOSSLBasicTest",
+              "org.apache.activemq.transport.nio.NIOJmsDurableTopicSendReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsDurableTopicSendReceiveTest",
+              "org.apache.activemq.transport.nio.NIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.usecases.DurableSubscriberWithNetworkRestartTest"
+            ]
+          ]
+        },
+        "high": {
+          "delta": "641/2622",
+          "k": 3,
+          "blocks": [
+            [
+              "org.apache.activemq.transport.nio.NIOJmsDurableTopicSendReceiveTest"
+            ],
+            [
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsDurableTopicSendReceiveTest"
+            ],
+            [
+              "org.apache.activemq.transport.tcp.WireformatNegociationTest",
+              "org.apache.activemq.transport.tcp.SslTransportFactoryTest",
+              "org.apache.activemq.transport.tcp.TcpTransportServerTest",
+              "org.apache.activemq.transport.nio.NIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOJmsSendAndReceiveTest",
+              "org.apache.activemq.transport.tcp.TransportUriTest",
+              "org.apache.activemq.transport.failover.FailoverUriTest",
+              "org.apache.activemq.transport.tcp.TransportConnectorInvalidSocketOptionsTest",
+              "org.apache.activemq.transport.nio.NIOSSLBasicTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOSSLBasicTest",
+              "org.apache.activemq.transport.nio.NIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.transport.auto.nio.AutoNIOPersistentSendAndReceiveTest",
+              "org.apache.activemq.usecases.DurableSubscriberWithNetworkRestartTest",
+              "org.apache.activemq.transport.nio.NIOTransportBrokerTest",
+              "org.apache.activemq.transport.failover.TwoBrokerFailoverClusterTest",
+              "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+            ]
+          ]
+        }
+      }
+    },
+    "1013": {
+      "APFDc": {
+        "low": {
+          "delta": "-5650602000000000028483/12221403999999999973858",
+          "k": 2,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ],
+            [
+              "org.apache.activemq.bugs.AMQ7118Test",
+              "org.apache.activemq.bugs.AMQ6131Test"
+            ]
+          ]
+        },
+        "high": {
+          "delta": "-1533954250000000006429/6110701999999999986929",
+          "k": 1,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ7118Test",
+              "org.apache.activemq.bugs.AMQ6131Test",
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ]
+          ]
+        }
+      },
+      "APFD": {
+        "low": {
+          "delta": "-116/125",
+          "k": 2,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ],
+            [
+              "org.apache.activemq.bugs.AMQ7118Test",
+              "org.apache.activemq.bugs.AMQ6131Test"
+            ]
+          ]
+        },
+        "high": {
+          "delta": "-768/875",
+          "k": 1,
+          "blocks": [
+            [
+              "org.apache.activemq.bugs.AMQ7118Test",
+              "org.apache.activemq.bugs.AMQ6131Test",
+              "org.apache.activemq.bugs.AMQ6815Test"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "method": "Random",
+  "seed": "seed_0",
+  "classes": 325,
+  "passes": 324,
+  "failures": 1,
+  "permutation_and_values": true,
+  "order_sha256": "35b62f9dd4def36823d88bf8cf140a86b82927612884f35d15b437464dfba5be"
+}

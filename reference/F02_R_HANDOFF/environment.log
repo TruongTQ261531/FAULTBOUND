@@ -1,0 +1,2 @@
+3.9.25 (main, Oct 31 2025, 22:56:13) [MSC v.1929 64 bit (AMD64)] Windows-10-10.0.26300-SP0 C:\Users\Truong\Documents\Codex\2026-12-18\faultbound-f02-r-resume-the-frozen\work\compat\sitecustomize.py
+[('joblib', '1.5.3'), ('numpy', '1.26.4'), ('pandas', '1.4.4'), ('python-dateutil', '3.0.0'), ('pytz', '2026.6'), ('scikit-learn', '1.1.1'), ('scipy', '1.10.1'), ('six', '1.17.0'), ('threadpoolctl', '3.7.0'), ('tzdata', '2026.6')]

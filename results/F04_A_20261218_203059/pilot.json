@@ -1,0 +1,124 @@
+{
+  "1010": {
+    "status": "conditional_on_input_order",
+    "endpoint_winner": "ML_refit",
+    "strict_winner": {
+      "minimum_equalities": 0,
+      "candidate_component": [],
+      "sufficient_pairs": 1,
+      "all_pairs": 1,
+      "any_partner": [],
+      "degrees": [
+        1,
+        1
+      ]
+    },
+    "exclude_002_reversal": {
+      "minimum_equalities": 0,
+      "candidate_component": [],
+      "sufficient_pairs": 1,
+      "all_pairs": 1,
+      "any_partner": [],
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
+  "1012": {
+    "status": "conditional_on_input_order",
+    "endpoint_winner": "QTF",
+    "strict_winner": {
+      "minimum_equalities": 1,
+      "candidate_component": [
+        "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest",
+        "org.apache.activemq.transport.tcp.WireformatNegociationTest"
+      ],
+      "sufficient_pairs": 17,
+      "all_pairs": 153,
+      "any_partner": [
+        "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+      ],
+      "degrees": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        17
+      ]
+    },
+    "exclude_002_reversal": {
+      "minimum_equalities": 1,
+      "candidate_component": [
+        "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest",
+        "org.apache.activemq.transport.tcp.WireformatNegociationTest"
+      ],
+      "sufficient_pairs": 17,
+      "all_pairs": 153,
+      "any_partner": [
+        "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+      ],
+      "degrees": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        17
+      ]
+    }
+  },
+  "1013": {
+    "status": "conditional_on_input_order",
+    "endpoint_winner": "ML_refit",
+    "strict_winner": {
+      "minimum_equalities": 0,
+      "candidate_component": [],
+      "sufficient_pairs": 3,
+      "all_pairs": 3,
+      "any_partner": [],
+      "degrees": [
+        2,
+        2,
+        2
+      ]
+    },
+    "exclude_002_reversal": {
+      "minimum_equalities": 0,
+      "candidate_component": [],
+      "sufficient_pairs": 3,
+      "all_pairs": 3,
+      "any_partner": [],
+      "degrees": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

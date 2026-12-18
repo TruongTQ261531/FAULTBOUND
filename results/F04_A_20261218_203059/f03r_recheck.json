@@ -1,0 +1,51 @@
+{
+  "source": "F03-A local QTF vs ML_fall refit155",
+  "result": "verified",
+  "witnesses": 12,
+  "link_rows": 628,
+  "ms_max_abs_difference": 4.2770780596450174e-18,
+  "cases": {
+    "1010APFDc": {
+      "checked_k": 2,
+      "partitions": 2,
+      "material_k": []
+    },
+    "1010APFD": {
+      "checked_k": 2,
+      "partitions": 2,
+      "material_k": []
+    },
+    "1012APFDc": {
+      "checked_k": 18,
+      "partitions": "not enumerated",
+      "material_k": [
+        2,
+        3
+      ]
+    },
+    "1012APFD": {
+      "checked_k": 18,
+      "partitions": "not enumerated",
+      "material_k": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "1013APFDc": {
+      "checked_k": 3,
+      "partitions": 5,
+      "material_k": []
+    },
+    "1013APFD": {
+      "checked_k": 3,
+      "partitions": 5,
+      "material_k": []
+    }
+  }
+}

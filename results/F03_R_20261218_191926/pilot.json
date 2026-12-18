@@ -1,0 +1,496 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "variant": "LRTS-All",
+  "comparison": "QTF minus ML_fall refit",
+  "seed": 0,
+  "stage": "single",
+  "matched": {
+    "1010": {
+      "n": 874,
+      "failed": 2,
+      "failure_index": [
+        "org.apache.activemq.bugs.AMQ6131Test",
+        "org.apache.activemq.bugs.AMQ6815Test"
+      ],
+      "scale": 1000000000000000000,
+      "APFD": {
+        "left": [
+          787,
+          871
+        ],
+        "right": [
+          15,
+          1
+        ],
+        "denominator": 874,
+        "low": "-821/874",
+        "high": "-393/437",
+        "single": "-393/437",
+        "unique": "-821/874",
+        "agree": true,
+        "material_possible": false,
+        "sign_identified": true,
+        "material_k": [],
+        "witnesses": [
+          [
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      "APFDc": {
+        "left": [
+          13776546000000000110902,
+          43905875000000000228902
+        ],
+        "right": [
+          5885143999999999898000,
+          483251000000000000000
+        ],
+        "denominator": 50339622000000000228902,
+        "low": "-12828506500000000110451/25169811000000000114451",
+        "high": "-6646647500000000055451/25169811000000000114451",
+        "single": "-6646647500000000055451/25169811000000000114451",
+        "unique": "-12828506500000000110451/25169811000000000114451",
+        "agree": true,
+        "material_possible": false,
+        "sign_identified": true,
+        "material_k": [],
+        "witnesses": [
+          [
+            [
+              1
+            ],
+            [
+              0
+            ]
+          ],
+          [
+            [
+              0,
+              1
+            ]
+          ]
+        ]
+      },
+      "provenance": "bound F03-A local QTF vs ML_fall refit155",
+      "local_reference_3dp": [
+        "0.427",
+        "0.937"
+      ],
+      "local_consistency": [
+        true,
+        true
+      ],
+      "observed_QTF": "10749205750000000029500/25169811000000000114451",
+      "sha256": [
+        "f3ceee09b5ec4f3328d704513cdd1ea5063ada38d97dfd419de359874469976e",
+        "76f31974c0a809ca2ea799e04dd2e4030c6b247eb195345b67f9e9d0fced633d"
+      ],
+      "refit_APFDc_uniqueBug": "23577712250000000139951/25169811000000000114451",
+      "published_ML": "0.933",
+      "published_QTF": "0.427",
+      "refit_matches_published_at_3dp": false,
+      "tie_only_unique_range": [
+        "23577712250000000139951/25169811000000000114451",
+        "23577712250000000139951/25169811000000000114451"
+      ],
+      "tie_alone_ruled_out": true
+    },
+    "1012": {
+      "n": 874,
+      "failed": 18,
+      "failure_index": [
+        "org.apache.activemq.transport.tcp.WireformatNegociationTest",
+        "org.apache.activemq.transport.tcp.SslTransportFactoryTest",
+        "org.apache.activemq.transport.tcp.TcpTransportServerTest",
+        "org.apache.activemq.transport.nio.NIOJmsSendAndReceiveTest",
+        "org.apache.activemq.transport.auto.nio.AutoNIOJmsSendAndReceiveTest",
+        "org.apache.activemq.transport.tcp.TransportUriTest",
+        "org.apache.activemq.transport.failover.FailoverUriTest",
+        "org.apache.activemq.transport.tcp.TransportConnectorInvalidSocketOptionsTest",
+        "org.apache.activemq.transport.nio.NIOSSLBasicTest",
+        "org.apache.activemq.transport.auto.nio.AutoNIOSSLBasicTest",
+        "org.apache.activemq.transport.nio.NIOJmsDurableTopicSendReceiveTest",
+        "org.apache.activemq.transport.auto.nio.AutoNIOJmsDurableTopicSendReceiveTest",
+        "org.apache.activemq.transport.nio.NIOPersistentSendAndReceiveTest",
+        "org.apache.activemq.transport.auto.nio.AutoNIOPersistentSendAndReceiveTest",
+        "org.apache.activemq.usecases.DurableSubscriberWithNetworkRestartTest",
+        "org.apache.activemq.transport.nio.NIOTransportBrokerTest",
+        "org.apache.activemq.transport.failover.TwoBrokerFailoverClusterTest",
+        "org.apache.activemq.usecases.BrokerQueueNetworkWithDisconnectTest"
+      ],
+      "scale": 1000000000000000000,
+      "APFD": {
+        "left": [
+          81,
+          85,
+          139,
+          215,
+          226,
+          259,
+          264,
+          273,
+          375,
+          382,
+          430,
+          443,
+          447,
+          451,
+          647,
+          672,
+          685,
+          825
+        ],
+        "right": [
+          12,
+          22,
+          58,
+          43,
+          95,
+          89,
+          33,
+          79,
+          34,
+          90,
+          778,
+          805,
+          93,
+          30,
+          823,
+          83,
+          81,
+          51
+        ],
+        "denominator": 874,
+        "low": "-509/874",
+        "high": "641/2622",
+        "single": "-3/38",
+        "unique": "-100/437",
+        "agree": true,
+        "material_possible": true,
+        "sign_identified": false,
+        "material_k": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "witnesses": [
+          [
+            [
+              15
+            ],
+            [
+              16
+            ],
+            [
+              17
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          ],
+          [
+            [
+              10
+            ],
+            [
+              11
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              12,
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          ]
+        ]
+      },
+      "APFDc": {
+        "left": [
+          15762999999999999894,
+          18688999999999999894,
+          98714999999999999498,
+          288889999999999990298,
+          315700999999999989698,
+          415618999999999984406,
+          431833999999999984106,
+          459764999999999983006,
+          896077999999999964306,
+          937723999999999963506,
+          1226931999999999957506,
+          1300839999999999955106,
+          1323173999999999955106,
+          1347999999999999955106,
+          4013154999999999974926,
+          4779494999999999996926,
+          5336177000000000038926,
+          16490336000000000004926
+        ],
+        "right": [
+          2119406999999999840000,
+          2698052999999999837400,
+          9383630999999999853200,
+          7797181999999999833200,
+          13410496999999999858600,
+          12843902999999999859100,
+          6901437999999999833400,
+          11622980999999999867700,
+          6909637999999999833400,
+          12851713999999999859200,
+          34040570000000000000840,
+          34107586000000000000468,
+          13402869999999999859200,
+          6585831999999999833400,
+          35300311000000000000490,
+          12067104999999999867600,
+          12016108999999999867600,
+          9301003999999999853200
+        ],
+        "denominator": 37448630000000000004926,
+        "low": "-1271422000000000077905/18724315000000000002463",
+        "high": "49505591999999999977183/74897260000000000009852",
+        "single": "1051821999999999920053/18724315000000000002463",
+        "unique": "101831471999999999030429/337037670000000000044334",
+        "agree": true,
+        "material_possible": true,
+        "sign_identified": false,
+        "material_k": [
+          2,
+          3
+        ],
+        "witnesses": [
+          [
+            [
+              17
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15,
+              16
+            ]
+          ],
+          [
+            [
+              10
+            ],
+            [
+              11
+            ],
+            [
+              14
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              12,
+              13,
+              15,
+              16,
+              17
+            ]
+          ]
+        ]
+      },
+      "provenance": "bound F03-A local QTF vs ML_fall refit155",
+      "local_reference_3dp": [
+        "0.941",
+        "0.639"
+      ],
+      "local_consistency": [
+        true,
+        true
+      ],
+      "observed_QTF": "158594613250000000097882/168518835000000000022167",
+      "sha256": [
+        "7eb6b19cdbaefb07679e16d03650facd80af3c5768ef21aef3208f198af7d732",
+        "d784dc525d14cd06f37cdad03a9a45cafd0bf63007320da32cd9eb188a427445"
+      ],
+      "refit_APFDc_uniqueBug": "215357754500000001165335/337037670000000000044334",
+      "published_ML": "0.805",
+      "published_QTF": "0.941",
+      "refit_matches_published_at_3dp": false,
+      "tie_only_unique_range": [
+        "210905175500000001158945/337037670000000000044334",
+        "108517033750000000581002/168518835000000000022167"
+      ],
+      "tie_alone_ruled_out": true
+    },
+    "1013": {
+      "n": 875,
+      "failed": 3,
+      "failure_index": [
+        "org.apache.activemq.bugs.AMQ7118Test",
+        "org.apache.activemq.bugs.AMQ6131Test",
+        "org.apache.activemq.bugs.AMQ6815Test"
+      ],
+      "scale": 1000000000000000000,
+      "APFD": {
+        "left": [
+          769,
+          784,
+          870
+        ],
+        "right": [
+          1,
+          4,
+          14
+        ],
+        "denominator": 875,
+        "low": "-116/125",
+        "high": "-768/875",
+        "single": "-768/875",
+        "unique": "-2404/2625",
+        "agree": true,
+        "material_possible": false,
+        "sign_identified": true,
+        "material_k": [],
+        "witnesses": [
+          [
+            [
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      "APFDc": {
+        "left": [
+          12365533000000000051432,
+          13794542000000000031432,
+          37930804000000000095432
+        ],
+        "right": [
+          93899000000000000000,
+          576462000000000012000,
+          4997621999999999919000
+        ],
+        "denominator": 48885615999999999895432,
+        "low": "-5650602000000000028483/12221403999999999973858",
+        "high": "-1533954250000000006429/6110701999999999986929",
+        "single": "-1533954250000000006429/6110701999999999986929",
+        "unique": "-7302862000000000030912/18332105999999999960787",
+        "agree": true,
+        "material_possible": false,
+        "sign_identified": true,
+        "material_k": [],
+        "witnesses": [
+          [
+            [
+              2
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      "provenance": "bound F03-A local QTF vs ML_fall refit155",
+      "local_reference_3dp": [
+        "0.563",
+        "0.961"
+      ],
+      "local_consistency": [
+        true,
+        true
+      ],
+      "observed_QTF": "10320746124999999938500/18332105999999999960787",
+      "sha256": [
+        "e8039d3c91dce4f15ca14345d678053a95ec037f0c2c6d40a2a9c67691e6c922",
+        "0d4328b5074e968ed0d054d1d98885960c1652697e75b6bfd4e3f1b582b584cd"
+      ],
+      "refit_APFDc_uniqueBug": "17623608124999999969412/18332105999999999960787",
+      "published_ML": "0.986",
+      "published_QTF": "0.563",
+      "refit_matches_published_at_3dp": false,
+      "tie_only_unique_range": [
+        "17623608124999999969412/18332105999999999960787",
+        "17623608124999999969412/18332105999999999960787"
+      ],
+      "tie_alone_ruled_out": true
+    }
+  },
+  "excluded": {},
+  "coverage": "3/3"
+}

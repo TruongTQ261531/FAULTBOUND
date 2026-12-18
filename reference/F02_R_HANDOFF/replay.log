@@ -1,0 +1,60 @@
+evaluating activemq QTF PR-656 1 single 0 #failed tests 1 #trans tests 1
+evaluating activemq Random PR-656 1 single 0 #failed tests 1 #trans tests 1
+extracting test method results activemq PR-644 1 C:\Users\Truong\Documents\Codex\2026-12-18\faultbound-f02-r-resume-the-frozen\work\F02\run_PR656\artifact\testdata\activemq\PR/PR-644/testReport_build1.json.zip
+extracting test class results activemq PR-644 1 single
+extracting test method results activemq PR-656 1 C:\Users\Truong\Documents\Codex\2026-12-18\faultbound-f02-r-resume-the-frozen\work\F02\run_PR656\artifact\testdata\activemq\PR/PR-656/testReport_build1.json.zip
+extracting test class results activemq PR-656 1 single
+walking activemq 0 PR-644 1 stage_single
+walking activemq 1 PR-656 1 stage_single
+walking activemq single 0 PR-644 1
+walking activemq single 1 PR-656 1
+{
+  "status": "PASS",
+  "QTF": {
+    "method": "QTF",
+    "seed": "seed_0",
+    "classes": 325,
+    "passes": 324,
+    "failures": 1,
+    "permutation_and_values": true,
+    "order_sha256": "afc23073bfb87fc1f3f7db8092311ea16b9b4a06a5ed9ac4daddadd7ac0dd0f9",
+    "endpoint": "APFDc_uniqueBug",
+    "raw": 0.9961685038410326,
+    "rounded": "0.996",
+    "published": "0.996",
+    "delta": "0.000",
+    "status": "PASS"
+  },
+  "Random": {
+    "method": "Random",
+    "seed": "seed_0",
+    "classes": 325,
+    "passes": 324,
+    "failures": 1,
+    "permutation_and_values": true,
+    "order_sha256": "35b62f9dd4def36823d88bf8cf140a86b82927612884f35d15b437464dfba5be"
+  },
+  "delta": "0.000",
+  "published": "0.996",
+  "endpoint": "APFDc_uniqueBug",
+  "cohort": {
+    "repository": "https://github.com/lrtsuser/LRTS",
+    "commit": "2c1b68e9b1d4ec6c4f304869e36af2e3168da889",
+    "project": "activemq",
+    "pr_name": "PR-656",
+    "build_id": "1",
+    "stage_id": "single",
+    "seed": "seed_0",
+    "tcp": "QTF",
+    "variant": "LRTS-All",
+    "dataset": "d_nofilter",
+    "filters": [],
+    "endpoint": "APFDc_uniqueBug",
+    "reason": "First data row of the pinned ActiveMQ All QTF CSV is seed_0 with a non-empty APFDc_uniqueBug. First scheduled stage and first iteration minimize worker RNG ambiguity. No alternate allowed.",
+    "rule": "Use upstream compute_metrics on the complete saved and reloaded All permutation. Require exact decimal equality between str(round(value,3)) and the selected published field. No additional tolerance. Apply duration + 0.001 once per test, sum suffix costs less half detection cost for each failure, divided by failure count times total cost. Never round individual durations.",
+    "seed_rule": "Fresh eval_tcp module global random.Random(10), iteration zero. No reseeding with 0. Random smoke in a separate fresh process.",
+    "order_rule": "QTF ascending (last_duration+1e-6, tie_score), fallback 1e-6 only for legitimately unseen classes. Original input order. All testclass IDs exactly once with matching outcome, adjusted duration and last_outcome. No filters."
+  },
+  "unique_csv_row": true,
+  "eligible": true
+}

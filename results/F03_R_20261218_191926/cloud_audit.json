@@ -1,0 +1,50 @@
+{
+  "iofrol_all": {
+    "checked": 1332,
+    "k2": {
+      "eligible_agree": 104,
+      "possible_002": 82
+    },
+    "k3": {
+      "eligible_agree": 99,
+      "possible_002": 80
+    },
+    "agree_m_at_least_3": 99
+  },
+  "iofrol_first": {
+    "checked": 1332,
+    "k2": {
+      "eligible_agree": 121,
+      "possible_002": 94
+    },
+    "k3": {
+      "eligible_agree": 112,
+      "possible_002": 90
+    },
+    "agree_m_at_least_3": 112
+  },
+  "paintcontrol_all": {
+    "checked": 1284,
+    "k2": {
+      "eligible_agree": 127,
+      "possible_002": 62
+    },
+    "k3": {
+      "eligible_agree": 95,
+      "possible_002": 47
+    },
+    "agree_m_at_least_3": 95
+  },
+  "paintcontrol_first": {
+    "checked": 1248,
+    "k2": {
+      "eligible_agree": 108,
+      "possible_002": 43
+    },
+    "k3": {
+      "eligible_agree": 78,
+      "possible_002": 36
+    },
+    "agree_m_at_least_3": 78
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source": "F03-R tie envelopes and fixed order, APFDc",
+  "checked_pairs_both_levels": 314,
+  "PR1012_fixed_witness_worst": "-1271422000000000077905/18724315000000000002463",
+  "PR1012_join17_min": "1051821999999999920053/18724315000000000002463",
+  "robust_minimum": 1,
+  "all_seventeen_robust": true
+}

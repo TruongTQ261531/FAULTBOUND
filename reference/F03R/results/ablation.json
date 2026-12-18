@@ -1,0 +1,64 @@
+{
+  "iofrol_all": {
+    "eligible_agree_m_ge_2": 104,
+    "global_hits": 83,
+    "k2_hits": 82,
+    "gap_ge_002": 75,
+    "missed": [
+      {
+        "cycle": 120,
+        "m": 23,
+        "global_margin": "17479369/501481820",
+        "k2_margin": "-540087/52787560",
+        "attaining_threshold_k": [
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    ]
+  },
+  "iofrol_first": {
+    "eligible_agree_m_ge_2": 121,
+    "global_hits": 94,
+    "k2_hits": 94,
+    "gap_ge_002": 68,
+    "missed": []
+  },
+  "paintcontrol_all": {
+    "eligible_agree_m_ge_2": 127,
+    "global_hits": 63,
+    "k2_hits": 62,
+    "gap_ge_002": 57,
+    "missed": [
+      {
+        "cycle": 227,
+        "m": 29,
+        "global_margin": "53885/2200806",
+        "k2_margin": "-80507/2934408",
+        "attaining_threshold_k": [
+          3
+        ]
+      }
+    ]
+  },
+  "paintcontrol_first": {
+    "eligible_agree_m_ge_2": 108,
+    "global_hits": 43,
+    "k2_hits": 43,
+    "gap_ge_002": 53,
+    "missed": []
+  }
+}

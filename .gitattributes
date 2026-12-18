@@ -1,0 +1,3 @@
+/results/** -text
+/reference/** -text
+/ARTIFACTS.sha256 -text

@@ -1,0 +1,36 @@
+{
+  "source": "F04-A ABB from F03-R",
+  "matched_files": {
+    "verify.json": {
+      "equal_after_newline_normalization": true,
+      "reference_sha256": "3809bbf0c07c672a6356b2e449a316fb13cac63459f714b415a5612d616f73f1",
+      "windows_sha256": "3d3767848eee4eba6bc9433a730821aea2023832cfccb6dc6bdc9e43624c785e"
+    },
+    "bridge.txt": {
+      "equal_after_newline_normalization": true,
+      "reference_sha256": "f82b10220db3820c6efab4969da753229ea6d1f4777b20bbcc37ea9dbafa6aab",
+      "windows_sha256": "3e767b7fa0fa7eb8f8b0a0179dca12206c5629331388631a4ab56599aa0dc1c5"
+    },
+    "counts.json": {
+      "equal_after_newline_normalization": true,
+      "reference_sha256": "1e682936588aedbb683c981271b3b6122126f94c7b976aededc14d0b44cf49b6",
+      "windows_sha256": "ca2edb5b23fcb28fad7a3398d44070fff29f9ad200420b64d0d63a863eaf496a"
+    },
+    "certificates.jsonl": {
+      "equal_after_newline_normalization": true,
+      "reference_sha256": "4f2ef389b31f9ad7fc90ff45acd06a0f48dbb25670df7c79c3cce23af4189c7f",
+      "windows_sha256": "86e5ecc2b28b83b1c80b79aa8742752f0b1d102759e7c358a7e4d63df3bc6ee6"
+    },
+    "summary.csv": {
+      "equal_after_newline_normalization": true,
+      "reference_sha256": "08bbfe6df4ba4ca8439f66067a0cc06ab597701971f63f826c99e1c7a9545460",
+      "windows_sha256": "08bbfe6df4ba4ca8439f66067a0cc06ab597701971f63f826c99e1c7a9545460"
+    }
+  },
+  "checked": 5196,
+  "eligible": 1191,
+  "witnesses": 2382,
+  "small_m_le_7": 145,
+  "pair_tests_both": 6396842,
+  "errors": 0
+}

@@ -1,0 +1,7 @@
+source,project,pr,build,stage,seed,variant,metric,analysis,global_signed_margin,k2_signed_margin,signed_gap,positive_risk_gap,global_hit,k2_hit,k2_winner,false_certainty,low_loss,high_loss
+F03-A local QTF vs ML_fall refit155,activemq,PR-1010,1,single,0,d_nofilter,APFDc,post_hoc,-0.264072205389226,-0.5096783007230368,0.2456060953338108,0.0,False,False,ML_fall refit,False,0.0,0.2456060953338108
+F03-A local QTF vs ML_fall refit155,activemq,PR-1010,1,single,0,d_nofilter,APFD,post_hoc,-0.8993135011441648,-0.9393592677345538,0.04004576659038902,0.0,False,False,ML_fall refit,False,0.0,0.04004576659038902
+F03-A local QTF vs ML_fall refit155,activemq,PR-1012,1,single,0,d_nofilter,APFDc,post_hoc,0.0679021902803921,0.0679021902803921,0.0,0.0,True,True,ambiguous,False,0.0,0.19477761936818516
+F03-A local QTF vs ML_fall refit155,activemq,PR-1012,1,single,0,d_nofilter,APFD,post_hoc,0.2444698703279939,0.16762013729977115,0.07684973302822273,0.07684973302822273,True,True,ambiguous,False,0.10011441647597254,0.07684973302822273
+F03-A local QTF vs ML_fall refit155,activemq,PR-1013,1,single,0,d_nofilter,APFDc,post_hoc,-0.2510275006046768,-0.26070771001433224,0.009680209409655388,0.0,False,False,ML_fall refit,False,0.0,0.009680209409655388
+F03-A local QTF vs ML_fall refit155,activemq,PR-1013,1,single,0,d_nofilter,APFD,post_hoc,-0.8777142857142857,-0.8845714285714286,0.006857142857142857,0.0,False,False,ML_fall refit,False,0.0,0.006857142857142857

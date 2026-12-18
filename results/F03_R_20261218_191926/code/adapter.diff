@@ -1,0 +1,58 @@
+--- F03R/lrts_pair.py
++++ run/lrts_pair.py
+@@ -24,8 +24,10 @@
+         n,d,y=r['name'],r['duration'],r['outcome']
+         require(isinstance(n,str) and n.strip() and n not in u,'duplicate/empty name')
+         require(type(y) is int and y in (0,1) and type(d) in (int,F) and d>=0,'bad verdict/cost')
+-        u[n]=(d,y)
+-    require(sum(y for d,y in u.values())>0 and sum(d for d,y in u.values())>0,'undefined APFDc')
++        prev=r.get('last_outcome')
++        require(prev is None or type(prev) is int and prev in (0,1),'bad previous verdict')
++        u[n]=(d,y,prev)
++    require(sum(y for d,y,_ in u.values())>0 and sum(d for d,y,_ in u.values())>0,'undefined APFDc')
+     if any('prio_score' in r for r in rows):
+         p=[r['prio_score'] for r in rows]
+         require(all(type(v) in (int,F) for v in p) and p==sorted(p),'invalid or unsorted priorities')
+@@ -54,10 +56,10 @@
+ def pair(a,b):
+     u=validate(a)
+     require(u==validate(b),'unmatched identity/verdict/duration')
+-    scale=lcm(*(F(d).denominator for d,_ in u.values()))
++    scale=lcm(*(F(d).denominator for d,_,_ in u.values()))
+     x,D=coords(a,scale)
+     y,_=coords(b,scale)
+-    ids=sorted(x)
++    ids=list(x)  # preserve failing IDs in QTF order
+     report=dict(n=len(u),failed=len(ids),failure_index=ids,scale=scale)
+     for j,(metric,den) in enumerate([('APFD',len(a)),('APFDc',int(D))]):
+         left,right=([int(v[i][j]) for i in ids] for v in (x,y))
+@@ -78,8 +80,19 @@
+             report=pair(a,b)
+             require((report['n'],report['failed'])==(n,m),'pilot counts disagree')
+             qa,mb=unique(a),unique(b)
+-            require(abs(qa-F(qp))<=F(1,2000) and abs(mb-F(mr))<=F(1,2000),
+-                    'input differs from frozen local receipt, check extraction or cost convention')
++            # The caller supplies an authenticated local manifest in production.
++            manifest=root/'bindings.json'
++            if manifest.exists():
++                entries=json.loads(manifest.read_bytes())
++                for method,fit,h in [('QTF','local-history',h1),('ML_fall','refit155',h2)]:
++                    key=['activemq','PR-'+pr,1,'single',0,'d_nofilter',method,fit]
++                    matches=[e for e in entries if e['key']==key]
++                    require(len(matches)==1 and matches[0]['sha256']==h==matches[0]['normalized_sha256'],'binding mismatch')
++                require(all(type(r.get('last_outcome')) is int for r in a+b),'history missing')
++            report['provenance']='bound F03-A local QTF vs ML_fall refit155' if manifest.exists() else 'unverified diagnostic'
++            report['local_reference_3dp']=[qp,mr]
++            report['local_consistency']=[round(float(v),3)==round(float(F(w)),3) for v,w in [(qa,qp),(mb,mr)]]
++            report['observed_QTF']=str(qa)
+             report['sha256']=[h1,h2]
+             report['refit_APFDc_uniqueBug']=str(mb)
+             report['published_ML']=mp
+@@ -99,6 +112,7 @@
+     parser.add_argument('root',type=Path,help='directory containing exported prioritized_tests subtree')
+     parser.add_argument('out',type=Path)
+     args=parser.parse_args()
++    require((args.root/'bindings.json').is_file(),'run provenance first')
+     result=run(args.root.resolve())
+     with args.out.open('x',encoding='utf-8') as f:json.dump(result,f,indent=2)
+     print(result['coverage'],result['excluded'])

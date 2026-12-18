@@ -1,0 +1,223 @@
+{
+  "selection": {
+    "repository": "https://github.com/lrtsuser/LRTS",
+    "commit": "2c1b68e9b1d4ec6c4f304869e36af2e3168da889",
+    "project": "activemq",
+    "pr_name": "PR-656",
+    "build_id": "1",
+    "stage_id": "single",
+    "seed": "seed_0",
+    "tcp": "QTF",
+    "variant": "LRTS-All",
+    "dataset": "d_nofilter",
+    "filters": [],
+    "endpoint": "APFDc_uniqueBug",
+    "reason": "First data row of the pinned ActiveMQ All QTF CSV is seed_0 with a non-empty APFDc_uniqueBug. First scheduled stage and first iteration minimize worker RNG ambiguity. No alternate allowed.",
+    "rule": "Use upstream compute_metrics on the complete saved and reloaded All permutation. Require exact decimal equality between str(round(value,3)) and the selected published field. No additional tolerance. Apply duration + 0.001 once per test, sum suffix costs less half detection cost for each failure, divided by failure count times total cost. Never round individual durations.",
+    "seed_rule": "Fresh eval_tcp module global random.Random(10), iteration zero. No reseeding with 0. Random smoke in a separate fresh process.",
+    "order_rule": "QTF ascending (last_duration+1e-6, tie_score), fallback 1e-6 only for legitimately unseen classes. Original input order. All testclass IDs exactly once with matching outcome, adjusted duration and last_outcome. No filters."
+  },
+  "published": "0.996",
+  "published_archive": "artifact/evaluation/eval_outcome/d_nofilter/activemq/QTF.csv.zip",
+  "member": "QTF.csv",
+  "csv_line": 2,
+  "raw": {
+    "url": "https://zenodo.org/records/15603448/files/activemq.zip?download=1",
+    "doi": "10.5281/zenodo.15603448",
+    "provider_md5": "9c8b1aa05ec3be9cacd915e76f9ff7e6",
+    "observed_local_sha256": null,
+    "members": [
+      "activemq/PR/PR-644/testReport_build1.json.zip",
+      "activemq/PR/PR-656/testReport_build1.json.zip"
+    ]
+  },
+  "processed_drive_metadata_only": {
+    "id": "13vnCA0tY2BMY9irfn0nV01bJnST6z4kx",
+    "title": "long_running_test_suites.zip",
+    "mime_type": "application/zip",
+    "size": "3016466104",
+    "url": "https://drive.google.com/file/d/13vnCA0tY2BMY9irfn0nV01bJnST6z4kx/view?usp=drivesdk",
+    "display_url": "https://drive.google.com/file/d/13vnCA0tY2BMY9irfn0nV01bJnST6z4kx/view?usp=drivesdk",
+    "file_or_folder": "file",
+    "created_time": null,
+    "modified_time": null,
+    "parent_ids": null,
+    "drive_id": null,
+    "current_user_can_share": null,
+    "has_augmented_permissions": null,
+    "shared": null,
+    "permissions": null,
+    "source_visibility_status": "access_not_verified",
+    "md5_checksum": "434af0cf05a4422b05b5c57ebe3e13fe",
+    "sha256_checksum": "49ab497ce43b1706a7f8d340859c602be6adbcc1996cd81d0438523209cb9d6c"
+  },
+  "history_only": [
+    "activemq",
+    "PR-644",
+    1,
+    "single"
+  ],
+  "stage_expectations": {
+    "num_pass_class": 324,
+    "num_fail_class": 1,
+    "num_trans_class": 1,
+    "seconds_before_offset": "4561.209",
+    "seconds_after_offset_decimal": "4561.534"
+  },
+  "method_notes": "QTF and Random as independent seed_0 workers. Rebuild historical.csv from official prior data. No DeConf. Metadata raw sum check uses 3 decimals on upstream class durations. Published score comparison uses only the frozen rule.",
+  "metadata": {
+    "dataset": {
+      "git_blob_reported": "c744f55c83a42e1f7ad7f246098e68fe1388dc94",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/metadata/dataset.csv",
+      "prefix_lines": "1-3 with LF",
+      "prefix_sha256": "d0141f564e5f05187f7ed606caa094ce728ba1191f1fcf3677a9d0b6cac4cff4",
+      "chronology": "project activemq, PR/build/time projected from lines 1-512"
+    },
+    "dataset_init": {
+      "git_blob_reported": "36ed172c86606d76328273ffd860cadb1bb868e9",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/metadata/dataset_init.csv",
+      "prefix_lines": "1-3 with LF",
+      "prefix_sha256": "efa9eb510294fb7ab3df0bde8e2f20756164fa8d0dec1652b1f9ac406ecde3cb",
+      "chronology": "project activemq, PR/build/time projected from lines 1-512"
+    },
+    "dataset_filter": {
+      "git_blob_reported": "28f67b3cf2d87e0755f2b3061b7fa8d9c96d17a8",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/metadata/dataset_filter.csv",
+      "prefix_lines": "1-3 with LF",
+      "prefix_sha256": "7f8f67b19c44aec357b5a70b91ce8d32cb7bc9fd396b84e7e45b6b0e35e946f2",
+      "chronology": null
+    }
+  },
+  "github_files": {
+    "artifact/evaluation/eval_utils.py": {
+      "git_blob": "ce3483875f30a656b925cabaf40b38f4fa5f3e04",
+      "sha256": "f5900a9aba9090584b7485da196edd8dec93e16125cc80e0cf4d1c1ab9990510",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_utils.py"
+    },
+    "README.md": {
+      "git_blob": "4e040bf4de6ec36c162c1d64d84c48b7d61a44c4",
+      "sha256": "e1ed716d7df00a4c3cec65042f0103e8baf6a94b2bd6164f69503a6b4d10e09b",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/README.md"
+    },
+    "artifact/evaluation/eval_main.py": {
+      "git_blob": "d222be37aa514a9184e99aea70840ed838859132",
+      "sha256": "d29525a89b60cb1ab27d5b1763cb9e6b2f92a3611d936ee68c4211e716c33ded",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_main.py"
+    },
+    "artifact/evaluation/eval_metric.py": {
+      "git_blob": "da05303c08c0f5f2257cb1b27e8da9499fcde0e3",
+      "sha256": "f384f8f20a58a5b61ee79bcb5baa47c3ca42e7c274882add73c55f404ba1ff77",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_metric.py"
+    },
+    "artifact/evaluation/eval_const.py": {
+      "git_blob": "5f18bb617578f9580e49709cb61271e28543dda0",
+      "sha256": "25aa0f0cf0eb1371fb9cc829de55097d2001bba87949b7cc972a9ba65d832862",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_const.py"
+    },
+    "artifact/evaluation/eval_outcome/d_nofilter/activemq/QTF.csv.zip": {
+      "git_blob": "328612e5a32b048594cbdc3519a7e59fd14a68c3",
+      "sha256": "1c2cde323c2d199b0411126f3549f3493260af30533e6307986eb99655cb5c31",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_outcome/d_nofilter/activemq/QTF.csv.zip"
+    },
+    "artifact/const.py": {
+      "git_blob": "324c5e33858553ac2430231cb9eab0fa6d56cfa1",
+      "sha256": "bd14a4a40802c45915a657b14e6dca61d19b3e3995f95a94963fe454eac1d745",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/const.py"
+    },
+    "artifact/evaluation/eval_tcp.py": {
+      "git_blob": "dfe31b6389469f6f9b697eb9c69f5dc0cea1af9e",
+      "sha256": "c25de7fa4b637a47b6dea107f448d41e34de94aa961f04c0c4a01461d505790a",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_tcp.py"
+    },
+    "requirements.txt": {
+      "git_blob": "6ed91d76d27d1992898e39d07c887266733fb5e2",
+      "sha256": "c89243270f5fb89f1d717f90ed896c977a51cf94e57152a3cc3daddf6feb9a3f",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/requirements.txt"
+    },
+    "artifact/README.md": {
+      "git_blob": "da283a338016ad7b042cfc6bd0e8436b6eec5519",
+      "sha256": "0623ffbf66cdcdfb7a506c7d3d573a1db6a58e928073776c03bbaba0a15187fe",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/README.md"
+    },
+    "artifact/build_dataset.py": {
+      "git_blob": "1803937cf605f33ca95f2bb7efa200bc7dc2189d",
+      "sha256": "bf3925098fe6ce20331086abf48ac0b40ef434fd4039793ea74a3549fce9873d",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/build_dataset.py"
+    },
+    ".gitignore": {
+      "git_blob": "fe8680b78425031aae2888dc82e3447d84894cb3",
+      "sha256": "8b9a6cda306473ea136fe5646595e8855201662645a35c4a9c22a53f3f304fe6",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/.gitignore"
+    },
+    "artifact/evaluation/extract_test_features.sh": {
+      "git_blob": "f56a6a3f9bf30a6c776521adeffdec174b4f4066",
+      "sha256": "f3a28b5f4e1d2c1e866114bc1ebcfbd6f960ddcb945c71d5718f3e8f2cdedf33",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/extract_test_features.sh"
+    },
+    "artifact/evaluation/README.md": {
+      "git_blob": "c050a5e6d42d8fe8daaf1fd2c2794ab7145322e3",
+      "sha256": "e49123cf5a45f6fed7d12b782e94939bc8b3e88c5a84e11743669b9c26b45df1",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/README.md"
+    },
+    "artifact/evaluation/extract_hist_features.py": {
+      "git_blob": "ede8ae411ed8af666576d1b9503d5778b2d853c2",
+      "sha256": "04583baeee5bb900e92536ce6e31550595d59cdb9ea61518347eff45e6372c19",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/extract_hist_features.py"
+    },
+    "artifact/collect_builds.sh": {
+      "git_blob": "4fa71cf697b4470d6603d7bec90512aa48d03b9d",
+      "sha256": "1c77264393e1ff2bb352ce74dcb4a417c7fae1f502e849786f74541361e4fd72",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/collect_builds.sh"
+    },
+    "artifact/extract_test_result.py": {
+      "git_blob": "8b1baf1e02b2aaab307f9cda6d50afc749a9ee1f",
+      "sha256": "b4c8b1c55279e336803bd0b95db60a5f2808772fb612a986e2457f2525fdf1b3",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/extract_test_result.py"
+    },
+    "artifact/analysis_paper/viz_dataset.py": {
+      "git_blob": "5684c61009f5be1b54ba9f43f569b37d841c232f",
+      "sha256": "6e824ba52fea60b435c712b1b491397a16b8992e0423728b3d8e0576026f863e",
+      "url": "https://github.com/lrtsuser/LRTS/blob/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/analysis_paper/viz_dataset.py"
+    }
+  },
+  "bundle_inputs_sha256": {
+    "logs/dataset_chronology.csv": "24cdfc124f00f5033d9c4ea3f022767293be5ce36d197fe17ef35ce7942bcaf1",
+    "logs/dataset_init_chronology.csv": "24cdfc124f00f5033d9c4ea3f022767293be5ce36d197fe17ef35ce7942bcaf1",
+    "metadata/dataset.csv": "d0141f564e5f05187f7ed606caa094ce728ba1191f1fcf3677a9d0b6cac4cff4",
+    "metadata/dataset_filter.csv": "7f8f67b19c44aec357b5a70b91ce8d32cb7bc9fd396b84e7e45b6b0e35e946f2",
+    "metadata/dataset_init.csv": "efa9eb510294fb7ab3df0bde8e2f20756164fa8d0dec1652b1f9ac406ecde3cb",
+    "pinned/artifact/const.py": "bd14a4a40802c45915a657b14e6dca61d19b3e3995f95a94963fe454eac1d745",
+    "pinned/artifact/evaluation/eval_const.py": "25aa0f0cf0eb1371fb9cc829de55097d2001bba87949b7cc972a9ba65d832862",
+    "pinned/artifact/evaluation/eval_main.py": "d29525a89b60cb1ab27d5b1763cb9e6b2f92a3611d936ee68c4211e716c33ded",
+    "pinned/artifact/evaluation/eval_metric.py": "f384f8f20a58a5b61ee79bcb5baa47c3ca42e7c274882add73c55f404ba1ff77",
+    "pinned/artifact/evaluation/eval_outcome/d_nofilter/activemq/QTF.csv.zip": "1c2cde323c2d199b0411126f3549f3493260af30533e6307986eb99655cb5c31",
+    "pinned/artifact/evaluation/eval_tcp.py": "c25de7fa4b637a47b6dea107f448d41e34de94aa961f04c0c4a01461d505790a",
+    "pinned/artifact/evaluation/eval_utils.py": "f5900a9aba9090584b7485da196edd8dec93e16125cc80e0cf4d1c1ab9990510",
+    "pinned/artifact/evaluation/extract_hist_features.py": "04583baeee5bb900e92536ce6e31550595d59cdb9ea61518347eff45e6372c19",
+    "pinned/artifact/extract_test_result.py": "b4c8b1c55279e336803bd0b95db60a5f2808772fb612a986e2457f2525fdf1b3",
+    "replay.py": "2c301a219865bc06695ab31be886a4594c67f7e03d67b64e3d6f604e3e47fdc7",
+    "selection.json": "2f3842c37b9c449a11ff925e0a37869433a74aed868396400dd082631a3ff133"
+  },
+  "v4_inputs_sha256": {
+    "FAULTBOUND_V4_SCIENTIFIC_REPORT(1).md": "5d54b4112034ae831a544847a7a853212a5fe637b79cc097c487ae50e047f7c1",
+    "faultbound_v4_execution(1).zip": "66eba94c1f9080e7bb0c1349f334dcccd390fee4a9933459e9957fc917a86d93"
+  },
+  "v4_members_sha256": {
+    "CODEX_HANDOFF.md": "3af6eb402959207287264701c9ffbb9764185921111853f2145549d668dfed14",
+    "MATHEMATICAL_FOUNDATIONS.md": "03bf63ae892b6b7e30584cca453cefcd02924ffdb7c4676e7a62f09369857c93",
+    "PROTOCOL.md": "4395a76cc2bbd29303769e3976b3793e7d433a9e2c72a911ff0cc01d14e6ffe1",
+    "README.md": "d873a306cca751983ac944383b01e7b57e85b5504a81767090008c1aab957afe",
+    "SCIENTIFIC_REPORT.md": "5d54b4112034ae831a544847a7a853212a5fe637b79cc097c487ae50e047f7c1",
+    "calibrate_mapping.py": "05924fb02be4af965287691829634bb6a92e43105c02b6aa439dfc94059beeab",
+    "faultbound.py": "2c185f740d484d82f67c02eefdd99c5905f94aaa8cdf42a75d24d2c5b391453e",
+    "lrts_audit.py": "ffb1e48ba3d6a7027a02439aa210c84de90a886ba9e2af572ccdf3b419bd48e6",
+    "replay_abb.py": "e7ca1f25f9259d953ca2d7ba172ffd775d05dfadeae5e518938b18912a1785ca",
+    "verify_ranked_replay.py": "a8523bea07a747a596d3e71d675785a91bde5346e3843ba7746fd6ff00ac7c3f",
+    "verify_solver.py": "9b7aeec60ec60b1ee02740337062a2da48d197ddbcdcb3a0c4bb00b0ff4aa658",
+    "DATASET_MANIFEST.json": "5861519616e9ff5a7af76f89eb2399681eeab43dcde09313cb58d59e64a34c47",
+    "results/solver.json": "716aeed8ee9bbadc1f4f21d5aa89853e35995b5f0df327897d4bd2d4d5b51494",
+    "results/abb_iofrol.json": "65a73915d173952917e18c55cc0e6358a03379806b89aa7f0a21c92607dce433",
+    "results/abb_paintcontrol.json": "790f32682fb2035cdb91ed2b62a88588948e9a83cffc266947b7de512757df65",
+    "results/lrts_activemq_smoke.json": "dbeb1036aed92ec4c9fa8f0de7dca7d352a3cc2b24fbaca27b533d05f4ddfd07"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "QTF": {
+    "method": "QTF",
+    "seed": "seed_0",
+    "classes": 325,
+    "passes": 324,
+    "failures": 1,
+    "permutation_and_values": true,
+    "order_sha256": "afc23073bfb87fc1f3f7db8092311ea16b9b4a06a5ed9ac4daddadd7ac0dd0f9",
+    "endpoint": "APFDc_uniqueBug",
+    "raw": 0.9961685038410326,
+    "rounded": "0.996",
+    "published": "0.996",
+    "delta": "0.000",
+    "status": "PASS"
+  },
+  "Random": {
+    "method": "Random",
+    "seed": "seed_0",
+    "classes": 325,
+    "passes": 324,
+    "failures": 1,
+    "permutation_and_values": true,
+    "order_sha256": "35b62f9dd4def36823d88bf8cf140a86b82927612884f35d15b437464dfba5be"
+  },
+  "delta": "0.000",
+  "published": "0.996",
+  "endpoint": "APFDc_uniqueBug",
+  "cohort": {
+    "repository": "https://github.com/lrtsuser/LRTS",
+    "commit": "2c1b68e9b1d4ec6c4f304869e36af2e3168da889",
+    "project": "activemq",
+    "pr_name": "PR-656",
+    "build_id": "1",
+    "stage_id": "single",
+    "seed": "seed_0",
+    "tcp": "QTF",
+    "variant": "LRTS-All",
+    "dataset": "d_nofilter",
+    "filters": [],
+    "endpoint": "APFDc_uniqueBug",
+    "reason": "First data row of the pinned ActiveMQ All QTF CSV is seed_0 with a non-empty APFDc_uniqueBug. First scheduled stage and first iteration minimize worker RNG ambiguity. No alternate allowed.",
+    "rule": "Use upstream compute_metrics on the complete saved and reloaded All permutation. Require exact decimal equality between str(round(value,3)) and the selected published field. No additional tolerance. Apply duration + 0.001 once per test, sum suffix costs less half detection cost for each failure, divided by failure count times total cost. Never round individual durations.",
+    "seed_rule": "Fresh eval_tcp module global random.Random(10), iteration zero. No reseeding with 0. Random smoke in a separate fresh process.",
+    "order_rule": "QTF ascending (last_duration+1e-6, tie_score), fallback 1e-6 only for legitimately unseen classes. Original input order. All testclass IDs exactly once with matching outcome, adjusted duration and last_outcome. No filters."
+  },
+  "unique_csv_row": true,
+  "eligible": true
+}

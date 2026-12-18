@@ -1,0 +1,13 @@
+source,project,variant,bound,n,one,two,more,median,maximum,any_partner,mean_pair_fraction,pooled_pair_fraction,exact_total,greedy_total,greedy_worse
+ABB duration-ml APFDc,paintcontrol,all,challenger < 0,63,24,3,36,5,109,21,0.1847025655728447,0.0006923206916665304,937,948,11
+ABB duration-ml APFDc,paintcontrol,all,challenger < 0.02,63,27,1,35,4,92,23,0.19793007880035793,0.000823152948359418,831,,
+ABB duration-ml APFDc,iofrol,all,challenger < 0,83,3,11,69,6,210,2,0.014725568942436412,3.0325851271916746e-05,1406,1448,42
+ABB duration-ml APFDc,iofrol,all,challenger < 0.02,83,7,11,65,5,197,2,0.01877346411364838,0.00026535119862927155,1302,,
+ABB duration-ml APFDc,both,all,challenger < 0,146,27,14,105,6.0,210,23,0.08807180721446191,0.0002400098075950154,2343,2396,53
+ABB duration-ml APFDc,both,all,challenger < 0.02,146,34,12,100,5.0,197,25,0.09608077045106415,0.00044203245139801394,2133,,
+ABB duration-ml APFDc,paintcontrol,first,challenger < 0,43,8,4,31,13,31,6,0.09496124031007752,0.0004116032928263426,561,572,11
+ABB duration-ml APFDc,paintcontrol,first,challenger < 0.02,43,8,5,30,11,29,6,0.09496124031007752,0.0004116032928263426,508,,
+ABB duration-ml APFDc,iofrol,first,challenger < 0,94,9,12,73,5.0,219,3,0.031420588867397375,0.00016815099959763868,1093,1126,33
+ABB duration-ml APFDc,iofrol,first,challenger < 0.02,94,12,15,67,5.0,209,3,0.035526598572511225,0.0004203774989940967,1010,,
+ABB duration-ml APFDc,both,first,challenger < 0,137,17,16,104,6,219,9,0.051364005013640045,0.00022524903809466895,1654,1698,44
+ABB duration-ml APFDc,both,first,challenger < 0.02,137,20,20,97,6,209,9,0.05418126714707583,0.0004183196421758138,1518,,

@@ -1,0 +1,7 @@
+{
+  "threshold_cases": 3800,
+  "evidence_partitions": 367480,
+  "compatible_partition_pairs": 6743000,
+  "larger_vs_reference": 250,
+  "disagreements": 0
+}
