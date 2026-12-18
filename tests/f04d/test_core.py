@@ -2,6 +2,7 @@ import itertools as it
 import random
 import unittest
 from fractions import Fraction as F
+from f04d.coalitions import odp
 from f04b import core
 from f04c import solver as old, cover, generic
 from f04d import solver, reduction
@@ -48,7 +49,7 @@ class Tests(unittest.TestCase):
         for mode in ("all", "types", "frontier"):
             part = solver.kernel(a, b, e, p, q, mode=mode)
             self.assertEqual(q * objective(a, b, part, e) - p * len(part), best)
-        for fn in [core.kernel, old.kernel, cover.kernel] + (
+        for fn in [odp, core.kernel, old.kernel, cover.kernel] + (
             [generic.kernel] if cp else []
         ):
             part = fn(a, b, e, p, q)

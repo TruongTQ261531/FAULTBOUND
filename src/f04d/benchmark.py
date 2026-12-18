@@ -99,10 +99,12 @@ class Limit(Exception):
 
 
 def method(name, a, b, e, p, q, stats=None):
-    if name == "partition":
+    if name in ("ODP", "partition"):
+        from .coalitions import odp
+
         if len(a) > 12:
             raise Limit("n")
-        return exact_sets(a, b, e, p, q)
+        return (odp if name == "ODP" else exact_sets)(a, b, e, p, q)
     if name == "CP":
         if len(a) > 32:
             raise Limit("n")
@@ -236,13 +238,27 @@ def alarm(*args):
     raise TimeoutError()
 
 
-def main(out):
+def supplement():
+    from .utility import cases
+
+    for row in samples():
+        if len(row[2]) <= 12:
+            yield row
+    for panel, project, case, strict, timing, coords in cases():
+        if timing or not panel.startswith("held-"):
+            continue
+        a, b, D, z = coords
+        edges = [(i, j) for i, j in combinations(range(len(z)), 2) if z[i] != z[j]]
+        yield panel, case, a, b, D, set(edges[:3]), z, None, "observed"
+
+
+def main(out, extra=False):
     out.mkdir(parents=True, exist_ok=True)
     signal.signal(signal.SIGALRM, alarm)
     rng = random.Random(40404)
     rows = []
     memory = set()
-    for family, case, a, b, D, e, z, mult, cost in samples():
+    for family, case, a, b, D, e, z, mult, cost in supplement() if extra else samples():
         if case == "0":
             print(family, flush=True)
         for task in (
@@ -259,6 +275,8 @@ def main(out):
                 "frontier",
                 "types",
             ]
+            if extra:
+                names.append("ODP")
             rng.shuffle(names)
             expected = None
             for name in names:
@@ -277,7 +295,7 @@ def main(out):
                     method=name,
                     n=len(a),
                     edges=len(e),
-                    density=1 / mult,
+                    density=1 / mult if mult else "",
                     cost=cost,
                     cover_size=len(cover.greedy_cover(e)),
                 )
@@ -336,4 +354,4 @@ def main(out):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    main(Path(sys.argv[1]), "--supplement" in sys.argv)
