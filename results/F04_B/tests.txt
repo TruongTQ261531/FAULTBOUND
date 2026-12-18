@@ -1,0 +1,11 @@
+test_enumerate (test_core.Test.test_enumerate) ... ok
+test_logical (test_core.Test.test_logical) ... ok
+test_stress (test_core.Test.test_stress) ... ok
+test_tree (test_core.Test.test_tree) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 5.436s
+
+OK
+closed-state/coordinate checks, compatible worlds 4082 32894
+320 random trajectories + 200 trimmed vs full checks
