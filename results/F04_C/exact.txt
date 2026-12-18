@@ -5,9 +5,10 @@ test_constraints (test_exact.Exact.test_constraints) ... ok
 test_graphs (test_exact.Exact.test_graphs) ... ok
 test_nonuniversal (test_exact.Exact.test_nonuniversal) ... ok
 test_random (test_exact.Exact.test_random) ... ok
+test_sweep (test_exact.Exact.test_sweep) ... ok
 
 ----------------------------------------------------------------------
-Ran 7 tests in 3.714s
+Ran 8 tests in 3.996s
 
 OK
 600 configurations, subsets 6544 real-feasible 4778

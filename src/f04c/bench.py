@@ -124,7 +124,7 @@ def interrupt(*_):
     raise TimeoutError
 
 
-def run(out):
+def run(out, extra=False):
     out.mkdir(exist_ok=True, parents=True)
     signal.signal(signal.SIGALRM, interrupt)
     rng = random.Random(40403)
@@ -139,6 +139,10 @@ def run(out):
             methods += ["cp"] if not large else []
         if len(cover.greedy_cover(e)) <= 4:
             methods.append("cover")
+        if extra:
+            if large:
+                continue
+            methods = ["monge", "sweep", "heap", "B", "sort"]
         # For the large star, compare against lazy cuts (B capped interval, C threshold).
         if large:
             methods += ["lazy"]
@@ -275,4 +279,4 @@ def summarize(out, rows):
 
 
 if __name__ == "__main__":
-    run(Path(sys.argv[1]))
+    run(Path(sys.argv[1]), "--extra" in sys.argv)

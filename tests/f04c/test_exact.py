@@ -62,6 +62,7 @@ class Exact(unittest.TestCase):
             pools = [chosen]
             if case % 2 == 0 and m >= r:
                 pools.append(matching.ordered(mat))
+                pools.append(matching.sweep(rows, b, off, q))
             for k in range(1, r + 1):
                 for subset in it.combinations(range(r), k):
                     total += 1
@@ -81,7 +82,7 @@ class Exact(unittest.TestCase):
         vals = [(score(a, b, s, edges), len(s)) for s in partitions(len(a), edges)]
         optimum = max(q * v - p * k for v, k in vals)
         intervals = [F(v, k) for v, k in vals]
-        for m in ("heap", "sort", "monge", "hungarian", "all"):
+        for m in ("sweep", "heap", "sort", "monge", "hungarian", "all"):
             part = solver.kernel(a, b, edges, p, q, m)
             self.assertEqual(q * score(a, b, part, edges) - p * len(part), optimum)
         for impl in [core, cover] + ([generic] if cp else []):
@@ -158,6 +159,24 @@ class Exact(unittest.TestCase):
             (min(vals), max(vals)),
             solver.bounds(s.contract(a), s.contract(b), D, s.neg)[:2],
         )
+
+    def test_sweep(self):
+        r = random.Random(404034)
+        for _ in range(1000):
+            n = r.randint(1, 20)
+            m = r.randint(n, 100)
+            rows = sorted(r.randint(-100, 100) for _ in range(n))
+            cols = sorted(r.randint(-100, 100) for _ in range(m))
+            off = [r.randint(-100, 100) for _ in cols]
+            q = r.randint(1, 25)
+            mat = [[d + q * max(0, x - y) for y, d in zip(cols, off)] for x in rows]
+
+            def total(seq):
+                return sum(row[i] for row, i in zip(mat, seq, strict=True))
+
+            self.assertEqual(
+                total(matching.ordered(mat)), total(matching.sweep(rows, cols, off, q))
+            )
 
     def test_nonuniversal(self):
         # Row B=0. Retaining column 1 from p=0 loses the optimum at p=4.

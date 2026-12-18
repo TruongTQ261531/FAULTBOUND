@@ -101,3 +101,33 @@ def select(cost, method):
                 pool.update(sorted(range(m), key=row.__getitem__)[:r])
         return sorted(pool)
     raise ValueError(method)
+
+
+def sweep(rows, columns, offsets, q):
+    """Sorted b coordinates. Marginal costs after sweep, no dense matrix."""
+    from heapq import heappop, heappush, heapreplace
+
+    r, m = len(rows), len(columns)
+    if m <= r:
+        return list(range(m))
+    h = i = 0
+    paid = []  # largest of first h differences, negated
+    waiting = []  # later differences, stored net of q * current coordinate
+    while h < r or i < m:
+        if h < r and (i == m or rows[h] <= columns[i]):
+            if waiting:
+                d, j = heappop(waiting)
+                heappush(paid, (-d - q * rows[h], -j))
+            h += 1
+        else:
+            x = columns[i]
+            d, j = offsets[i], i
+            if len(paid) < h:
+                heappush(paid, (-d, -j))
+            else:
+                if h and (-d, -j) > paid[0]:
+                    old, k = heapreplace(paid, (-d, -j))
+                    d, j = -old, -k
+                heappush(waiting, (d - q * x, j))
+            i += 1
+    return sorted(-j for _, j in paid)

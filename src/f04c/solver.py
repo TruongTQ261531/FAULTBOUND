@@ -3,7 +3,7 @@
 from fractions import Fraction
 from time import perf_counter_ns as clock
 from f04b.core import linear, value, violated
-from .matching import select
+from .matching import select, sweep
 
 
 def check(a, b, edges, p, q):
@@ -67,11 +67,19 @@ def optimize(a, b, p, q, prepared, method, stats=None):
     begin = clock()
     gains = [max(0, q * (b[i] - a[i]) - p) for i in free]
     offsets = [q * a[i] + g for i, g in zip(free, gains)]
-    cost = [
-        [off + q * max(0, b[j] - b[i]) for i, off in zip(free, offsets)] for j in core
-    ]
-    t1 = clock()
-    cols = select(cost, method)
+    if method == "sweep":
+        t1 = clock()
+        cols = sweep([b[j] for j in core], [b[i] for i in free], offsets, q)
+        cost = [
+            {i: offsets[i] + q * max(0, b[j] - b[free[i]]) for i in cols} for j in core
+        ]
+    else:
+        cost = [
+            [off + q * max(0, b[j] - b[i]) for i, off in zip(free, offsets)]
+            for j in core
+        ]
+        t1 = clock()
+        cols = select(cost, method)
     t2 = clock()
     # Process smallest remaining row. Each layer permits the first t outsiders.
     # Solve for suffixes instead: skip the first available column, use it,
