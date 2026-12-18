@@ -1,0 +1,30 @@
+Independent local rerun in fresh external storage on the same Cloud machine
+Core command: bash src/f04b/reproduce.sh FRESH_EXTERNAL_DIRECTORY
+Core runner through repeats, then sign_audit, sensitivity and plot verified separately and incorporated into runner.
+Locked files checked: 22
+Ran 7 tests in 7.231s
+OK
+closed-state/coordinate checks, compatible worlds 4082 32894
+320 random trajectories + 200 trimmed vs full checks
+cases, rows, seconds, peak_worker_KiB, parent_KiB 2180 382184 61.82602128999861 27396 47384
+coloring checks 1099
+Identical: sign_audit.csv
+Identical: dependence.csv
+Identical: runs.csv.gz
+Identical: tree.csv
+Identical: critical.csv
+Identical: critical_paths.csv
+Identical: caps.csv
+Identical: guard.csv
+Identical: guard_continue.csv
+Identical: curves.csv
+Identical: contrasts.csv
+Identical: strata.csv
+Identical: repeats.csv
+Identical: secondary.csv.gz
+Identical: secondary_curves.csv
+Identical: transplant.csv.gz
+Identical: transplant_curves.csv
+Identical: transplant.json
+Identical: external.json
+Identical: budget.png
