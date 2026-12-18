@@ -1,0 +1,516 @@
+{
+  "cases": {
+    "click.6": [
+      "884af5c20fdc95c9c7352df35c37273391464fb9",
+      "b7cf06970e40a3144eb963ff34ed7c38934afb40"
+    ],
+    "click.9": [
+      "30e7f76a383b7ddba23f564f96871261d6f8800e",
+      "82a83fda1fafd4a43c67755140555bfd5afbd592"
+    ],
+    "jinja.0": [
+      "f71f5ebab2e76c5ee6f5f705a2703f3891e762bc",
+      "40a312e80f4f1b25f201293c3f1a840a1b88191d"
+    ],
+    "sqlparse.2": [
+      "f66d12c245412f28c58f045b646eb53c0e691b8b",
+      "cd4c1b66cb0a148b40f742d435c527f27cf0a9fb"
+    ],
+    "sqlparse.3": [
+      "df8e28495a87954a9d52de70c33ef7225c53b28f",
+      "f66d12c245412f28c58f045b646eb53c0e691b8b"
+    ],
+    "sqlparse.4": [
+      "e92a032c81d51a6645b4f8c32470481894818ba0",
+      "1a3bfbd50b82c05d9adcc51bacba059671dc1bc7"
+    ],
+    "sqlparse.5": [
+      "0c4902f3f7aafa8c2e63a375ec307c210842f543",
+      "b126ba5b2004474e9ad899456c077f976b761319"
+    ],
+    "sqlparse.6": [
+      "791e25de46f443597d99314cfd1a68217bcaf970",
+      "0c4902f3f7aafa8c2e63a375ec307c210842f543"
+    ],
+    "sqlparse.9": [
+      "39b5a02551de051b1e888135fe71759d5b49a134",
+      "7334ac99152d02bb09ab0abe79377174c2867f7c"
+    ],
+    "marshmallow.2": [
+      "252090c7c707166cf4fcfcdc73eb4376b7bbc4b7",
+      "024b5d09e9f026f0f96d220e243be69346687ce0"
+    ],
+    "marshmallow.3": [
+      "65374df0c31cdc45acc4435741779298201306a2",
+      "252090c7c707166cf4fcfcdc73eb4376b7bbc4b7"
+    ],
+    "marshmallow.4": [
+      "070dde08bad456e743a0d2e1842c142a799a9568",
+      "65374df0c31cdc45acc4435741779298201306a2"
+    ],
+    "marshmallow.6": [
+      "39e7c833e9c8711a49d6d710f7e3ee5cf2effbbe",
+      "19ca8dce2d5bde94509a4a89e495f35c695442d5"
+    ]
+  },
+  "patches": {
+    "884af5c20fdc95c9c7352df35c37273391464fb9": {
+      "project": "pallets/click",
+      "associated": "https://api.github.com/repos/pallets/click/commits/884af5c20fdc95c9c7352df35c37273391464fb9/pulls",
+      "records": {
+        "2930": {
+          "url": "https://github.com/pallets/click/pull/2930",
+          "pull": true,
+          "title": "Fix flag value set when is_flag=True and type is provided",
+          "labels": [
+            "parsing"
+          ],
+          "body_sha256": "2f717c2f233f5dc32463919875219a3e6801282af19233453c217eb5422a8f63"
+        },
+        "2829": {
+          "url": "https://github.com/pallets/click/pull/2829",
+          "pull": true,
+          "title": "Only try to set flag_value if is_flag is true",
+          "labels": [
+            "parsing"
+          ],
+          "body_sha256": "7cdcd7400c759780f4d93e736223b4f2bf8934eee34fb7654c26e5d75d2b4dcb"
+        },
+        "2894": {
+          "url": "https://github.com/pallets/click/issues/2894",
+          "pull": false,
+          "title": "Click 8.2.0 ignores is_flag options that have a type",
+          "labels": [
+            "parsing"
+          ],
+          "body_sha256": "c79ccec375eee806f01523eeb932d3ae258ce79cbf0bf12b7f11959b214d7f45"
+        },
+        "2897": {
+          "url": "https://github.com/pallets/click/issues/2897",
+          "pull": false,
+          "title": "Boolean flags are always False",
+          "labels": [
+            "parsing"
+          ],
+          "body_sha256": "dff03c767f75f41798bd1058a98b0fc1c2a6ba2fc57895b5ec8d8b54aaf944d3"
+        }
+      }
+    },
+    "b7cf06970e40a3144eb963ff34ed7c38934afb40": {
+      "project": "pallets/click",
+      "associated": "https://api.github.com/repos/pallets/click/commits/b7cf06970e40a3144eb963ff34ed7c38934afb40/pulls",
+      "records": {
+        "2935": {
+          "url": "https://github.com/pallets/click/pull/2935",
+          "pull": true,
+          "title": "fix shell completion for nested groups",
+          "labels": [
+            "shell completion"
+          ],
+          "body_sha256": "e011fb09aa6e99d2b27755184a2d2e869a5206d73f6d8cbc34aa6cfd3c31ce00"
+        },
+        "2907": {
+          "url": "https://github.com/pallets/click/pull/2907",
+          "pull": true,
+          "title": "Fix shell completion for nested groups",
+          "labels": [
+            "shell completion"
+          ],
+          "body_sha256": "0323b24d0b862d3d29110d63dd59111508bd9ba58c29a9963a0b40e4d915bde6"
+        },
+        "2906": {
+          "url": "https://github.com/pallets/click/issues/2906",
+          "pull": false,
+          "title": "Completion for commands in nested groups is broken in Click 8.2.0",
+          "labels": [
+            "shell completion"
+          ],
+          "body_sha256": "95b81ff0770ccbb5f3ef6f7ed9ad73e7c70f4c439fc8f7127df0603ce2814a31"
+        }
+      }
+    },
+    "30e7f76a383b7ddba23f564f96871261d6f8800e": {
+      "project": "pallets/click",
+      "associated": "https://api.github.com/repos/pallets/click/commits/30e7f76a383b7ddba23f564f96871261d6f8800e/pulls",
+      "records": {
+        "1820": {
+          "url": "https://github.com/pallets/click/pull/1820",
+          "pull": true,
+          "title": "Fix issues with CliRunner's echo_stdin",
+          "labels": [
+            "test runner"
+          ],
+          "body_sha256": "4d5d51d37b9f79d68e0ef045013e80fe3fa4fd394f0175fa1a7bcb2fa0ba7590"
+        },
+        "1101": {
+          "url": "https://github.com/pallets/click/issues/1101",
+          "pull": false,
+          "title": "CliRunner prompt input echos twice on Python 2",
+          "labels": [
+            "test runner"
+          ],
+          "body_sha256": "06703a15e844f394b94f905984b32e12e88754c810f8e46b64275499ea04d8bd"
+        }
+      }
+    },
+    "82a83fda1fafd4a43c67755140555bfd5afbd592": {
+      "project": "pallets/click",
+      "associated": "https://api.github.com/repos/pallets/click/commits/82a83fda1fafd4a43c67755140555bfd5afbd592/pulls",
+      "records": {
+        "1850": {
+          "url": "https://github.com/pallets/click/pull/1850",
+          "pull": true,
+          "title": "Fix and refactor make_default_short_help (issue #1849)",
+          "labels": [
+            "help output"
+          ],
+          "body_sha256": "c1992988e8ce83f53b2a4cbff0044fdaf583bbe5cce4d71f191238571a65c8c8"
+        },
+        "1849": {
+          "url": "https://github.com/pallets/click/issues/1849",
+          "pull": false,
+          "title": "Bug: `make_default_short_help` can return strings as long as `max_length + 3`",
+          "labels": [
+            "help output"
+          ],
+          "body_sha256": "0df506d54c0208f47a2f761d2e06199b1a8c14e622810c19563729ae67f8f501"
+        }
+      }
+    },
+    "f71f5ebab2e76c5ee6f5f705a2703f3891e762bc": {
+      "project": "pallets/jinja",
+      "associated": "https://api.github.com/repos/pallets/jinja/commits/f71f5ebab2e76c5ee6f5f705a2703f3891e762bc/pulls",
+      "records": {
+        "1242": {
+          "url": "https://github.com/pallets/jinja/pull/1242",
+          "pull": true,
+          "title": "Fix bugs with contextfunction and loop variables",
+          "labels": [],
+          "body_sha256": "f82b8dfa4a6314491d144baba60cad1aa75a296c2387c981acfd257024ff8917"
+        },
+        "768": {
+          "url": "https://github.com/pallets/jinja/issues/768",
+          "pull": false,
+          "title": "Loop variables in custom python contextfunction",
+          "labels": [],
+          "body_sha256": "55a4ae51cbc7e0b66a649dae4d9ca85dd135b3b26f37b0a21db7636d58f128e8"
+        },
+        "1088": {
+          "url": "https://github.com/pallets/jinja/issues/1088",
+          "pull": false,
+          "title": "Can't directly access loop variable in nested block",
+          "labels": [],
+          "body_sha256": "690c9ecc2ea72a217f87c1e4b9bba3b7b4d5c5f54b68136f418a015f5fae453e"
+        }
+      }
+    },
+    "40a312e80f4f1b25f201293c3f1a840a1b88191d": {
+      "project": "pallets/jinja",
+      "associated": "https://api.github.com/repos/pallets/jinja/commits/40a312e80f4f1b25f201293c3f1a840a1b88191d/pulls",
+      "records": {
+        "1244": {
+          "url": "https://github.com/pallets/jinja/pull/1244",
+          "pull": true,
+          "title": "Fix bug with cached templates not registering new globals",
+          "labels": [],
+          "body_sha256": "423f73a2e75fba48cb1c3f38d446ecb471e20b0fab49f20844315ebb3ba61143"
+        },
+        "295": {
+          "url": "https://github.com/pallets/jinja/issues/295",
+          "pull": false,
+          "title": "Template cache, {% extends %} and globals - design issue?",
+          "labels": [],
+          "body_sha256": "ca34d2c9a5d9c90680da4a52ada00602dec5ca54fbaac98c79146577204f1f9f"
+        }
+      }
+    },
+    "f66d12c245412f28c58f045b646eb53c0e691b8b": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/f66d12c245412f28c58f045b646eb53c0e691b8b/pulls",
+      "records": {
+        "332": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/332",
+          "pull": false,
+          "title": "get_real_name can't get name of column where dbname is included.",
+          "labels": [],
+          "body_sha256": "d193a23d23799bcccb7f8f661bc020c37ede2b3015532dcc25b67bd58d060246"
+        },
+        "865": {
+          "url": "https://github.com/andialbrecht/sqlparse/pull/865",
+          "pull": true,
+          "title": "Fix get_real_name for names with more than two dotted parts (#332)",
+          "labels": [],
+          "body_sha256": "79a08a6b1ad6bd9935bfc8b0519e345adbaef5981de183a7321228f813004bfa"
+        }
+      }
+    },
+    "cd4c1b66cb0a148b40f742d435c527f27cf0a9fb": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/cd4c1b66cb0a148b40f742d435c527f27cf0a9fb/pulls",
+      "records": {
+        "867": {
+          "url": "https://github.com/andialbrecht/sqlparse/pull/867",
+          "pull": true,
+          "title": "Fix function grouping skipped for lowercase 'as' in CREATE TABLE AS SELECT",
+          "labels": [],
+          "body_sha256": "43763db9d31fcc700c1281a80b04181835e3fe2e22cfd48f2b03859c72db823c"
+        }
+      }
+    },
+    "df8e28495a87954a9d52de70c33ef7225c53b28f": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/df8e28495a87954a9d52de70c33ef7225c53b28f/pulls",
+      "records": {
+        "860": {
+          "url": "https://github.com/andialbrecht/sqlparse/pull/860",
+          "pull": true,
+          "title": "Recognize ROW_FORMAT as a keyword (issue773)",
+          "labels": [],
+          "body_sha256": "bf7e7c1e10be1b51fbbeb4745754e1a88cf4406681f18bd87335bc00f376e807"
+        },
+        "773": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/773",
+          "pull": false,
+          "title": "Unable to parse ALTER statement with ROW_FORMAT into correct tokens",
+          "labels": [],
+          "body_sha256": "000127b74e67bf944522e808f625cee8f34add1f04dde6d2837584bb93feb1f4"
+        }
+      }
+    },
+    "e92a032c81d51a6645b4f8c32470481894818ba0": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/e92a032c81d51a6645b4f8c32470481894818ba0/pulls",
+      "records": {
+        "812": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/812",
+          "pull": false,
+          "title": "Split not working with IF keywords inside BEGIN...END block",
+          "labels": [],
+          "body_sha256": "c0a447c182c3ae0ca4aec331f0d3fb18140f8caba88a0c2aab79a12642d983e4"
+        }
+      }
+    },
+    "1a3bfbd50b82c05d9adcc51bacba059671dc1bc7": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/1a3bfbd50b82c05d9adcc51bacba059671dc1bc7/pulls",
+      "records": {
+        "809": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/809",
+          "pull": false,
+          "title": "Split should ignore semicolons which are inside BEGIN ... END statements",
+          "labels": [],
+          "body_sha256": "98f7a4f0f37504c441d80f7781bb76dd558f6d1734d1ecabb2c8bb2a314b222a"
+        },
+        "810": {
+          "url": "https://github.com/andialbrecht/sqlparse/pull/810",
+          "pull": true,
+          "title": "[fix] issue809 and update unit tests",
+          "labels": [],
+          "body_sha256": "ac79cc88bbecd069ef13f6571285ac6234289ce91c8f42ac7b95d33f4facdc7b"
+        },
+        "784": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/784",
+          "pull": false,
+          "title": "Single statement gets split into two (multiple case...when expressions in trigger body)",
+          "labels": [
+            "Bug"
+          ],
+          "body_sha256": "6b8c5561041c6698ce449a93fab9d3908ecc489bed9d83fc3551ae5fdc93d26e"
+        }
+      }
+    },
+    "0c4902f3f7aafa8c2e63a375ec307c210842f543": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/0c4902f3f7aafa8c2e63a375ec307c210842f543/pulls",
+      "records": {
+        "782": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/782",
+          "pull": false,
+          "title": "format does not produce same output for queries involving CTE which only differ by extra spaces",
+          "labels": [
+            "Formatter"
+          ],
+          "body_sha256": "42175080e5512008df77402bd40e04937785600ea432be2df8efe57974bc23ea"
+        }
+      }
+    },
+    "b126ba5b2004474e9ad899456c077f976b761319": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/b126ba5b2004474e9ad899456c077f976b761319/pulls",
+      "records": {
+        "532": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/532",
+          "pull": false,
+          "title": "Weird parsing for `NULLS LAST`",
+          "labels": [
+            "Parser"
+          ],
+          "body_sha256": "b12ec57027bdf657d22d1c50852282af7db5af7f21277bf5a76452455adfe856"
+        }
+      }
+    },
+    "791e25de46f443597d99314cfd1a68217bcaf970": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/791e25de46f443597d99314cfd1a68217bcaf970/pulls",
+      "records": {
+        "784": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/784",
+          "pull": false,
+          "title": "Single statement gets split into two (multiple case...when expressions in trigger body)",
+          "labels": [
+            "Bug"
+          ],
+          "body_sha256": "6b8c5561041c6698ce449a93fab9d3908ecc489bed9d83fc3551ae5fdc93d26e"
+        }
+      }
+    },
+    "39b5a02551de051b1e888135fe71759d5b49a134": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/39b5a02551de051b1e888135fe71759d5b49a134/pulls",
+      "records": {
+        "745": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/745",
+          "pull": false,
+          "title": "The group_order() function fails to identify an ordered identifier in the context when nested ",
+          "labels": [],
+          "body_sha256": "211ab73dca4a7985efe0de8d71f0b347ea4e27fbf54ed0fa030f946e72e6b98f"
+        },
+        "746": {
+          "url": "https://github.com/andialbrecht/sqlparse/pull/746",
+          "pull": true,
+          "title": "Ensure nested ordered identifiers are grouped (fixes #745)",
+          "labels": [],
+          "body_sha256": "682de0371aa5b17369ff7eda426ccf9e6daab4d5e1cf04cefd7d983f9ad46104"
+        }
+      }
+    },
+    "7334ac99152d02bb09ab0abe79377174c2867f7c": {
+      "project": "andialbrecht/sqlparse",
+      "associated": "https://api.github.com/repos/andialbrecht/sqlparse/commits/7334ac99152d02bb09ab0abe79377174c2867f7c/pulls",
+      "records": {
+        "762": {
+          "url": "https://github.com/andialbrecht/sqlparse/issues/762",
+          "pull": false,
+          "title": "UNKNOWN type in an INSERT",
+          "labels": [],
+          "body_sha256": "51916a4ced756ee4a29d05bec06e09e5f7174b7de2145d85573237d9033bfd54"
+        }
+      }
+    },
+    "252090c7c707166cf4fcfcdc73eb4376b7bbc4b7": {
+      "project": "marshmallow-code/marshmallow",
+      "associated": "https://api.github.com/repos/marshmallow-code/marshmallow/commits/252090c7c707166cf4fcfcdc73eb4376b7bbc4b7/pulls",
+      "records": {
+        "2903": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2903",
+          "pull": true,
+          "title": "Fix nested partial to use attr_name instead of data_key for prefix",
+          "labels": [],
+          "body_sha256": "de18e499c9a8e496a844386367baa8da4456a90c1a7fb2fbdac9e5e91874d55e"
+        }
+      }
+    },
+    "024b5d09e9f026f0f96d220e243be69346687ce0": {
+      "project": "marshmallow-code/marshmallow",
+      "associated": "https://api.github.com/repos/marshmallow-code/marshmallow/commits/024b5d09e9f026f0f96d220e243be69346687ce0/pulls",
+      "records": {
+        "2902": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2902",
+          "pull": true,
+          "title": "Fix Enum field by-name lookup to only return actual members",
+          "labels": [],
+          "body_sha256": "af240b5c64fb22bd0f9ee2df24e834911cadb76549772d7305ed8575351304bc"
+        }
+      }
+    },
+    "65374df0c31cdc45acc4435741779298201306a2": {
+      "project": "marshmallow-code/marshmallow",
+      "associated": "https://api.github.com/repos/marshmallow-code/marshmallow/commits/65374df0c31cdc45acc4435741779298201306a2/pulls",
+      "records": {
+        "2909": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2909",
+          "pull": true,
+          "title": "Fix OneOf.options() emitting phantom entries when labels outnumber choices",
+          "labels": [],
+          "body_sha256": "b71a4ce00d8f95c1dfe32a981f163051c3c67a65e18a9f4355eb1eed4790a17a"
+        },
+        "2869": {
+          "url": "https://github.com/marshmallow-code/marshmallow/issues/2869",
+          "pull": false,
+          "title": "`OneOf.options()` emits extra pairs when labels outnumber choices",
+          "labels": [],
+          "body_sha256": "3123ce49b4203fd9db16cc5e92504e2eed1a2abba1fa4f361e71db6ef8f7eda8"
+        }
+      }
+    },
+    "070dde08bad456e743a0d2e1842c142a799a9568": {
+      "project": "marshmallow-code/marshmallow",
+      "associated": "https://api.github.com/repos/marshmallow-code/marshmallow/commits/070dde08bad456e743a0d2e1842c142a799a9568/pulls",
+      "records": {
+        "2901": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2901",
+          "pull": true,
+          "title": "Fix Constant field with required=True raising ValueError",
+          "labels": [],
+          "body_sha256": "337b9bf03d056c950098ef296ae48b005137c87cd6df1d1d0603c75e1e1fec21"
+        },
+        "2900": {
+          "url": "https://github.com/marshmallow-code/marshmallow/issues/2900",
+          "pull": false,
+          "title": "`fields.Constant` with `required=True` flag raised `load_default` warning",
+          "labels": [],
+          "body_sha256": "f29ffd8c2d30eee660e4ad69309bd65f7e87226070fb338887e938431cf9ed33"
+        },
+        "2894": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2894",
+          "pull": true,
+          "title": "Fix Constant field rejecting None values during load",
+          "labels": [],
+          "body_sha256": "0958900ff4454affd3ec7fc51f47a2cda1e5d309fcd2cbc6837d54b21832ee79"
+        }
+      }
+    },
+    "39e7c833e9c8711a49d6d710f7e3ee5cf2effbbe": {
+      "project": "marshmallow-code/marshmallow",
+      "associated": "https://api.github.com/repos/marshmallow-code/marshmallow/commits/39e7c833e9c8711a49d6d710f7e3ee5cf2effbbe/pulls",
+      "records": {
+        "2892": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2892",
+          "pull": true,
+          "title": "fix: handle uppercase `file` URLs ",
+          "labels": [],
+          "body_sha256": "5f0550ba99b4ff7fd4ad25900ff77c96d8af927ac93848ce5d56a3130de699f1"
+        },
+        "2891": {
+          "url": "https://github.com/marshmallow-code/marshmallow/issues/2891",
+          "pull": false,
+          "title": "ValidationError with uppercase `file` URLs",
+          "labels": [],
+          "body_sha256": "7beff0cbefda31441a378595c61665c9c2ecfedc4b0d35c1ae0119177a066edd"
+        }
+      }
+    },
+    "19ca8dce2d5bde94509a4a89e495f35c695442d5": {
+      "project": "marshmallow-code/marshmallow",
+      "associated": "https://api.github.com/repos/marshmallow-code/marshmallow/commits/19ca8dce2d5bde94509a4a89e495f35c695442d5/pulls",
+      "records": {
+        "2894": {
+          "url": "https://github.com/marshmallow-code/marshmallow/pull/2894",
+          "pull": true,
+          "title": "Fix Constant field rejecting None values during load",
+          "labels": [],
+          "body_sha256": "0958900ff4454affd3ec7fc51f47a2cda1e5d309fcd2cbc6837d54b21832ee79"
+        },
+        "2868": {
+          "url": "https://github.com/marshmallow-code/marshmallow/issues/2868",
+          "pull": false,
+          "title": "`fields.Constant` rejects `None` constant values during load",
+          "labels": [
+            "help wanted"
+          ],
+          "body_sha256": "c39c1965c8c1aee8f4adbb51e268f27fd12d386a864ea5cf69f39a1680da4f5d"
+        }
+      }
+    }
+  }
+}

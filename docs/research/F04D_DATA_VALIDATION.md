@@ -51,3 +51,5 @@ The public parent [e8962845](https://github.com/cpg-fault-localisation/d4j_multi
 ## Constructs kept distinct
 
 Historical snapshots and reconstructed combinations above are observed retrospective interventions. F04-C's 30 held-out controlled injections remain their own cohort. The previously seen 141 timed transplants and these three additional transplants are cross-source reconstructions. Random stress inputs, earlier simulated mappings and the new reply corruptions are simulations. Only the two primary held-out history strata bear on independent repair-based replication in F04-D.
+
+A subsequent [issue check](F04D_INTENT.md) found two distinct reports for 10 of the 13 explicit-subject historical pairs and retained the other three as unknown. This was a post-outcome provenance check. It does not alter the primary eligibility rule.

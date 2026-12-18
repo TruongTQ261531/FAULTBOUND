@@ -3,6 +3,8 @@ results/F04_B/SHA256SUMS 70 verified
 F04-C pins verified 57
 primary Counter({'eligible': 38, 'no single signal': 10, 'incomplete': 9, 'timeout': 4, 'unstable': 2, 'shared trigger': 2})
 Closure Counter({'wrong size': 85, 'eligible': 3})
+separate issue evidence 19 of 22 patches 10 of 13 pairs
+issue subset free, strict at three, wrong guesses [8, 9, 1]
 results/F04_D paired outputs and summaries Counter({'exact': 1722, 'endpoints': 653, 'n': 306, 'timeout': 51, 'anchors': 22})
 results/F04_D/supplement paired outputs and summaries Counter({'exact': 2197, 'endpoints': 44, 'n': 36, 'timeout': 3})
 8468 audited rows

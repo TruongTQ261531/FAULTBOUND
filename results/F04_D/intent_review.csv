@@ -1,0 +1,23 @@
+patch_prefix,issue,assessment
+884af5c,2894,Typed flag handling regressed in Click 8.2.0
+b7cf069,2906,Completion repeats group names instead of offering nested options
+30e7f76,1101,Prompt input echoed twice on Python 2. This corroborates intent only
+82a83fd,1849,Ellipsis could take short help past its length limit
+f71f5eb,768,Loop variables missing from context functions
+40a312e,295,Cached template fails to receive globals on subsequent load
+f66d12c,332,Three-part identifier returns the middle name
+cd4c1b6,,Only PR 867 identified for lowercase AS
+df8e284,773,ROW_FORMAT wrongly grouped in ALTER
+e92a032,812,IF in BEGIN block breaks statement splitting
+1a3bfbd,809,Semicolons split a BEGIN block incorrectly
+0c4902f,782,Extraneous spaces in CTE affect stripped output
+b126ba5,532,Reproducer shows inconsistent NULLS LAST and FIRST tokenization. Desired format less clear
+791e25d,784,Multiple CASE clauses split a single trigger
+39b5a02,745,Ordered identifier missed when nested
+7334ac9,762,GO causes INSERT to be classified UNKNOWN
+252090c,,Only PR 2903 identified for nested partial
+024b5d0,,Only PR 2902 identified for Enum lookup
+65374df,2869,Surplus labels create phantom options
+070dde0,2900,Required Constant fails validation after default change
+39e7c83,2891,Uppercase URL scheme rejected
+19ca8dc,2868,Constant None rejected on load

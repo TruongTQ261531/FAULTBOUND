@@ -111,11 +111,64 @@ def timings(tmp):
         )
 
 
+def intent():
+    data = json.loads((ROOT / "intent.json").read_text())
+    with (ROOT / "intent_review.csv").open() as f:
+        reviewed = {r["patch_prefix"]: r["issue"] for r in csv.DictReader(f)}
+    assert sorted(reviewed) == sorted(x[:7] for x in data["patches"])
+    for sha, info in data["patches"].items():
+        issue = reviewed[sha[:7]]
+        if issue:
+            assert not info["records"][issue]["pull"]
+    with gzip.open(ROOT / "runs.json.gz") as f:
+        expected = {
+            r["case"]: [r["A"], r["B"]]
+            for r in json.load(f)
+            if r["status"] == "eligible"
+            and r["provenance"] == "historical"
+            and r["strict"]
+            and not r["secondary"]
+            and r["project"] not in ("pyflakes", "pycodestyle")
+        }
+    assert expected == data["cases"]
+    eligible = [
+        name
+        for name, (a, b) in expected.items()
+        if reviewed[a[:7]] and reviewed[b[:7]] and reviewed[a[:7]] != reviewed[b[:7]]
+    ]
+    with gzip.open(ROOT / "utility.csv.gz", "rt") as f:
+        rows = [
+            r
+            for r in csv.DictReader(f)
+            if r["panel"] == "held-historical"
+            and r["case"] in eligible
+            and r["condition"] == "clean"
+            and r["budget"] == "3"
+            and r["timing"] == "0"
+        ]
+    print(
+        "separate issue evidence",
+        sum(map(bool, reviewed.values())),
+        "of",
+        len(reviewed),
+        "patches",
+        len(rows),
+        "of",
+        len(expected),
+        "pairs",
+    )
+    print(
+        "issue subset free, strict at three, wrong guesses",
+        [sum(int(r[key]) != 0 for r in rows) for key in ("free", "win", "wrong_guess")],
+    )
+
+
 def main():
     if not __debug__:
         raise RuntimeError("enable Python assertions")
     old_evidence()
     observations()
+    intent()
     with tempfile.TemporaryDirectory() as d:
         tmp = Path(d)
         timings(tmp)

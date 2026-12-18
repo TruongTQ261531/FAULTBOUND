@@ -1,12 +1,11 @@
 """Bounded, read-only retrieval checks. No credentials or raw archives in reports."""
 
-import concurrent.futures, hashlib, io, json, tarfile
+import concurrent.futures, hashlib, io, json, tarfile, sys
 from pathlib import Path
 import urllib.request as u
 import urllib.parse as url
 from f04c.transplant import SRC, REV
 
-dest = Path("results/F04_D")
 entries = {
     r["path"]: r for r in json.load(open("results/F04_C/join.json")) if "lfs" in r
 }
@@ -102,4 +101,4 @@ if __name__ == "__main__":
     )
     with concurrent.futures.ThreadPoolExecutor(4) as pool:
         vals = list(pool.map(fetch, links))
-    (dest / "access.json").write_text(json.dumps(vals, indent=2) + "\n")
+    Path(sys.argv[1]).write_text(json.dumps(vals, indent=2) + "\n")
