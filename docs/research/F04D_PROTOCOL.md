@@ -23,3 +23,7 @@ Attempt exact single-exponential verification by cover, including direct challen
 ## Pre-run precision note
 
 The lexical search retrieves some feature and maintenance changes as well as explicit defect fixes. Keep the full screen and its denominators. Also report a conservative stratum requiring both subjects to match a standalone fix/fixes/fixed/bug/bugs/regression token and neither to begin with add, chore, feature or a bot prefix. This is still a proxy, so publish patch IDs and require executable repair evidence. The primary population uses every eligible pair. Use the phrase historical co-occurrence for two retrospective failures on a verified earlier production Python tree, without implying a field incident. Stable IDs refer to the full twice-passing universe. Treat import/collection and teardown failures as execution problems. Resolve environment dependency failures before closing the screen. No replacement pairs after seeing results.
+
+### Execution log before ranking analysis
+
+The neutral pytest configuration collected non-executable mypy examples on nine marshmallow pairs. Restore the package's explicit tests/mypy_test_cases exclusion. Supply the missing distutils compatibility package on the older snapshot. Keep the first failed attempts in the log. Preserve Click full-directory timeouts as exclusions. Separately attempt the repository's default exclusion of stress markers on the three recent Click snapshots with the upstream setting. Do not include this sensitivity in any primary cohort.
