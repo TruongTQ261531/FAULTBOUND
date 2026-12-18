@@ -1,0 +1,952 @@
+{
+  "bears": {
+    "sha256": "550d2a5dc8f81ee6949345833b82d9626cd083ae69dfe87400a993aecff8b8bf",
+    "kept": 150,
+    "duplicates": [],
+    "distinct_components": 29,
+    "used_multiple_times": 25
+  },
+  "bugswarm": {
+    "sha256": "7fed50455b33225469543bdcff568b2581a928a05ba0d3fc9686854d2d227dd5",
+    "kept": 96,
+    "duplicates": [
+      5,
+      7,
+      13,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      23,
+      26,
+      33,
+      35,
+      36,
+      43,
+      48,
+      55,
+      60,
+      61,
+      63,
+      64,
+      65,
+      68,
+      72,
+      76,
+      77,
+      78,
+      79,
+      80,
+      82,
+      85,
+      86,
+      93,
+      95,
+      100,
+      101,
+      104,
+      105,
+      106,
+      110,
+      112,
+      115,
+      116,
+      117,
+      118,
+      122,
+      123,
+      125,
+      126,
+      129,
+      131,
+      137,
+      143,
+      145
+    ],
+    "distinct_components": 41,
+    "used_multiple_times": 30
+  },
+  "defects4j": {
+    "sha256": "7ede040989537c60c26ff2145d4975496316223acb24b28fb1fde53c5ad03248",
+    "kept": 150,
+    "duplicates": [],
+    "distinct_components": 193,
+    "used_multiple_times": 106
+  },
+  "colorsys": {
+    "module": "colorsys",
+    "source": {
+      "colorsys.py": "65e3dfbf7bad61d4d7d7731a69dd7e75a347fd350d91327a51010a94e6fd2f1d",
+      "test_colorsys.py": "f7ea1907f751f0201ea69a0bc368cdb2b24e7c7f958d8df659a8ff84142bfb93"
+    },
+    "counts": {
+      "duplicate": 11,
+      "distinct_nonempty": 5,
+      "disjoint_candidates": 7
+    },
+    "sites": [
+      [
+        55,
+        7,
+        "Lt"
+      ],
+      [
+        57,
+        7,
+        "Lt"
+      ],
+      [
+        59,
+        7,
+        "Lt"
+      ],
+      [
+        61,
+        7,
+        "Gt"
+      ],
+      [
+        63,
+        7,
+        "Gt"
+      ],
+      [
+        65,
+        7,
+        "Gt"
+      ],
+      [
+        81,
+        7,
+        "Eq"
+      ],
+      [
+        83,
+        7,
+        "LtE"
+      ],
+      [
+        90,
+        7,
+        "Eq"
+      ],
+      [
+        92,
+        9,
+        "Eq"
+      ],
+      [
+        100,
+        7,
+        "Eq"
+      ],
+      [
+        102,
+        7,
+        "LtE"
+      ],
+      [
+        111,
+        7,
+        "Lt"
+      ],
+      [
+        113,
+        7,
+        "Lt"
+      ],
+      [
+        115,
+        7,
+        "Lt"
+      ],
+      [
+        130,
+        7,
+        "Eq"
+      ]
+    ],
+    "stable": 7,
+    "not_stable": 0,
+    "accepted": [
+      [
+        0,
+        6
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        9
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        15
+      ],
+      [
+        9,
+        15
+      ]
+    ]
+  },
+  "textwrap": {
+    "module": "textwrap",
+    "source": {
+      "textwrap.py": "26836f5c17cdb4ffdeaff1a5146ed61a262aa410bdf3ad204e2bd0792f010d5e",
+      "test_textwrap.py": "72e5da91dbb14d19811eb3daf529abe62e7ccbab3bc3bb313fbe3cd08f4e9a0f"
+    },
+    "counts": {
+      "duplicate": 2,
+      "timeout_or_invalid_output": 3,
+      "incomplete": 3,
+      "distinct_nonempty": 11,
+      "disjoint_candidates": 16
+    },
+    "sites": [
+      [
+        190,
+        14,
+        "Lt"
+      ],
+      [
+        191,
+        15,
+        "Eq"
+      ],
+      [
+        207,
+        11,
+        "Lt"
+      ],
+      [
+        217,
+        41,
+        "Gt"
+      ],
+      [
+        221,
+        19,
+        "Gt"
+      ],
+      [
+        221,
+        38,
+        "NotEq"
+      ],
+      [
+        252,
+        11,
+        "LtE"
+      ],
+      [
+        255,
+        15,
+        "Gt"
+      ],
+      [
+        259,
+        15,
+        "Gt"
+      ],
+      [
+        284,
+        40,
+        "Eq"
+      ],
+      [
+        291,
+        19,
+        "LtE"
+      ],
+      [
+        301,
+        26,
+        "Gt"
+      ],
+      [
+        306,
+        53,
+        "Eq"
+      ],
+      [
+        312,
+        20,
+        "Lt"
+      ],
+      [
+        315,
+        21,
+        "Eq"
+      ],
+      [
+        316,
+        48,
+        "LtE"
+      ]
+    ],
+    "stable": 66,
+    "not_stable": 0,
+    "accepted": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        8
+      ],
+      [
+        0,
+        13
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        2,
+        7
+      ]
+    ]
+  },
+  "fractions": {
+    "module": "fractions",
+    "source": {
+      "fractions.py": "58f7750133f2e23999ba3f634d1b14edfec6dc48bf8bb00a9911262cd7198f63",
+      "test_fractions.py": "0711f2e13f3294b29ee999c48dfab8efac4132f1427c61abc5650f0c22fa8405"
+    },
+    "counts": {
+      "duplicate": 6,
+      "distinct_nonempty": 10,
+      "disjoint_candidates": 19
+    },
+    "sites": [
+      [
+        54,
+        22,
+        "GtE"
+      ],
+      [
+        55,
+        17,
+        "Eq"
+      ],
+      [
+        88,
+        7,
+        "GtE"
+      ],
+      [
+        96,
+        7,
+        "Eq"
+      ],
+      [
+        96,
+        18,
+        "Eq"
+      ],
+      [
+        99,
+        11,
+        "Lt"
+      ],
+      [
+        99,
+        37,
+        "Lt"
+      ],
+      [
+        120,
+        7,
+        "Eq"
+      ],
+      [
+        126,
+        35,
+        "LtE"
+      ],
+      [
+        135,
+        7,
+        "Eq"
+      ],
+      [
+        273,
+        27,
+        "GtE"
+      ],
+      [
+        277,
+        19,
+        "Eq"
+      ],
+      [
+        297,
+        11,
+        "Eq"
+      ],
+      [
+        300,
+        11,
+        "Lt"
+      ],
+      [
+        348,
+        15,
+        "Eq"
+      ],
+      [
+        389,
+        11,
+        "Lt"
+      ]
+    ],
+    "stable": 45,
+    "not_stable": 1,
+    "accepted": [
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        0,
+        7
+      ],
+      [
+        0,
+        10
+      ],
+      [
+        0,
+        11
+      ],
+      [
+        0,
+        14
+      ],
+      [
+        0,
+        15
+      ],
+      [
+        2,
+        14
+      ]
+    ]
+  },
+  "calendar": {
+    "module": "calendar",
+    "source": {
+      "calendar.py": "519c59b7a52e45f9c8056ed8cc8cede5be4bfa16d2179c1db1b01688ac1935b3",
+      "test_calendar.py": "421558919d09511931c7e258ac96b62db71909dc37bb1fce30ad5b55d4580efc"
+    },
+    "counts": {
+      "empty": 2,
+      "duplicate": 2,
+      "timeout_or_invalid_output": 1,
+      "incomplete": 2,
+      "load_or_process_error": 1,
+      "distinct_nonempty": 9,
+      "disjoint_candidates": 15
+    },
+    "sites": [
+      [
+        51,
+        11,
+        "Eq"
+      ],
+      [
+        145,
+        11,
+        "Eq"
+      ],
+      [
+        145,
+        30,
+        "NotEq"
+      ],
+      [
+        145,
+        49,
+        "Eq"
+      ],
+      [
+        172,
+        28,
+        "Eq"
+      ],
+      [
+        177,
+        27,
+        "Eq"
+      ],
+      [
+        181,
+        7,
+        "Eq"
+      ],
+      [
+        188,
+        7,
+        "Eq"
+      ],
+      [
+        346,
+        11,
+        "Eq"
+      ],
+      [
+        362,
+        11,
+        "GtE"
+      ],
+      [
+        436,
+        23,
+        "GtE"
+      ],
+      [
+        479,
+        11,
+        "Eq"
+      ],
+      [
+        601,
+        7,
+        "Eq"
+      ],
+      [
+        769,
+        7,
+        "Eq"
+      ],
+      [
+        812,
+        3,
+        "Eq"
+      ]
+    ],
+    "stable": 78,
+    "not_stable": 0,
+    "accepted": [
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        3,
+        5
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        3,
+        11
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        5,
+        9
+      ]
+    ]
+  },
+  "ipaddress": {
+    "module": "ipaddress",
+    "source": {
+      "ipaddress.py": "9c6bb01db0ed80900671b0ffc853eacda6131b9bdeee95e6882a71e2801840fa",
+      "test_ipaddress.py": "43a5314a3a06f81a6396e209f627416031524aef5c8793e22bf02d35ee29ea6b"
+    },
+    "counts": {
+      "load_or_process_error": 2,
+      "incomplete": 2,
+      "duplicate": 9,
+      "distinct_nonempty": 5,
+      "disjoint_candidates": 5
+    },
+    "sites": [
+      [
+        159,
+        7,
+        "Gt"
+      ],
+      [
+        177,
+        11,
+        "NotEq"
+      ],
+      [
+        195,
+        7,
+        "Eq"
+      ],
+      [
+        229,
+        7,
+        "NotEq"
+      ],
+      [
+        232,
+        7,
+        "Gt"
+      ],
+      [
+        235,
+        7,
+        "Eq"
+      ],
+      [
+        237,
+        9,
+        "Eq"
+      ],
+      [
+        245,
+        10,
+        "LtE"
+      ],
+      [
+        251,
+        11,
+        "Eq"
+      ],
+      [
+        288,
+        13,
+        "NotEq"
+      ],
+      [
+        298,
+        15,
+        "GtE"
+      ],
+      [
+        329,
+        23,
+        "NotEq"
+      ],
+      [
+        333,
+        13,
+        "Eq"
+      ],
+      [
+        334,
+        23,
+        "NotEq"
+      ],
+      [
+        342,
+        24,
+        "NotEq"
+      ],
+      [
+        416,
+        11,
+        "Lt"
+      ]
+    ],
+    "stable": 211,
+    "not_stable": 0,
+    "accepted": [
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        6
+      ],
+      [
+        1,
+        9
+      ],
+      [
+        2,
+        9
+      ],
+      [
+        6,
+        9
+      ]
+    ]
+  },
+  "difflib": {
+    "module": "difflib",
+    "source": {
+      "difflib.py": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7",
+      "test_difflib.py": "4dbf5f923ab31c41aea638bc3d85a83ce2865a59a31602b301875537ea9eb8c7"
+    },
+    "counts": {
+      "duplicate": 2,
+      "empty": 2,
+      "distinct_nonempty": 12,
+      "disjoint_candidates": 15
+    },
+    "sites": [
+      [
+        297,
+        29,
+        "GtE"
+      ],
+      [
+        300,
+        19,
+        "Gt"
+      ],
+      [
+        381,
+        19,
+        "Lt"
+      ],
+      [
+        383,
+        19,
+        "GtE"
+      ],
+      [
+        386,
+        19,
+        "Gt"
+      ],
+      [
+        394,
+        14,
+        "Gt"
+      ],
+      [
+        394,
+        30,
+        "Gt"
+      ],
+      [
+        396,
+        14,
+        "Eq"
+      ],
+      [
+        398,
+        14,
+        "Lt"
+      ],
+      [
+        398,
+        39,
+        "Lt"
+      ],
+      [
+        400,
+        14,
+        "Eq"
+      ],
+      [
+        410,
+        14,
+        "Gt"
+      ],
+      [
+        410,
+        30,
+        "Gt"
+      ],
+      [
+        412,
+        14,
+        "Eq"
+      ],
+      [
+        414,
+        14,
+        "Lt"
+      ],
+      [
+        414,
+        39,
+        "Lt"
+      ]
+    ],
+    "stable": 50,
+    "not_stable": 1,
+    "accepted": [
+      [
+        1,
+        11
+      ],
+      [
+        1,
+        14
+      ],
+      [
+        1,
+        15
+      ],
+      [
+        5,
+        11
+      ],
+      [
+        6,
+        11
+      ],
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        15
+      ],
+      [
+        7,
+        11
+      ]
+    ]
+  },
+  "fnmatch": {
+    "module": "fnmatch",
+    "source": {
+      "fnmatch.py": "95391dac2ce9f60084d65eba2f4b9d9735e28136d55b684e1fde7d6342555963",
+      "test_fnmatch.py": "8b1705a63c0947192afcb8f3cba1b6b02819eb69e9fbea82e337bcc22022bf33"
+    },
+    "counts": {
+      "duplicate": 6,
+      "distinct_nonempty": 10,
+      "disjoint_candidates": 2
+    },
+    "sites": [
+      [
+        89,
+        10,
+        "Lt"
+      ],
+      [
+        92,
+        11,
+        "Eq"
+      ],
+      [
+        96,
+        13,
+        "Eq"
+      ],
+      [
+        98,
+        13,
+        "Eq"
+      ],
+      [
+        100,
+        15,
+        "Lt"
+      ],
+      [
+        100,
+        25,
+        "Eq"
+      ],
+      [
+        102,
+        15,
+        "Lt"
+      ],
+      [
+        102,
+        25,
+        "Eq"
+      ],
+      [
+        104,
+        18,
+        "Lt"
+      ],
+      [
+        104,
+        28,
+        "NotEq"
+      ],
+      [
+        106,
+        15,
+        "GtE"
+      ],
+      [
+        114,
+        31,
+        "Eq"
+      ],
+      [
+        117,
+        27,
+        "Lt"
+      ],
+      [
+        129,
+        27,
+        "Gt"
+      ],
+      [
+        142,
+        21,
+        "Eq"
+      ],
+      [
+        146,
+        23,
+        "Eq"
+      ]
+    ],
+    "stable": 17,
+    "not_stable": 0,
+    "accepted": [
+      [
+        4,
+        11
+      ],
+      [
+        6,
+        11
+      ]
+    ]
+  }
+}

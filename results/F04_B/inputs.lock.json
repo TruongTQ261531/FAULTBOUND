@@ -1,0 +1,90 @@
+{
+  "MFCI-Bench/data/eval/bears.jsonl.gz": {
+    "url": "https://raw.githubusercontent.com/LiorBroideBGU/MFCI-Bench/9dced3597dfecd64b992c68791bb3b695e442eb7/data/eval/bears.jsonl.gz",
+    "sha256": "550d2a5dc8f81ee6949345833b82d9626cd083ae69dfe87400a993aecff8b8bf"
+  },
+  "MFCI-Bench/data/eval/bugswarm.jsonl.gz": {
+    "url": "https://raw.githubusercontent.com/LiorBroideBGU/MFCI-Bench/9dced3597dfecd64b992c68791bb3b695e442eb7/data/eval/bugswarm.jsonl.gz",
+    "sha256": "7fed50455b33225469543bdcff568b2581a928a05ba0d3fc9686854d2d227dd5"
+  },
+  "MFCI-Bench/data/eval/defects4j.jsonl.gz": {
+    "url": "https://raw.githubusercontent.com/LiorBroideBGU/MFCI-Bench/9dced3597dfecd64b992c68791bb3b695e442eb7/data/eval/defects4j.jsonl.gz",
+    "sha256": "7ede040989537c60c26ff2145d4975496316223acb24b28fb1fde53c5ad03248"
+  },
+  "Defects4J-multifault/multiple_faults/Chart.json": {
+    "url": "https://raw.githubusercontent.com/coinse/Defects4J-multifault/1c7e7b1615eb5ed4b2b20a43173bdc3c8caa05a1/multiple_faults/Chart.json",
+    "sha256": "5b4d96fdad6c3e83ec8a6426221bba790fec53e49d83e2d0605008272c51222d"
+  },
+  "Defects4J-multifault/multiple_faults/Closure.json": {
+    "url": "https://raw.githubusercontent.com/coinse/Defects4J-multifault/1c7e7b1615eb5ed4b2b20a43173bdc3c8caa05a1/multiple_faults/Closure.json",
+    "sha256": "1ebdebce7965251717a755715700f7899e9b2931df5b78b6fabaededfbb7f539"
+  },
+  "Defects4J-multifault/multiple_faults/Lang.json": {
+    "url": "https://raw.githubusercontent.com/coinse/Defects4J-multifault/1c7e7b1615eb5ed4b2b20a43173bdc3c8caa05a1/multiple_faults/Lang.json",
+    "sha256": "60d0b9233f08c02b3c73be44e449702cc51ee9009ee83579558ef6dade703946"
+  },
+  "Defects4J-multifault/multiple_faults/Math.json": {
+    "url": "https://raw.githubusercontent.com/coinse/Defects4J-multifault/1c7e7b1615eb5ed4b2b20a43173bdc3c8caa05a1/multiple_faults/Math.json",
+    "sha256": "6c0d3aac4595514068bd25200d025e5a7a4a46465c09fce5fa2316630c640d7c"
+  },
+  "Defects4J-multifault/multiple_faults/Time.json": {
+    "url": "https://raw.githubusercontent.com/coinse/Defects4J-multifault/1c7e7b1615eb5ed4b2b20a43173bdc3c8caa05a1/multiple_faults/Time.json",
+    "sha256": "6ae2bdd860d19c51cace014c5c6d88f20a43859731c0fb5eab1b98f3b48b275c"
+  },
+  "inject/colorsys.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/colorsys.py",
+    "sha256": "65e3dfbf7bad61d4d7d7731a69dd7e75a347fd350d91327a51010a94e6fd2f1d"
+  },
+  "inject/test_colorsys.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_colorsys.py",
+    "sha256": "f7ea1907f751f0201ea69a0bc368cdb2b24e7c7f958d8df659a8ff84142bfb93"
+  },
+  "inject/textwrap.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/textwrap.py",
+    "sha256": "26836f5c17cdb4ffdeaff1a5146ed61a262aa410bdf3ad204e2bd0792f010d5e"
+  },
+  "inject/test_textwrap.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_textwrap.py",
+    "sha256": "72e5da91dbb14d19811eb3daf529abe62e7ccbab3bc3bb313fbe3cd08f4e9a0f"
+  },
+  "inject/fractions.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/fractions.py",
+    "sha256": "58f7750133f2e23999ba3f634d1b14edfec6dc48bf8bb00a9911262cd7198f63"
+  },
+  "inject/test_fractions.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_fractions.py",
+    "sha256": "0711f2e13f3294b29ee999c48dfab8efac4132f1427c61abc5650f0c22fa8405"
+  },
+  "inject/calendar.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/calendar.py",
+    "sha256": "519c59b7a52e45f9c8056ed8cc8cede5be4bfa16d2179c1db1b01688ac1935b3"
+  },
+  "inject/test_calendar.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_calendar.py",
+    "sha256": "421558919d09511931c7e258ac96b62db71909dc37bb1fce30ad5b55d4580efc"
+  },
+  "inject/ipaddress.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/ipaddress.py",
+    "sha256": "9c6bb01db0ed80900671b0ffc853eacda6131b9bdeee95e6882a71e2801840fa"
+  },
+  "inject/test_ipaddress.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_ipaddress.py",
+    "sha256": "43a5314a3a06f81a6396e209f627416031524aef5c8793e22bf02d35ee29ea6b"
+  },
+  "inject/difflib.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/difflib.py",
+    "sha256": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7"
+  },
+  "inject/test_difflib.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_difflib.py",
+    "sha256": "4dbf5f923ab31c41aea638bc3d85a83ce2865a59a31602b301875537ea9eb8c7"
+  },
+  "inject/fnmatch.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/fnmatch.py",
+    "sha256": "95391dac2ce9f60084d65eba2f4b9d9735e28136d55b684e1fde7d6342555963"
+  },
+  "inject/test_fnmatch.py": {
+    "url": "https://raw.githubusercontent.com/python/cpython/6cb20a219a860eaf687b2d968b41c480c7461909/Lib/test/test_fnmatch.py",
+    "sha256": "8b1705a63c0947192afcb8f3cba1b6b02819eb69e9fbea82e337bcc22022bf33"
+  }
+}

@@ -1,0 +1,12 @@
+curl: (56) CONNECT tunnel failed, response 403
+https://arxiv.org/abs/1606.02404 000 0
+curl: (56) CONNECT tunnel failed, response 403
+https://api.openalex.org/works?search=adaptive+decision+region+determination 000 0
+curl: (56) CONNECT tunnel failed, response 403
+https://api.crossref.org/works?query=fault+mapping+APFD 000 0
+curl: (56) CONNECT tunnel failed, response 403
+https://mir.cs.uiuc.edu/~marinov/publications/ChengETAL24LongRTP.pdf 000 0
+curl: (56) CONNECT tunnel failed, response 403
+https://proceedings.neurips.cc/ 000 0
+https://api.github.com/repos/rjust/defects4j 200 5756
+https://api.github.com/repos/mutpy/mutpy 200 6608
