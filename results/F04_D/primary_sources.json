@@ -1,0 +1,97 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/INFORMSJoC/2022.0334/66aa509777da2e44409312ea401e2e65f6f73232/README.md",
+    "bytes": 2524,
+    "sha256": "fe1d287eeb7c10b498ad7c4ffbd08a0bb48ed1dffc4f8610b23fce2a601ff9c4"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/INFORMSJoC/2022.0334/66aa509777da2e44409312ea401e2e65f6f73232/data/README.md",
+    "bytes": 82,
+    "sha256": "4fc370ef5aaa081e72cc32699b3ca130b19ad85b3625ee21c7b58cd77a4ab602"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/INFORMSJoC/2022.0334/66aa509777da2e44409312ea401e2e65f6f73232/src/Q-Card.cpp",
+    "bytes": 41304,
+    "sha256": "bb7a893ec169e304ab54d9e48faf33134b7b20b442510d539db52dfb28457905"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/INFORMSJoC/2022.0334/66aa509777da2e44409312ea401e2e65f6f73232/src/readme.md",
+    "bytes": 1049,
+    "sha256": "5af41e53f03422d926373d38d036ecec531f7903586dff358c2e3ac5d8b288ed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/TomvdZanden/SteinerTreeTW/4ec9694713a3bbfe4a4193d1687f440530e30817/README.md",
+    "bytes": 4155,
+    "sha256": "c9e146aefc22bdf8dc0de9333bba9f0555e7b2e196e58e8e57f0e01528173618"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/README.md",
+    "bytes": 5217,
+    "sha256": "c5e2771ae9bfec3ea4de2fa3116dc234a1a2a0a1a00c553a39735d5375b11a66"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/src/graph_loader.py",
+    "bytes": 4007,
+    "sha256": "ce7a3ec31b87b5c7cd35d84b018f686dbc039849220c029f00c317fcb19890da"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/src/heuristic_primal.py",
+    "bytes": 4300,
+    "sha256": "8efe0b2017a7ab07bb2854761bc03a826279734f8dc55dbafba874fe8813c1b0"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/src/model_mipc.py",
+    "bytes": 5429,
+    "sha256": "46d11722f39f8de696dc55ea67228da903e2352ff3733bb85ab4bc76dd4ea553"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/src/model_mipe.py",
+    "bytes": 9193,
+    "sha256": "526ffb0047b97a55155d8f6ad9e765ecc9601fe784e994d7e616465a1d7bd777"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/src/model_mipr.py",
+    "bytes": 6669,
+    "sha256": "f0f73a77af8b95c290fd017fd4e359cb38b1610cff8556de5267e93309296aed"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/AylaMachado/weighted-mscp-formulations/a5e66b4207ce0c64238efcdcccfebdb9d11f97f1/src/run_comparison.py",
+    "bytes": 3111,
+    "sha256": "5190ea362bc5737846699d393348a0b75a2944f6dcbd3bb30d0d6ef5bfc45c29"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/README.md",
+    "bytes": 2031,
+    "sha256": "21973b7eb0840d014acbd95b50246ae29ddd359bdd346a6c045a2dd72becf5a9"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/checkout.py",
+    "bytes": 3203,
+    "sha256": "12addf69270394c812981db2054f8186d212d625e3cfc6079cbe407daa71cc7e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/dump_versions.py",
+    "bytes": 1735,
+    "sha256": "bd16f732578df27e4ff37f1d8c0e03d0cb9e0830daccbda063060f048c1a296e"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/gen_coverage.sh",
+    "bytes": 1230,
+    "sha256": "8f688daaa8cf069a358d4154970406263abb166103ac116b152901cf67966544"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/setup.py",
+    "bytes": 2113,
+    "sha256": "cf929bdf0d87a0c89da0a10a93533ea942b4445b2ed98ea3ea2f5b5a524519cf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/single_coverage.sh",
+    "bytes": 1631,
+    "sha256": "78e033c6f5ec4cd64753c997920dbf01557b64382620aee201421d085c1d89cf"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/cpg-fault-localisation/defects4j-mf/515c9fcf57471226991a833c8bb08fa8462f884b/defects4j_multi_with_jars.patch",
+    "bytes": 11051239,
+    "sha256": "cf2834d79257e7b199a968bfc0fdf83a99c96dfd3df02ad9b79fa970a15c1162"
+  }
+]
