@@ -1,0 +1,96 @@
+Python 3.13.5
+F04_D verified
+F04_E verified
+F05 verified
+results/F04_C/join.json: OK
+F04_D verified
+F04_E verified
+F05 verified
+results/F04_C/join.json: OK
+test_locked_mixed (test_adapter.Adapter.test_locked_mixed) ... ok
+test_raw_transitive (test_adapter.Adapter.test_raw_transitive) ... ok
+test_reject_witness (test_adapter.Adapter.test_reject_witness) ... ok
+test_accounting (test_analysis.Analysis.test_accounting) ... ok
+test_additional (test_analysis.Analysis.test_additional) ... ok
+test_all_ties_and_stopping (test_analysis.Analysis.test_all_ties_and_stopping) ... ok
+test_decisions (test_analysis.Analysis.test_decisions) ... ok
+test_exact_against_worlds (test_analysis.Analysis.test_exact_against_worlds) ... ok
+test_gates (test_analysis.Analysis.test_gates) ... ok
+test_absence_and_old_only_block (test_replay.Offline.test_absence_and_old_only_block) ... ok
+test_independent_partition_readback (test_replay.Offline.test_independent_partition_readback) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.819s
+
+OK
+Verified 48 comparisons, 576 states, 1152 expanded witnesses and both tables.
+{'GateB': 'PASS', 'GateC': 'HOLD', 'engine': 'f04d.solver.interval / f04d.solver.kernel(mode=frontier)', 'complete': True, 'errors': [], 'screened': 91, 'historical': 41, 'historical_projects': 6, 'intermediate': 35, 'intermediate_projects': 6, 'verified_rows': 576, 'witnesses': 1152}
+Verified 48 comparisons, 576 states, 1152 expanded witnesses and both tables.
+inventory.json byte-identical
+adapter.json byte-identical
+gate.json byte-identical
+attrition.csv byte-identical
+screen.csv byte-identical
+agreement.csv byte-identical
+budgets.csv byte-identical
+cases.csv byte-identical
+witnesses.jsonl byte-identical
+Verified the seven reporting tables in the manuscript.
+test_both_tie_can_reverse (test_edge.Edge.test_both_tie_can_reverse) ... ok
+test_exclusive (test_edge.Edge.test_exclusive) ... ok
+test_pass_rank_and_zero_cost (test_edge.Edge.test_pass_rank_and_zero_cost) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK
+Gate 1 PASS. Matched 576 F05 states and checked both solvers' expanded witnesses.
+baseline.csv byte-identical
+baseline.jsonl byte-identical
+gate1.json byte-identical
+test_arbitrary_contexts (test_schedules.Schedules.test_arbitrary_contexts) ... ok
+test_free_and_reset (test_schedules.Schedules.test_free_and_reset) ... ok
+test_integer_precision (test_schedules.Schedules.test_integer_precision) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.031s
+
+OK
+Gate 2 PASS. X1 and X2 BLOCKED_INPUT. Verified 2,304 new states.
+cases.csv byte-identical
+cross_cells.csv byte-identical
+examples.json byte-identical
+gate2.json byte-identical
+projects.csv byte-identical
+summary.csv byte-identical
+traces.jsonl byte-identical
+transition_counts.csv byte-identical
+transitions.csv byte-identical
+test_complete_paired_permutations (test_screen_cert.Screen.test_complete_paired_permutations) ... ok
+test_complete_ternary_grid (test_screen_cert.Screen.test_complete_ternary_grid) ... ok
+test_equal_minimum (test_screen_cert.Screen.test_equal_minimum) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 6.286s
+
+OK
+Gate 3 PASS. No screen contradictions. All archived control states replayed.
+control_summary.csv byte-identical
+controls.csv byte-identical
+controls.jsonl byte-identical
+fallback.csv byte-identical
+gate3.json byte-identical
+screen.csv byte-identical
+screen_cases.csv byte-identical
+test_case_and_macro_can_disagree (test_means.Means.test_case_and_macro_can_disagree) ... ok
+test_zero_not_directional (test_means.Means.test_zero_not_directional) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.001s
+
+OK
+Gate 4 means checked. Full acceptance requires the remaining artifact checks.
+means.csv byte-identical
+project_means.csv byte-identical
+gate4.json byte-identical
+Gate 4 PASS. All deterministic files and manifest byte-identical. Gate C HOLD.
