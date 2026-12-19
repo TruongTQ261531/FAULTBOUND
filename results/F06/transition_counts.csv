@@ -1,0 +1,1177 @@
+panel,config,schedule_a,schedule_b,metric,timing,before,after,count,cases
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,certified_win,17,41
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,withheld_correct,7,41
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,wrong_agreement,4,41
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,one_tie,1,41
+F05_historical,M,Additional,QTF,APFD,Median,certified_win,opposing_signs,1,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,proved_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,withheld_correct,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,wrong_agreement,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,both_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,one_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,certified_win,2,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,withheld_correct,7,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,wrong_agreement,1,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Median,opposing_signs,opposing_signs,1,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,certified_win,18,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,withheld_correct,6,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,wrong_agreement,4,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,certified_win,opposing_signs,2,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,proved_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,withheld_correct,1,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,withheld_correct,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,wrong_agreement,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,both_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,one_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,certified_win,2,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,withheld_correct,6,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,wrong_agreement,1,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 1,opposing_signs,opposing_signs,1,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,certified_win,15,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,withheld_correct,8,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,wrong_agreement,4,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,certified_win,opposing_signs,3,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,proved_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,certified_win,1,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,withheld_correct,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,wrong_agreement,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,both_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,certified_win,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,withheld_correct,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,wrong_agreement,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,one_tie,opposing_signs,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,certified_win,1,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,proved_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,withheld_correct,6,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,wrong_agreement,2,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,both_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,one_tie,0,41
+F05_historical,M,Additional,QTF,APFD,Run 2,opposing_signs,opposing_signs,1,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,certified_win,24,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,withheld_correct,2,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,certified_win,opposing_signs,4,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,proved_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,withheld_correct,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,wrong_agreement,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,both_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,one_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,certified_win,7,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,withheld_correct,4,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Median,opposing_signs,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,certified_win,24,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,withheld_correct,1,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,wrong_agreement,1,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,certified_win,opposing_signs,4,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,proved_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,certified_win,1,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,withheld_correct,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,wrong_agreement,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,both_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,one_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,certified_win,5,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,withheld_correct,5,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 1,opposing_signs,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,certified_win,23,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,withheld_correct,3,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,wrong_agreement,1,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,certified_win,opposing_signs,3,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,proved_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,withheld_correct,1,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,withheld_correct,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,wrong_agreement,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,both_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,certified_win,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,withheld_correct,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,one_tie,opposing_signs,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,certified_win,6,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,proved_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,withheld_correct,4,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,wrong_agreement,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,both_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,one_tie,0,41
+F05_historical,O,QTF,Observed,APFDc,Run 2,opposing_signs,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,certified_win,13,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,withheld_correct,3,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,wrong_agreement,3,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,certified_win,opposing_signs,11,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,proved_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,withheld_correct,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,wrong_agreement,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,both_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,one_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,certified_win,1,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Median,opposing_signs,opposing_signs,10,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,certified_win,13,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,withheld_correct,3,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,wrong_agreement,5,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,certified_win,opposing_signs,9,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,proved_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,opposing_signs,1,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,both_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,one_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,certified_win,1,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,opposing_signs,9,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,certified_win,11,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,withheld_correct,2,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,wrong_agreement,5,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,certified_win,opposing_signs,12,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,proved_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,certified_win,1,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,both_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,certified_win,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,one_tie,opposing_signs,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,certified_win,1,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,proved_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,withheld_correct,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,wrong_agreement,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,both_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,one_tie,0,41
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,opposing_signs,9,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,certified_win,17,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,withheld_correct,6,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,certified_win,opposing_signs,7,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,proved_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,withheld_correct,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,wrong_agreement,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,both_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,one_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,certified_win,3,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,withheld_correct,2,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,wrong_agreement,1,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Median,opposing_signs,opposing_signs,5,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,certified_win,17,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,withheld_correct,6,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,certified_win,opposing_signs,7,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,proved_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,withheld_correct,1,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,withheld_correct,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,wrong_agreement,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,both_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,one_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,certified_win,3,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,withheld_correct,1,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,wrong_agreement,1,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 1,opposing_signs,opposing_signs,5,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,certified_win,17,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,withheld_correct,6,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,certified_win,opposing_signs,7,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,proved_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,certified_win,1,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,withheld_correct,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,wrong_agreement,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,both_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,certified_win,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,withheld_correct,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,wrong_agreement,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,one_tie,opposing_signs,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,certified_win,2,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,proved_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,withheld_correct,2,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,wrong_agreement,1,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,both_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,one_tie,0,41
+F05_historical,T,Additional,Total,APFD,Run 2,opposing_signs,opposing_signs,5,41
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,certified_win,3,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,wrong_agreement,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,certified_win,opposing_signs,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,proved_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,certified_win,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,withheld_correct,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,both_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,one_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Median,opposing_signs,opposing_signs,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,certified_win,3,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,wrong_agreement,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,certified_win,opposing_signs,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,proved_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,certified_win,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,withheld_correct,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,both_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,one_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,withheld_correct,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,opposing_signs,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,certified_win,3,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,wrong_agreement,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,certified_win,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,proved_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,certified_win,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,withheld_correct,opposing_signs,1,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,both_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,one_tie,opposing_signs,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,certified_win,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,proved_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,withheld_correct,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,both_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,one_tie,0,7
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,opposing_signs,opposing_signs,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,certified_win,5,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,certified_win,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,proved_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,certified_win,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,withheld_correct,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,both_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,one_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,withheld_correct,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Median,opposing_signs,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,certified_win,4,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,withheld_correct,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,certified_win,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,proved_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,certified_win,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,withheld_correct,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,both_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,one_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,certified_win,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,opposing_signs,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,certified_win,4,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,certified_win,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,proved_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,certified_win,2,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,withheld_correct,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,both_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,withheld_correct,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,one_tie,opposing_signs,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,certified_win,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,proved_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,withheld_correct,1,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,both_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,one_tie,0,7
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,opposing_signs,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,certified_win,2,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,certified_win,opposing_signs,3,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,proved_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,certified_win,1,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,withheld_correct,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,both_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,one_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,opposing_signs,opposing_signs,1,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,certified_win,2,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,certified_win,opposing_signs,3,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,proved_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,withheld_correct,1,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,withheld_correct,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,both_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,one_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,opposing_signs,opposing_signs,1,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,certified_win,2,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,certified_win,opposing_signs,2,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,proved_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,certified_win,1,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,withheld_correct,opposing_signs,1,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,both_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,one_tie,opposing_signs,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,certified_win,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,proved_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,withheld_correct,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,both_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,one_tie,0,7
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,opposing_signs,opposing_signs,1,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,certified_win,3,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,withheld_correct,1,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,certified_win,opposing_signs,1,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,proved_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,certified_win,1,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,withheld_correct,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,both_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,one_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Median,opposing_signs,opposing_signs,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,certified_win,3,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,withheld_correct,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,certified_win,opposing_signs,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,proved_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,certified_win,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,withheld_correct,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,both_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,one_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 1,opposing_signs,opposing_signs,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,certified_win,3,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,certified_win,opposing_signs,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,proved_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,certified_win,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,withheld_correct,1,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,withheld_correct,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,wrong_agreement,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,both_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,one_tie,opposing_signs,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,certified_win,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,proved_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,withheld_correct,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,wrong_agreement,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,both_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,one_tie,0,7
+F05_reconstructed,T,Additional,Total,APFD,Run 2,opposing_signs,opposing_signs,1,7

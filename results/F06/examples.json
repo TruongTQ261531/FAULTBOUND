@@ -1,0 +1,136 @@
+{
+  "contrary": {
+    "D": 286,
+    "a": [
+      141,
+      46,
+      77
+    ],
+    "b": [
+      170,
+      55,
+      59
+    ],
+    "counts_in_F06": true,
+    "failure_ids": [
+      "0945eb52a702b3756315abd4d003e44066f4f30bc9fbf72046b56e033e757f9a",
+      "5ee26c17626787db837d138ee06b63def20476a839885927c2b0125fd0988713",
+      "4309e10a219435fe63de9e72ae53ba8ad23d127b462f05df8acd943fcb91b8c1"
+    ],
+    "labels": [
+      0,
+      1,
+      1
+    ],
+    "lower_partition": [
+      [
+        1,
+        0
+      ],
+      [
+        2
+      ]
+    ],
+    "result": {
+      "budget": 0,
+      "case": "python-dotenv.0",
+      "classification": "withheld_correct",
+      "config": "M",
+      "contrary": 1,
+      "extremes": "agreement",
+      "hi": "19/286",
+      "lo": "-9/572",
+      "m": 3,
+      "metric": "APFD",
+      "panel": "F05_historical",
+      "project": "python-dotenv",
+      "reference_sign": 1,
+      "requests": 0,
+      "reversal": 0,
+      "schedule_a": "Additional",
+      "schedule_b": "QTF",
+      "sign_one": 1,
+      "sign_singletons": 1,
+      "timing": "Median",
+      "transcript": "[]",
+      "truth": "19/286",
+      "verifier_decision": "unresolved",
+      "wrong_guess": 0,
+      "wrong_vs_tie": 0,
+      "zero_only": 0
+    },
+    "source": "results/F06/traces.jsonl",
+    "upper_partition": [
+      [
+        1,
+        2
+      ],
+      [
+        0
+      ]
+    ]
+  },
+  "free_win": {
+    "D": 506,
+    "a": [
+      243,
+      130
+    ],
+    "b": [
+      452,
+      439
+    ],
+    "counts_in_F06": true,
+    "failure_ids": [
+      "5862015598060f9839e0e36b120e45b2447c255be9dea49e600fd14dbe61b9eb",
+      "7d72352f647f4b94c4626e9c2c0b4f729f09f3bb13c0593eec295db173797eea"
+    ],
+    "labels": [
+      0,
+      1
+    ],
+    "lower_partition": [
+      [
+        1
+      ],
+      [
+        0
+      ]
+    ],
+    "result": {
+      "budget": 0,
+      "case": "boltons.1",
+      "classification": "certified_win",
+      "config": "M",
+      "contrary": 0,
+      "extremes": "agreement",
+      "hi": "309/506",
+      "lo": "259/506",
+      "m": 2,
+      "metric": "APFD",
+      "panel": "F05_historical",
+      "project": "boltons",
+      "reference_sign": 1,
+      "requests": 0,
+      "reversal": 0,
+      "schedule_a": "Additional",
+      "schedule_b": "QTF",
+      "sign_one": 1,
+      "sign_singletons": 1,
+      "timing": "Median",
+      "transcript": "[]",
+      "truth": "259/506",
+      "verifier_decision": "A",
+      "wrong_guess": 0,
+      "wrong_vs_tie": 0,
+      "zero_only": 0
+    },
+    "source": "results/F06/traces.jsonl",
+    "upper_partition": [
+      [
+        1,
+        0
+      ]
+    ]
+  }
+}

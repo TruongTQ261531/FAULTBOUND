@@ -1,0 +1,5 @@
+cell,source,panel,cases,missing,evaluated,status,reason
+X1,F05,historical,41,41,0,BLOCKED_INPUT,F05 stores unprefixed SHA-256 IDs only. Missing raw node IDs and the original F04D-prefixed hash permutation.
+X1,F05,reconstructed,7,7,0,BLOCKED_INPUT,F05 stores unprefixed SHA-256 IDs only. Missing raw node IDs and the original F04D-prefixed hash permutation.
+X2,F04_D,historical,22,22,0,BLOCKED_INPUT,F04-D has no matching fixed per-test production-line trace or line dictionary.
+X2,F04_D,reconstructed,6,6,0,BLOCKED_INPUT,F04-D has no matching fixed per-test production-line trace or line dictionary.

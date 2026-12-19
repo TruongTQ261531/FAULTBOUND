@@ -1,0 +1,18 @@
+{
+  "D_and_B_witnesses": 9216,
+  "X1": "BLOCKED_INPUT",
+  "X2": "BLOCKED_INPUT",
+  "configurations": [
+    "M",
+    "S",
+    "T",
+    "O"
+  ],
+  "contrary_example_source": "M",
+  "gate": 2,
+  "new_contrary_present": true,
+  "scope": "within-F05 sensitivity",
+  "states": 2304,
+  "status": "PASS",
+  "zero_budget_cells": 24
+}
