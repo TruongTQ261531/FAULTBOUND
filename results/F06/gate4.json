@@ -1,0 +1,14 @@
+{
+  "GateC": "HOLD",
+  "acceptance": "Requires successful src/f06/reproduce.sh including byte comparison.",
+  "budgets": 4,
+  "cell_count": 47,
+  "gate": 4,
+  "mean_checks": "PASS",
+  "project_rows": 752,
+  "rows": 376,
+  "weightings": [
+    "case",
+    "macro_project"
+  ]
+}
