@@ -1,0 +1,988 @@
+panel,config,schedule_a,schedule_b,metric,timing,case,project,budget,relation,min_a,min_b,screen,exact,lo,hi
+F05_reconstructed,base,Additional,QTF,APFDc,Median,werkzeug.2,werkzeug,0,B,4760697584,107788421,B,B,-2180146760/6924200971,-4652909163/27696803884
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,werkzeug.2,werkzeug,0,B,2379809654,60074132,B,B,-2178387439/7079993036,-1159867761/7079993036
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,werkzeug.2,werkzeug,0,B,2380887930,50756919,B,B,-1088704060/3384204453,-776710337/4512272604
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask.4,flask,0,mixed,351488081,195903949,defer,B,-3899974653/9386917372,-77792066/2346729343
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask.4,flask,0,mixed,179231166,111193978,defer,B,-482198227/1188072259,-34018594/1188072259
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask.4,flask,0,mixed,172256915,91940525,defer,B,-986177197/2317314168,-13386065/386219028
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask.5,flask,0,B,381505360,260200390,B,B,-1365417867/4296827822,-60652485/2148413911
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask.5,flask,0,B,179324863,128418066,B,B,-643172447/2048243828,-50906797/2048243828
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask.5,flask,0,B,202180497,147018194,B,B,-354771788/1124291997,-55162303/2248583994
+F05_historical,base,Additional,QTF,APFDc,Median,humanize.0,humanize,0,B,660700830,35000163,B,B,-1327113590/1896853491,-208566889/843045996
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize.0,humanize,0,B,329014147,19358898,B,B,-1268090621/1797031644,-309655249/1198021096
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize.0,humanize,0,B,331686683,20480723,B,B,-1379442091/1996675338,-77801490/332779223
+F05_historical,base,Additional,QTF,APFDc,Median,humanize.2,humanize,0,mixed,23038161,33969892,defer,unresolved,-1829843047/3983492440,10931731/1991746220
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize.2,humanize,0,mixed,11803575,16746842,defer,unresolved,-921670267/2013885060,4943267/1006942530
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize.2,humanize,0,mixed,11234586,18195695,defer,unresolved,-89656849/196960738,6961109/984803690
+F05_historical,base,Additional,QTF,APFDc,Median,humanize.3,humanize,0,mixed,24454377,17949347,defer,B,-390116141/1038097283,-6253551/2076194566
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize.3,humanize,0,B,13525506,7116903,B,B,-271792967/719986036,-2821803/719986036
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize.3,humanize,0,mixed,10928871,7116997,defer,B,-378815735/996215512,-1905937/498107756
+F05_historical,base,Additional,QTF,APFDc,Median,humanize.6,humanize,0,mixed,2948305,3485742,defer,unresolved,-142404693/1156349584,537437/1156349584
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize.6,humanize,0,mixed,1473547,1585304,defer,unresolved,-140001217/1085950800,111757/542975400
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize.6,humanize,0,B,1474758,1443024,B,B,-109276403/920061276,-15867/306687092
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize.8,humanize,0,mixed,29295882,82744408,defer,unresolved,-44375637/3145998248,689269051/1572999124
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize.8,humanize,0,mixed,16940297,38686014,defer,unresolved,-6225499/282476752,1696551915/3954674528
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize.8,humanize,0,mixed,12355585,40769954,defer,unresolved,-2635159/1168660984,620812987/2337321968
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize.9,humanize,0,mixed,27950425,12831849,defer,B,-4886403145/7043460066,-158529/782606674
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize.9,humanize,0,B,16246250,6793165,B,B,-4365220525/6271392672,-9453085/1045232112
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize.9,humanize,0,mixed,11704175,9489816,defer,unresolved,-602415251/868391940,7867427/868391940
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv.0,python-dotenv,0,B,104948725,13932583,B,B,-180255107/7683602901,-45508071/2561200967
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv.0,python-dotenv,0,B,52045038,6459326,B,B,-92556895/4022199003,-22792856/1340733001
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv.0,python-dotenv,0,B,52903687,7185627,B,B,-56601247/2440935932,-9914281/610233983
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv.1,python-dotenv,0,mixed,188941346,14665263,defer,unresolved,-647351341/11388882880,9726088677/28472207200
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv.1,python-dotenv,0,mixed,100771658,8137736,defer,unresolved,-20348237/343017592,2385063953/5488281472
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv.1,python-dotenv,0,mixed,88169688,7845391,defer,unresolved,-321604435/5900601408,4599728243/11801202816
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv.2,python-dotenv,0,mixed,13775574,8452683,defer,unresolved,-199325859/5246579906,5182315351/15739739718
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv.2,python-dotenv,0,mixed,6216030,6511575,defer,unresolved,-102068261/2694387190,843855457/2694387190
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv.2,python-dotenv,0,mixed,7559544,3756188,defer,unresolved,-24172609/638048179,1848088907/5104385432
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv.3,python-dotenv,0,mixed,12031765,43672404,defer,A,8650939/8314200648,695985673/16628401296
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv.3,python-dotenv,0,mixed,6427669,33067290,defer,A,3881649/946849115,405047983/7574792920
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv.3,python-dotenv,0,mixed,5604096,12172142,defer,unresolved,-4895224/1131701047,194763872/5658505235
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv.4,python-dotenv,0,A,24941365,182274311,A,A,2712637/68892771,1709107543/5993671077
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv.4,python-dotenv,0,A,12420943,74630181,A,A,4443517/128725929,843061115/2703244509
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv.4,python-dotenv,0,A,12520422,121564120,A,A,54521849/1096808856,370470691/1096808856
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv.5,python-dotenv,0,mixed,93116886,3280635,defer,unresolved,-525130511/9994671925,2451357761/11993606310
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv.5,python-dotenv,0,mixed,69948110,1179650,defer,unresolved,-638990279/9729341890,860236154/2918802567
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv.5,python-dotenv,0,mixed,23168776,1650223,defer,unresolved,-50541399/1282500245,2215966327/6156001176
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv.8,python-dotenv,0,mixed,85527071,9930125,defer,unresolved,-314915474/7458581931,2619043241/4972387954
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv.8,python-dotenv,0,mixed,44804771,6665861,defer,unresolved,-161794487/3768586434,221700551/628097739
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv.8,python-dotenv,0,mixed,40722300,4490934,defer,unresolved,-150754772/3689995497,1303251077/2459996998
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv.9,python-dotenv,0,mixed,12628657,80229717,defer,A,27780362/2482398661,92728660/2482398661
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv.9,python-dotenv,0,mixed,6545165,16875664,defer,A,20575231/4863159544,104899307/3647369658
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv.9,python-dotenv,0,mixed,6083492,102989815,defer,A,40828063/1688811700,266036729/5066435100
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.2,soupsieve,0,B,3717490720,47944304,B,B,-3292059069/10476106402,-3651511789/41904425608
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.2,soupsieve,0,B,1865996787,24567399,B,B,-9897944561/30705724710,-1840402807/20470483140
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.2,soupsieve,0,B,1851493933,26351503,B,B,-9849898463/32150913702,-1809864303/21433942468
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.3,soupsieve,0,B,3660118847,9121953,B,B,-34806826797/99790318985,-2923222277/39916127594
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.3,soupsieve,0,B,1807891241,4935197,B,B,-34810136493/100892858140,-721081951/10089285814
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.3,soupsieve,0,B,1852227606,4829022,B,B,-3433229584/9868777983,-1476110465/19737555966
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.4,soupsieve,0,B,4026578005,1043717225,B,B,-40948610042/62001298245,-298286078/4133419883
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.4,soupsieve,0,B,1995715049,522129772,B,B,-5125974547/7768223955,-1473585277/20715263880
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.4,soupsieve,0,B,2030862956,536320849,B,B,-20461435913/30928402425,-1494542107/20618934950
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.5,soupsieve,0,B,4085443360,417478567,B,B,-44546627333/79859226240,-1222654931/13309871040
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.5,soupsieve,0,B,2099699156,207139378,B,B,-43885796119/78850060656,-946279889/9856257582
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.5,soupsieve,0,B,1985744204,216490790,B,B,-4104084419/7351671984,-294875569/3369516326
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.6,soupsieve,0,B,3800415955,136690444,B,B,-21768085393/39648742944,-1221241837/13216247648
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.6,soupsieve,0,B,1883690413,87901253,B,B,-3220398859/5895516585,-179578916/1965172195
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.6,soupsieve,0,B,1916725542,58541683,B,B,-11007530207/19997020994,-1858183859/19997020994
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.7,soupsieve,0,B,3177328721,12572189,B,B,-6565509369/20240062637,-2814393161/40480125274
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.7,soupsieve,0,B,1631966711,3882255,B,B,-26534199001/80804377344,-487167683/6733698112
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.7,soupsieve,0,B,1545362010,1821933,B,B,-25970586635/81116123752,-2693692981/40558061876
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve.9,soupsieve,0,mixed,3123990932,64153412,defer,B,-53359463641/102451932360,-538586281/8537661030
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve.9,soupsieve,0,mixed,1587338339,32220763,defer,B,-13614495131/25947769443,-1148401037/17298512962
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve.9,soupsieve,0,mixed,1536652593,26014178,defer,B,-17434328319/33704262316,-1051469377/33704262316
+F05_historical,base,Additional,QTF,APFDc,Median,rich.1,rich,0,B,12186310062,54572179,B,B,-2031989249/2471472070,-4815352927/5931532968
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.1,rich,0,B,6120306206,21448452,B,B,-2043951287/2411015098,-2015916447/2411015098
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.1,rich,0,B,6066003856,34359523,B,B,-12119961623/15191574252,-11972108101/15191574252
+F05_historical,base,Additional,QTF,APFDc,Median,rich.3,rich,0,B,1939023997,106373684,B,B,-7166936407/12956012568,-1832650313/12956012568
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.3,rich,0,B,930392825,60069302,B,B,-3516951963/6414818324,-870323523/6414818324
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.3,rich,0,B,1008631172,67337670,B,B,-3640466087/6541194244,-27685103/192388066
+F05_historical,base,Additional,QTF,APFDc,Median,rich.4,rich,0,B,2965307521,147037326,B,B,-1895567944/3196858491,-2818270195/12787433964
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.4,rich,0,B,1624872965,110778176,B,B,-3917140419/6588618974,-1514094789/6588618974
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.4,rich,0,B,1340434556,31999038,B,B,-3663125281/6198814990,-654217759/3099407495
+F05_historical,base,Additional,QTF,APFDc,Median,rich.5,rich,0,B,12334335481,341749011,B,B,-5996293235/6285863424,-701437241/739513344
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.5,rich,0,B,6134734807,170478912,B,B,-5964255895/6247684814,-2964543255/3123842407
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.5,rich,0,B,6199600674,177940499,B,B,-6021660175/6324042034,-5990406783/6324042034
+F05_historical,base,Additional,QTF,APFDc,Median,rich.6,rich,0,B,2607816739,546570984,B,B,-3434973221/7506284873,-2061245755/15012569746
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.6,rich,0,B,1191344194,320717945,B,B,-473770717/1084789184,-870626249/7593524288
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.6,rich,0,B,1416472545,284384735,B,B,-1754367376/3709522729,-566043905/3709522729
+F05_historical,base,Additional,QTF,APFDc,Median,rich.7,rich,0,B,2591212784,678093612,B,B,-4972539413/14578370638,-956559586/7289185319
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.7,rich,0,B,1239076826,310256946,B,B,-2474413099/7218404902,-464409940/3609202451
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.7,rich,0,B,1352135958,369402558,B,B,-312167921/919995717,-40947225/306665239
+F05_historical,base,Additional,QTF,APFDc,Median,rich.9,rich,0,mixed,250125139,229811102,defer,B,-7163253/14848036,-20314037/12182813538
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich.9,rich,0,mixed,125092223,120200737,defer,B,-2938905647/6097243586,-2445743/3048621793
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich.9,rich,0,mixed,125032916,111521475,defer,B,-5870783469/12171139904,-13511441/6085569952
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.0,boltons,0,B,2370943659,2782641,B,B,-12807039292/15014110315,-1184080509/3002822063
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.0,boltons,0,B,1182543329,617443,B,B,-1064814041/1248532640,-590962943/1498239168
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.0,boltons,0,B,1188400330,2089200,B,B,-1283302251/1504582895,-118631113/300916579
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.1,boltons,0,B,2354258972,150996466,B,B,-3945471221/6025323200,-1101631253/3012661600
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.1,boltons,0,B,1197857210,80794118,B,B,-992993654/1514444489,-558531546/1514444489
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.1,boltons,0,B,1156401762,64828144,B,B,-980974980/1498217111,-545786809/1498217111
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.2,boltons,0,B,1724493930,114423411,B,B,-6593048821/9363187362,-1610070519/6242124908
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.2,boltons,0,B,919128112,78234770,B,B,-3446499767/4878730044,-420446671/1626243348
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.2,boltons,0,B,805365818,25495889,B,B,-525549473/747409553,-779869929/2989638212
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.3,boltons,0,B,5636826670,4376920,B,B,-1652090635/1693810148,-2783888095/2964167759
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.3,boltons,0,B,2735359866,1838052,B,B,-1869424097/1915648516,-902562879/957824258
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.3,boltons,0,B,2901466804,3274396,B,B,-2977579879/3054862744,-2859729543/3054862744
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.4,boltons,0,B,2941739815,1655458,B,B,-28719904307/33283330060,-2940084357/6656666012
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.4,boltons,0,B,1187615448,1389871,B,B,-6422915788/7515470835,-1186225577/3006188334
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.4,boltons,0,B,1754124367,1773263,B,B,-15868047079/18252388390,-876175552/1825238839
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.5,boltons,0,B,1566854269,99458815,B,B,-4082602118/8969448591,-244565909/996605399
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.5,boltons,0,B,750955425,50223167,B,B,-1936597501/4283566620,-350366129/1427855540
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.5,boltons,0,B,815898844,38993086,B,B,-2154515636/4685881971,-388452879/1561960657
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.8,boltons,0,B,901590452,109692340,B,B,-6002532499/8707282152,-2604928/19094917
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.8,boltons,0,B,442805957,51059495,B,B,-2889523958/4186558023,-195873231/1395519341
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.8,boltons,0,B,458784495,59605665,B,B,-1037679058/1506908043,-66529805/502302681
+F05_historical,base,Additional,QTF,APFDc,Median,boltons.9,boltons,0,B,1148044896,56632300,B,B,-651255571/1136898396,-272569712/1421122995
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons.9,boltons,0,B,581883561,40123381,B,B,-805015659/1403977091,-270880090/1403977091
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons.9,boltons,0,B,566161335,12557453,B,B,-1645443431/2876537798,-268017608/1438268899
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.0,yarl,0,mixed,6509535,18867701,defer,unresolved,-63568932934/75962351625,6179083/9115482195
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.0,yarl,0,mixed,3077981,17485202,defer,unresolved,-38092148793/45316369540,14407221/9063273908
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.0,yarl,0,mixed,3431554,7057457,defer,unresolved,-168072032765/201689190604,3625903/9167690482
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.1,yarl,0,mixed,6569720,15175000,defer,unresolved,-179064514336/219337154925,549381643/17546972394
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.1,yarl,0,mixed,3024150,7855712,defer,unresolved,-11767200271/14614641500,80195144/2192196225
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.1,yarl,0,mixed,3545570,9646489,defer,unresolved,-189411652835/228232874844,463922689/17556374988
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.2,yarl,0,mixed,6764387,150447603,defer,unresolved,-490819879453/571102082628,35920804/4326530929
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.2,yarl,0,mixed,3425897,78845628,defer,unresolved,-30057025771/35024185624,75419731/8756046406
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.2,yarl,0,mixed,3338490,70328549,defer,unresolved,-58828025027/68400618480,66990059/8550077310
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.4,yarl,0,mixed,5204840,47292229,defer,unresolved,-150332909285/185355998498,42087389/16850545318
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.4,yarl,0,mixed,2488998,27727606,defer,unresolved,-37773997484/46169048541,12619304/4197186231
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.4,yarl,0,mixed,2715842,27551779,defer,unresolved,-74800682601/93017901416,24835937/8456172856
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.5,yarl,0,mixed,3343021,159524822,defer,unresolved,-69053593741/79713892476,897973351/34658214120
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.5,yarl,0,mixed,1653147,74762944,defer,unresolved,-172545615413/198068956756,5634703/195720313
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.5,yarl,0,mixed,1689874,100342386,defer,unresolved,-21622439298/25062563203,413555781/17434826576
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.6,yarl,0,B,3797047597,35100779,B,B,-6696921461/18279314090,-1880973409/9139657045
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.6,yarl,0,B,1860776288,21211762,B,B,-22511257463/61370171366,-919782263/4383583669
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.6,yarl,0,B,1936271309,18884649,B,B,-4059150345/11097504544,-475326995/2378036688
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.7,yarl,0,B,5232497315,74509641,B,B,-176664212911/206414288976,-368427691/1228656482
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.7,yarl,0,B,2667105257,47940885,B,B,-42760247965/49959977088,-654791093/2081665712
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.7,yarl,0,B,2565392058,38740832,B,B,-91205234507/106494334800,-1263325613/4437263950
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.8,yarl,0,B,4714098066,146335358,B,B,-24914220113/30336813647,-4445557775/17335322084
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.8,yarl,0,B,2407417322,70276545,B,B,-51359188313/62456043818,-4551477123/17844583948
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.8,yarl,0,B,2306680744,89420120,B,B,-24112278391/29445605385,-360682533/1402171685
+F05_historical,base,Additional,QTF,APFDc,Median,yarl.9,yarl,0,mixed,2850145,120440649,defer,unresolved,-251524099/8005150230,10991421/304958104
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl.9,yarl,0,mixed,1609595,73876081,defer,unresolved,-18626714/685214575,5738567/137042915
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl.9,yarl,0,mixed,1240550,62392808,defer,unresolved,-4217887/129795426,168840083/5191817040
+F05_historical,M,Additional,QTF,APFD,Median,humanize.0,humanize,0,mixed,269,190,defer,B,-547/1458,-79/729
+F05_historical,S,CA-Add,QTF,APFDc,Median,humanize.0,humanize,0,mixed,7171277,35000163,defer,unresolved,-3572405/32424846,13914443/1264568994
+F05_historical,T,Additional,Total,APFD,Median,humanize.0,humanize,0,mixed,269,259,defer,B,-823/2187,-10/729
+F05_historical,O,QTF,Observed,APFDc,Median,humanize.0,humanize,0,mixed,35000163,50151932,defer,A,1126799/2529137988,69078787/5058275976
+F05_historical,M,Additional,QTF,APFD,Run 1,humanize.0,humanize,0,mixed,269,209,defer,B,-521/1458,-20/243
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,humanize.0,humanize,0,mixed,3618830,19358898,defer,unresolved,-125920685/1198021096,3935017/299505274
+F05_historical,T,Additional,Total,APFD,Run 1,humanize.0,humanize,0,mixed,269,259,defer,B,-823/2187,-10/729
+F05_historical,O,QTF,Observed,APFDc,Run 1,humanize.0,humanize,0,mixed,19358898,24836995,defer,unresolved,-62257/299505274,31393377/2396042192
+F05_historical,M,Additional,QTF,APFD,Run 2,humanize.0,humanize,0,mixed,269,223,defer,B,-214/729,-46/729
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,humanize.0,humanize,0,mixed,4326187,20480723,defer,unresolved,-313565591/1996675338,4038634/332779223
+F05_historical,T,Additional,Total,APFD,Run 2,humanize.0,humanize,0,mixed,269,259,defer,B,-823/2187,-10/729
+F05_historical,O,QTF,Observed,APFDc,Run 2,humanize.0,humanize,0,mixed,20480723,25314937,defer,unresolved,-170354/332779223,11785751/1331116892
+F05_historical,M,Additional,QTF,APFD,Median,python-dotenv.0,python-dotenv,0,mixed,46,55,defer,unresolved,-9/572,19/286
+F05_historical,S,CA-Add,QTF,APFDc,Median,python-dotenv.0,python-dotenv,0,B,84233593,13932583,B,B,-11080109/591046377,-2703885/197015459
+F05_historical,T,Additional,Total,APFD,Median,python-dotenv.0,python-dotenv,0,A,46,126,A,A,5/22,40/143
+F05_historical,O,QTF,Observed,APFDc,Median,python-dotenv.0,python-dotenv,0,A,13932583,4661417643,A,A,2323742530/2561200967,183608297/197015459
+F05_historical,M,Additional,QTF,APFD,Run 1,python-dotenv.0,python-dotenv,0,mixed,46,52,defer,unresolved,-7/286,19/286
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.0,python-dotenv,0,B,40932214,6459326,B,B,-23010266/1340733001,-17236444/1340733001
+F05_historical,T,Additional,Total,APFD,Run 1,python-dotenv.0,python-dotenv,0,A,46,126,A,A,5/22,40/143
+F05_historical,O,QTF,Observed,APFDc,Run 1,python-dotenv.0,python-dotenv,0,A,6459326,2432167121,A,A,2425707795/2681466002,3730598671/4022199003
+F05_historical,M,Additional,QTF,APFD,Run 2,python-dotenv.0,python-dotenv,0,mixed,46,54,defer,unresolved,-5/286,14/143
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.0,python-dotenv,0,B,67073731,7185627,B,B,-67455267/2440935932,-8293032/610233983
+F05_historical,T,Additional,Total,APFD,Run 2,python-dotenv.0,python-dotenv,0,A,46,126,A,A,5/22,40/143
+F05_historical,O,QTF,Observed,APFDc,Run 2,python-dotenv.0,python-dotenv,0,A,7185627,2229250522,A,A,2222064895/2440935932,4570025827/4881871864
+F05_historical,M,Additional,QTF,APFD,Median,boltons.0,boltons,0,mixed,130,15,defer,unresolved,-74/153,23/255
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.0,boltons,0,mixed,16993143,2782641,defer,unresolved,-1962619721/3002822063,14650993/6005644126
+F05_historical,T,Additional,Total,APFD,Median,boltons.0,boltons,0,mixed,130,128,defer,unresolved,-1/255,147/680
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.0,boltons,0,A,2782641,5932470993,A,A,254992879/261114962,5932452067/6005644126
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.0,boltons,0,mixed,130,6,defer,unresolved,-124/255,77/1020
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.0,boltons,0,mixed,8784635,617443,defer,unresolved,-1468722337/2247358752,8504291/2996478336
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.0,boltons,0,mixed,130,128,defer,unresolved,-1/255,147/680
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.0,boltons,0,A,617443,2958570933,A,A,2925592267/2996478336,2958872255/2996478336
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.0,boltons,0,mixed,130,25,defer,unresolved,-79/170,53/510
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.0,boltons,0,mixed,8316470,2089200,defer,unresolved,-983546121/1504582895,3194852/1504582895
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.0,boltons,0,mixed,130,128,defer,unresolved,-1/255,147/680
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.0,boltons,0,A,2089200,2973900060,A,A,2938809693/3009165790,1486608248/1504582895
+F05_historical,M,Additional,QTF,APFD,Median,yarl.0,yarl,0,mixed,11,112,defer,unresolved,-2963/6638,16965/23233
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.0,yarl,0,mixed,11951712,18867701,defer,unresolved,-237614619899/309926394630,2283439417/72923857560
+F05_historical,T,Additional,Total,APFD,Median,yarl.0,yarl,0,mixed,11,7,defer,unresolved,-6155/19914,6857/9957
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.0,yarl,0,mixed,18867701,337504517,defer,unresolved,-260265596/27346446585,227745033218/246118019265
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.0,yarl,0,mixed,11,201,defer,unresolved,-1414/3319,17128/23233
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.0,yarl,0,mixed,2228835,17485202,defer,unresolved,-132404305799/172202204252,1411104961/45316369540
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.0,yarl,0,mixed,11,7,defer,unresolved,-6155/19914,6857/9957
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.0,yarl,0,mixed,17485202,138964116,defer,unresolved,-191367868/11329092385,56616008855/61177098879
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.0,yarl,0,mixed,11,86,defer,unresolved,-1496/3319,16815/23233
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.0,yarl,0,mixed,2232484,7057457,defer,unresolved,-105498187513/137515357230,824215915/27503071446
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.0,yarl,0,mixed,11,7,defer,unresolved,-6155/19914,6857/9957
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.0,yarl,0,mixed,7057457,198540401,defer,unresolved,-85859593/13751535723,114527234791/123763821507
+F05_historical,M,Additional,QTF,APFD,Median,python-dotenv.1,python-dotenv,0,mixed,61,51,defer,unresolved,-181/568,23/71
+F05_historical,S,CA-Add,QTF,APFDc,Median,python-dotenv.1,python-dotenv,0,mixed,127765602,14665263,defer,unresolved,-589440901/11388882880,9787264421/28472207200
+F05_historical,T,Additional,Total,APFD,Median,python-dotenv.1,python-dotenv,0,mixed,61,53,defer,unresolved,-161/568,85/426
+F05_historical,O,QTF,Observed,APFDc,Median,python-dotenv.1,python-dotenv,0,mixed,14665263,2331282461,defer,unresolved,-311824243/11388882880,56307348397/68333297280
+F05_historical,M,Additional,QTF,APFD,Run 1,python-dotenv.1,python-dotenv,0,mixed,61,52,defer,unresolved,-185/568,201/568
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.1,python-dotenv,0,mixed,52840844,8137736,defer,unresolved,-34958495/686035184,150564335/343017592
+F05_historical,T,Additional,Total,APFD,Run 1,python-dotenv.1,python-dotenv,0,mixed,61,53,defer,unresolved,-161/568,85/426
+F05_historical,O,QTF,Observed,APFDc,Run 1,python-dotenv.1,python-dotenv,0,mixed,8137736,1121541576,defer,unresolved,-839321875/10976562944,3289728967/4116211104
+F05_historical,M,Additional,QTF,APFD,Run 2,python-dotenv.1,python-dotenv,0,mixed,61,57,defer,unresolved,-87/284,108/355
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.1,python-dotenv,0,mixed,63238647,7845391,defer,unresolved,-14365919/276590691,1156164821/2950300704
+F05_historical,T,Additional,Total,APFD,Run 2,python-dotenv.1,python-dotenv,0,mixed,61,53,defer,unresolved,-161/568,85/426
+F05_historical,O,QTF,Observed,APFDc,Run 2,python-dotenv.1,python-dotenv,0,mixed,7845391,1209740885,defer,unresolved,-6385723/75648736,29892894775/35403608448
+F05_historical,M,Additional,QTF,APFD,Median,rich.1,rich,0,mixed,443,237,defer,B,-229/839,-14/2517
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.1,rich,0,B,12240578162,54572179,B,B,-3054767386/3707208105,-36298910699/44486497260
+F05_historical,T,Additional,Total,APFD,Median,rich.1,rich,0,mixed,443,492,defer,unresolved,-158/2517,49/839
+F05_historical,O,QTF,Observed,APFDc,Median,rich.1,rich,0,mixed,54572179,52147465,defer,unresolved,-404119/2471472070,8217114857/12357360350
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.1,rich,0,mixed,443,201,defer,B,-511/1678,-31/2517
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.1,rich,0,B,6141654412,21448452,B,B,-3071263982/3616522647,-4055900939/4822030196
+F05_historical,T,Additional,Total,APFD,Run 1,rich.1,rich,0,mixed,443,492,defer,unresolved,-158/2517,49/839
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.1,rich,0,A,21448452,24455154,A,A,501117/1205507549,795915765/1205507549
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.1,rich,0,mixed,443,260,defer,unresolved,-421/1678,35/2517
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.1,rich,0,B,6094602535,34359523,B,B,-6074280151/7595787126,-12025100269/15191574252
+F05_historical,T,Additional,Total,APFD,Run 2,rich.1,rich,0,mixed,443,492,defer,unresolved,-158/2517,49/839
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.1,rich,0,mixed,34359523,27692311,defer,unresolved,-1111202/1265964521,847244815/1265964521
+F05_historical,M,Additional,QTF,APFD,Median,boltons.1,boltons,0,A,130,439,A,A,259/506,309/506
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.1,boltons,0,mixed,80864790,150996466,defer,unresolved,-112464701/241012928,17532919/1506330800
+F05_historical,T,Additional,Total,APFD,Median,boltons.1,boltons,0,mixed,130,128,defer,unresolved,-1/253,17/1012
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.1,boltons,0,A,150996466,4396234602,A,A,530654767/753165400,5017437427/6025323200
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.1,boltons,0,A,130,447,A,A,12/23,317/506
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.1,boltons,0,mixed,46299614,80794118,defer,unresolved,-705453229/1514444489,17247252/1514444489
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.1,boltons,0,mixed,130,128,defer,unresolved,-1/253,17/1012
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.1,boltons,0,A,80794118,2160740695,A,A,2079946577/3028888978,2494525695/3028888978
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.1,boltons,0,A,130,413,A,A,122/253,283/506
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.1,boltons,0,mixed,38758790,64828144,defer,unresolved,-1404872975/2996434222,13034677/1498217111
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.1,boltons,0,mixed,130,128,defer,unresolved,-1/253,17/1012
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.1,boltons,0,A,64828144,2235493907,A,A,2170665763/2996434222,2525377779/2996434222
+F05_historical,M,Additional,QTF,APFD,Median,yarl.1,yarl,0,mixed,11,91,defer,unresolved,-3071/6616,29837/36388
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.1,yarl,0,mixed,5571998,15175000,defer,unresolved,-218435281165/298298530698,320929004/6266775855
+F05_historical,T,Additional,Total,APFD,Median,yarl.1,yarl,0,mixed,11,7,defer,unresolved,-8377/23156,5453/9924
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.1,yarl,0,mixed,15175000,326869052,defer,unresolved,-80864813/5848990798,238566324049/257355595112
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.1,yarl,0,mixed,11,90,defer,unresolved,-3039/6616,27131/33080
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.1,yarl,0,mixed,597218,7855712,defer,unresolved,-1125617477/1578381282,2310834073/37998067900
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.1,yarl,0,mixed,11,7,defer,unresolved,-8377/23156,5453/9924
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.1,yarl,0,mixed,7855712,172762244,defer,unresolved,-59180287/2630635470,177632113867/192913267800
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.1,yarl,0,mixed,11,118,defer,unresolved,-3029/6616,7444/9097
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.1,yarl,0,mixed,2736462,9646489,defer,unresolved,-130492919501/175563749880,3683282293/87781874940
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.1,yarl,0,mixed,11,7,defer,unresolved,-8377/23156,5453/9924
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.1,yarl,0,mixed,9646489,154106808,defer,unresolved,-354756371/35112749976,361139140793/386240249736
+F05_reconstructed,M,Additional,QTF,APFD,Median,werkzeug.2,werkzeug,0,mixed,395,450,defer,A,55/989,77/989
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,werkzeug.2,werkzeug,0,A,6258337,107788421,A,A,86131653/27696803884,25382521/6924200971
+F05_reconstructed,T,Additional,Total,APFD,Median,werkzeug.2,werkzeug,0,B,395,184,B,B,-673/1978,-211/989
+F05_reconstructed,O,QTF,Observed,APFDc,Median,werkzeug.2,werkzeug,0,A,107788421,8695760244,A,A,2138391758/6924200971,8587971823/27696803884
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,werkzeug.2,werkzeug,0,mixed,395,491,defer,A,96/989,106/989
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,werkzeug.2,werkzeug,0,A,3905180,60074132,A,A,52234267/14159986072,7021119/1769998259
+F05_reconstructed,T,Additional,Total,APFD,Run 1,werkzeug.2,werkzeug,0,B,395,184,B,B,-673/1978,-211/989
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,werkzeug.2,werkzeug,0,A,60074132,4362879700,A,A,4277430217/14159986072,537850696/1769998259
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,werkzeug.2,werkzeug,0,mixed,395,430,defer,A,35/989,64/989
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,werkzeug.2,werkzeug,0,A,3596847,50756919,A,A,11338916/3384204453,1310002/376022717
+F05_reconstructed,T,Additional,Total,APFD,Run 2,werkzeug.2,werkzeug,0,B,395,184,B,B,-673/1978,-211/989
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,werkzeug.2,werkzeug,0,A,50756919,4332880544,A,A,4267140893/13536817812,4282123625/13536817812
+F05_historical,M,Additional,QTF,APFD,Median,humanize.2,humanize,0,mixed,12,173,defer,unresolved,-38/197,235/591
+F05_historical,S,CA-Add,QTF,APFDc,Median,humanize.2,humanize,0,mixed,3997246,33969892,defer,unresolved,-495837639/1991746220,14986323/995873110
+F05_historical,T,Additional,Total,APFD,Median,humanize.2,humanize,0,mixed,12,427,defer,A,365/1182,1286/1773
+F05_historical,O,QTF,Observed,APFDc,Median,humanize.2,humanize,0,B,33969892,2582422,B,B,-77492177/2987619330,-11784011/995873110
+F05_historical,M,Additional,QTF,APFD,Run 1,humanize.2,humanize,0,mixed,12,190,defer,unresolved,-149/1182,244/591
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,humanize.2,humanize,0,mixed,1458477,16746842,defer,unresolved,-232241959/671295020,3057673/201388506
+F05_historical,T,Additional,Total,APFD,Run 1,humanize.2,humanize,0,mixed,12,427,defer,A,365/1182,1286/1773
+F05_historical,O,QTF,Observed,APFDc,Run 1,humanize.2,humanize,0,B,16746842,1307983,B,B,-71609687/3020827590,-5652125/402777012
+F05_historical,M,Additional,QTF,APFD,Run 2,humanize.2,humanize,0,mixed,12,150,defer,unresolved,-116/591,75/197
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,humanize.2,humanize,0,mixed,1558432,18195695,defer,unresolved,-174475707/984803690,16637263/984803690
+F05_historical,T,Additional,Total,APFD,Run 2,humanize.2,humanize,0,mixed,12,427,defer,A,365/1182,1286/1773
+F05_historical,O,QTF,Observed,APFDc,Run 2,humanize.2,humanize,0,B,18195695,1274439,B,B,-12590593/492401845,-6904708/492401845
+F05_historical,M,Additional,QTF,APFD,Median,python-dotenv.2,python-dotenv,0,mixed,4,35,defer,unresolved,-70/283,776/1415
+F05_historical,S,CA-Add,QTF,APFDc,Median,python-dotenv.2,python-dotenv,0,mixed,19381290,8452683,defer,unresolved,-192207597/5246579906,5176709635/15739739718
+F05_historical,T,Additional,Total,APFD,Median,python-dotenv.2,python-dotenv,0,mixed,4,53,defer,unresolved,-64/283,247/849
+F05_historical,O,QTF,Observed,APFDc,Median,python-dotenv.2,python-dotenv,0,mixed,8452683,2199250154,defer,A,152510659/15739739718,2166957544/2623289953
+F05_historical,M,Additional,QTF,APFD,Run 1,python-dotenv.2,python-dotenv,0,mixed,4,54,defer,unresolved,-60/283,771/1415
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.2,python-dotenv,0,mixed,9409502,6511575,defer,unresolved,-26638199/734832870,2528372899/8083161570
+F05_historical,T,Additional,Total,APFD,Run 1,python-dotenv.2,python-dotenv,0,mixed,4,53,defer,unresolved,-64/283,247/849
+F05_historical,O,QTF,Observed,APFDc,Run 1,python-dotenv.2,python-dotenv,0,mixed,6511575,1110080999,defer,A,142442557/8083161570,3080417149/3772142066
+F05_historical,M,Additional,QTF,APFD,Run 2,python-dotenv.2,python-dotenv,0,mixed,4,32,defer,unresolved,-157/566,786/1415
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.2,python-dotenv,0,mixed,10222418,3756188,defer,unresolved,-97099185/2552192716,923378735/2552192716
+F05_historical,T,Additional,Total,APFD,Run 2,python-dotenv.2,python-dotenv,0,mixed,4,53,defer,unresolved,-64/283,247/849
+F05_historical,O,QTF,Observed,APFDc,Run 2,python-dotenv.2,python-dotenv,0,mixed,3756188,1089169155,defer,A,2899297/638048179,14924699031/17865349012
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.2,soupsieve,0,mixed,75,85,defer,unresolved,-85/1262,553/1893
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.2,soupsieve,0,mixed,20430028,47944304,defer,unresolved,-5038808489/20952212804,272350463/41904425608
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.2,soupsieve,0,mixed,75,43,defer,unresolved,-32/631,1045/2524
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.2,soupsieve,0,A,47944304,27044877604,A,A,9974477759/15714159603,6749233325/10476106402
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.2,soupsieve,0,mixed,75,87,defer,unresolved,-43/631,535/1893
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.2,soupsieve,0,mixed,16035899,24567399,defer,unresolved,-5026230059/20470483140,111508127/20470483140
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.2,soupsieve,0,mixed,75,43,defer,unresolved,-32/631,1045/2524
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.2,soupsieve,0,A,24567399,13078998854,A,A,9654788176/15352862355,26110017431/40940966280
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.2,soupsieve,0,mixed,75,87,defer,unresolved,-39/631,565/1893
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.2,soupsieve,0,mixed,9397983,26351503,defer,unresolved,-5047139295/21433942468,37136250/5358485617
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.2,soupsieve,0,mixed,75,43,defer,unresolved,-32/631,1045/2524
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.2,soupsieve,0,A,26351503,13965878750,A,A,6864047265/10716971234,13939527247/21433942468
+F05_historical,M,Additional,QTF,APFD,Median,boltons.2,boltons,0,A,114,367,A,A,459/1006,253/503
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.2,boltons,0,mixed,31140305,114423411,defer,unresolved,-62527631/6242124908,103811013/6242124908
+F05_historical,T,Additional,Total,APFD,Median,boltons.2,boltons,0,A,114,162,A,A,48/503,69/503
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.2,boltons,0,A,114423411,4980253225,A,A,7130602229/9363187362,2432914907/3121062454
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.2,boltons,0,A,114,420,A,A,757/1509,306/503
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.2,boltons,0,mixed,19859670,78234770,defer,unresolved,-1921729/271040558,60603221/3252486696
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.2,boltons,0,A,114,162,A,A,48/503,69/503
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.2,boltons,0,A,78234770,2575625610,A,A,3680921329/4878730044,312173855/406560837
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.2,boltons,0,mixed,114,190,defer,A,76/503,517/1509
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.2,boltons,0,mixed,9960425,25495889,defer,unresolved,-37245619/1494819106,40593007/2989638212
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.2,boltons,0,A,114,162,A,A,48/503,69/503
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.2,boltons,0,A,25495889,2404627615,A,A,1728214342/2242228659,1189565863/1494819106
+F05_historical,M,Additional,QTF,APFD,Median,yarl.2,yarl,0,mixed,11,726,defer,unresolved,-11085/26128,28679/35926
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.2,yarl,0,mixed,6895532,150447603,defer,unresolved,-278265656539/328816350604,6306734209/155755113444
+F05_historical,T,Additional,Total,APFD,Median,yarl.2,yarl,0,mixed,11,25,defer,unresolved,-22577/45724,504/1633
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.2,yarl,0,A,150447603,8531171537,A,A,11973304033/25959185574,287474832339/302857165030
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.2,yarl,0,mixed,11,704,defer,unresolved,-5519/13064,13013/16330
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.2,yarl,0,mixed,3589896,78845628,defer,unresolved,-62543946392/74426394451,3294261233/78804417654
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.2,yarl,0,mixed,11,25,defer,unresolved,-22577/45724,504/1633
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.2,yarl,0,A,78845628,4379979981,A,A,16223768889/35024185624,298844865035/315217670616
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.2,yarl,0,mixed,11,761,defer,unresolved,-5732/14697,5185/6532
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.2,yarl,0,mixed,3654688,70328549,defer,unresolved,-130264242391/153901391580,2990739133/76950695790
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.2,yarl,0,mixed,11,25,defer,unresolved,-22577/45724,504/1633
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.2,yarl,0,A,70328549,4151191556,A,A,1309067177/2850025770,63356194895/66690603018
+F05_historical,M,Additional,QTF,APFD,Median,humanize.3,humanize,0,mixed,10,105,defer,unresolved,-331/2196,1630/3843
+F05_historical,S,CA-Add,QTF,APFDc,Median,humanize.3,humanize,0,mixed,2787269,17949347,defer,unresolved,-2310012691/5190486415,22154832/1038097283
+F05_historical,T,Additional,Total,APFD,Median,humanize.3,humanize,0,mixed,10,207,defer,unresolved,-29/2196,718/1647
+F05_historical,O,QTF,Observed,APFDc,Median,humanize.3,humanize,0,mixed,17949347,44951197,defer,unresolved,-9326587/1038097283,7870188043/16609556528
+F05_historical,M,Additional,QTF,APFD,Run 1,humanize.3,humanize,0,mixed,10,84,defer,unresolved,-185/1098,1889/4392
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,humanize.3,humanize,0,mixed,1244456,7116903,defer,unresolved,-3159270271/6479874324,31120263/1439972072
+F05_historical,T,Additional,Total,APFD,Run 1,humanize.3,humanize,0,mixed,10,207,defer,unresolved,-29/2196,718/1647
+F05_historical,O,QTF,Observed,APFDc,Run 1,humanize.3,humanize,0,mixed,7116903,22409754,defer,unresolved,-3884571/411420592,195627599/411420592
+F05_historical,M,Additional,QTF,APFD,Run 2,humanize.3,humanize,0,mixed,10,86,defer,unresolved,-185/1098,65/183
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,humanize.3,humanize,0,mixed,1498085,7116997,defer,unresolved,-1017920869/2490538780,2911475/249053878
+F05_historical,T,Additional,Total,APFD,Run 2,humanize.3,humanize,0,mixed,10,207,defer,unresolved,-29/2196,718/1647
+F05_historical,O,QTF,Observed,APFDc,Run 2,humanize.3,humanize,0,mixed,7116997,22541443,defer,unresolved,-2084303/498107756,467078151/996215512
+F05_historical,M,Additional,QTF,APFD,Median,python-dotenv.3,python-dotenv,0,A,4,88,A,A,151/530,137/212
+F05_historical,S,CA-Add,QTF,APFDc,Median,python-dotenv.3,python-dotenv,0,A,1913502,43672404,A,A,6339856/1039275081,132326912/3117825243
+F05_historical,T,Additional,Total,APFD,Median,python-dotenv.3,python-dotenv,0,A,4,72,A,A,119/530,115/212
+F05_historical,O,QTF,Observed,APFDc,Median,python-dotenv.3,python-dotenv,0,mixed,43672404,62094023,defer,unresolved,-97408939/8314200648,4286425709/6235650486
+F05_historical,M,Additional,QTF,APFD,Run 1,python-dotenv.3,python-dotenv,0,A,4,95,A,A,153/530,723/1060
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.3,python-dotenv,0,A,1513664,33067290,A,A,21790179/1893698230,149814086/2840547345
+F05_historical,T,Additional,Total,APFD,Run 1,python-dotenv.3,python-dotenv,0,A,4,72,A,A,119/530,115/212
+F05_historical,O,QTF,Observed,APFDc,Run 1,python-dotenv.3,python-dotenv,0,mixed,33067290,29572209,defer,unresolved,-51875849/3787396460,1900369106/2840547345
+F05_historical,M,Additional,QTF,APFD,Run 2,python-dotenv.3,python-dotenv,0,A,4,84,A,A,73/265,166/265
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.3,python-dotenv,0,mixed,691734,12172142,defer,A,446246/1131701047,192826974/5658505235
+F05_historical,T,Additional,Total,APFD,Run 2,python-dotenv.3,python-dotenv,0,A,4,72,A,A,119/530,115/212
+F05_historical,O,QTF,Observed,APFDc,Run 2,python-dotenv.3,python-dotenv,0,mixed,12172142,32521814,defer,unresolved,-22644153/2263402094,125619008/178689639
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.3,soupsieve,0,mixed,54,30,defer,unresolved,-123/625,57/125
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.3,soupsieve,0,mixed,24250109,9121953,defer,unresolved,-15783390314/59874191391,1752096347/39916127594
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.3,soupsieve,0,mixed,54,191,defer,A,54/625,1126/1875
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.3,soupsieve,0,A,9121953,7333595737,A,A,5465539147/39916127594,63882277213/119748382782
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.3,soupsieve,0,mixed,54,31,defer,unresolved,-121/625,1137/2500
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.3,soupsieve,0,mixed,11837049,4935197,defer,unresolved,-7865005549/30267857442,473960681/20178571628
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.3,soupsieve,0,mixed,54,191,defer,A,54/625,1126/1875
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.3,soupsieve,0,A,4935197,3688855847,A,A,1328276629/10089285814,32361140717/60535714884
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.3,soupsieve,0,mixed,54,32,defer,unresolved,-253/1250,1147/2500
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.3,soupsieve,0,mixed,12362782,4829022,defer,unresolved,-7867738075/29606333949,453793199/19737555966
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.3,soupsieve,0,mixed,54,191,defer,A,54/625,1126/1875
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.3,soupsieve,0,A,4829022,3644739890,A,A,435520784/3289592661,5239459727/9868777983
+F05_historical,M,Additional,QTF,APFD,Median,rich.3,rich,0,mixed,128,333,defer,A,29/184,205/828
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.3,rich,0,B,2537642078,106373684,B,B,-405211399/2159335428,-607119649/3239003142
+F05_historical,T,Additional,Total,APFD,Median,rich.3,rich,0,mixed,128,428,defer,A,113/828,25/69
+F05_historical,O,QTF,Observed,APFDc,Median,rich.3,rich,0,A,106373684,10614646937,A,A,1167585917/1439556952,1445781979/1619501571
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.3,rich,0,mixed,128,332,defer,A,33/184,17/69
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.3,rich,0,B,1264315924,60069302,B,B,-1208679449/6414818324,-602123311/3207409162
+F05_historical,T,Additional,Total,APFD,Run 1,rich.3,rich,0,mixed,128,428,defer,A,113/828,25/69
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.3,rich,0,A,60069302,5309177893,A,A,5249108591/6414818324,1434026974/1603704581
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.3,rich,0,mixed,128,369,defer,A,121/828,241/828
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.3,rich,0,B,1397413332,67337670,B,B,-949816704/1635298561,-665037831/3270597122
+F05_historical,T,Additional,Total,APFD,Run 2,rich.3,rich,0,mixed,128,428,defer,A,113/828,25/69
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.3,rich,0,A,67337670,5305469044,A,A,2619065687/3270597122,5820629579/6541194244
+F05_historical,M,Additional,QTF,APFD,Median,boltons.3,boltons,0,mixed,212,19,defer,unresolved,-278/501,7/334
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.3,boltons,0,mixed,96879734,4376920,defer,unresolved,-2191499147/2964167759,10499624/2964167759
+F05_historical,T,Additional,Total,APFD,Median,boltons.3,boltons,0,mixed,212,357,defer,A,17/167,145/501
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.3,boltons,0,A,4376920,4768676293,A,A,4643013099/5928335518,2386316629/2964167759
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.3,boltons,0,mixed,212,17,defer,unresolved,-860/1503,19/1002
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.3,boltons,0,mixed,40786942,1838052,defer,unresolved,-1063091170/1436736387,10791977/2873472774
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.3,boltons,0,mixed,212,357,defer,A,17/167,145/501
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.3,boltons,0,A,1838052,2316304396,A,A,4523602835/5746945548,3480562600/4310209161
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.3,boltons,0,mixed,212,29,defer,unresolved,-89/167,31/1002
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.3,boltons,0,mixed,57687242,3274396,defer,unresolved,-4523247837/6109725488,4307511/1527431372
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.3,boltons,0,mixed,212,357,defer,A,17/167,145/501
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.3,boltons,0,A,3274396,2452371897,A,A,16825821/21589136,2452177531/3054862744
+F05_reconstructed,M,Additional,QTF,APFD,Median,flask.4,flask,0,mixed,48,180,defer,unresolved,-8/219,101/292
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,flask.4,flask,0,mixed,179987727,195903949,defer,unresolved,-3969148847/9386917372,196204569/4693458686
+F05_reconstructed,T,Additional,Total,APFD,Median,flask.4,flask,0,mixed,48,377,defer,A,305/876,329/438
+F05_reconstructed,O,QTF,Observed,APFDc,Median,flask.4,flask,0,A,195903949,1522900013,A,A,663498032/2346729343,2091465128/7040188029
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,flask.4,flask,0,mixed,48,192,defer,unresolved,-3/146,325/876
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,flask.4,flask,0,mixed,93363752,111193978,defer,unresolved,-991010543/2376144518,125073477/2376144518
+F05_reconstructed,T,Additional,Total,APFD,Run 1,flask.4,flask,0,mixed,48,377,defer,A,305/876,329/438
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,flask.4,flask,0,A,111193978,766002506,A,A,648873309/2376144518,342054764/1188072259
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,flask.4,flask,0,mixed,48,172,defer,unresolved,-15/292,95/292
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,flask.4,flask,0,mixed,77495287,91940525,defer,unresolved,-311334529/772438056,3083029/89127468
+F05_reconstructed,T,Additional,Total,APFD,Run 2,flask.4,flask,0,mixed,48,377,defer,A,305/876,329/438
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,flask.4,flask,0,A,91940525,756897507,A,A,332478491/1158657084,1419858293/4634628336
+F05_historical,M,Additional,QTF,APFD,Median,python-dotenv.4,python-dotenv,0,A,12,175,A,A,60/257,163/257
+F05_historical,S,CA-Add,QTF,APFDc,Median,python-dotenv.4,python-dotenv,0,A,45301275,182274311,A,A,68486518/1997890359,188769732/665963453
+F05_historical,T,Additional,Total,APFD,Median,python-dotenv.4,python-dotenv,0,A,12,72,A,A,20/257,60/257
+F05_historical,O,QTF,Observed,APFDc,Median,python-dotenv.4,python-dotenv,0,B,182274311,86771347,B,B,-1407955792/5993671077,-47751482/1997890359
+F05_historical,M,Additional,QTF,APFD,Run 1,python-dotenv.4,python-dotenv,0,A,12,181,A,A,187/771,169/257
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.4,python-dotenv,0,A,17907389,74630181,A,A,4051628/128725929,280105964/901081503
+F05_historical,T,Additional,Total,APFD,Run 1,python-dotenv.4,python-dotenv,0,A,12,72,A,A,20/257,60/257
+F05_historical,O,QTF,Observed,APFDc,Run 1,python-dotenv.4,python-dotenv,0,B,74630181,14400861,B,B,-687454910/2703244509,-10038220/300360501
+F05_historical,M,Additional,QTF,APFD,Run 2,python-dotenv.4,python-dotenv,0,A,12,184,A,A,190/771,172/257
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.4,python-dotenv,0,A,24635326,121564120,A,A,16154799/365602952,1105354621/3290426568
+F05_historical,T,Additional,Total,APFD,Run 2,python-dotenv.4,python-dotenv,0,A,12,72,A,A,20/257,60/257
+F05_historical,O,QTF,Observed,APFDc,Run 2,python-dotenv.4,python-dotenv,0,B,121564120,72370486,B,B,-107318503/365602952,-8198939/365602952
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.4,soupsieve,0,mixed,103,446,defer,A,509/2428,343/607
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.4,soupsieve,0,B,15237892957,1043717225,B,B,-41225870127/82668397660,-6901053237/20667099415
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.4,soupsieve,0,mixed,103,18,defer,B,-707/1821,-117/1214
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.4,soupsieve,0,A,1043717225,26675442698,A,A,50878546373/82668397660,62588795627/82668397660
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.4,soupsieve,0,mixed,103,450,defer,A,527/2428,347/607
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.4,soupsieve,0,B,7479761481,522129772,B,B,-1682730261/3452543980,-6957631709/20715263880
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.4,soupsieve,0,mixed,103,18,defer,B,-707/1821,-117/1214
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.4,soupsieve,0,A,522129772,13512702166,A,A,6466305041/10357631940,10493010843/13810175920
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.4,soupsieve,0,mixed,103,448,defer,A,118/607,345/607
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.4,soupsieve,0,B,2794030020,536320849,B,B,-18084076587/41237869900,-2257709171/20618934950
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.4,soupsieve,0,mixed,103,18,defer,B,-707/1821,-117/1214
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.4,soupsieve,0,A,536320849,13162740532,A,A,24985947477/41237869900,31129166561/41237869900
+F05_historical,M,Additional,QTF,APFD,Median,rich.4,rich,0,mixed,329,459,defer,A,3/823,130/823
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.4,rich,0,B,2361356283,147037326,B,B,-7276695835/12787433964,-738106319/4262477988
+F05_historical,T,Additional,Total,APFD,Median,rich.4,rich,0,B,329,117,B,B,-212/823,-413/1646
+F05_historical,O,QTF,Observed,APFDc,Median,rich.4,rich,0,A,147037326,297982530,A,A,12578767/1065619497,4307574235/12787433964
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.4,rich,0,mixed,329,535,defer,A,87/1646,206/823
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.4,rich,0,B,1263312909,110778176,B,B,-1867294257/3294309487,-164647819/941231282
+F05_historical,T,Additional,Total,APFD,Run 1,rich.4,rich,0,B,329,117,B,B,-212/823,-413/1646
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.4,rich,0,A,110778176,185875830,A,A,37548827/3294309487,1082770974/3294309487
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.4,rich,0,mixed,329,275,defer,B,-90/823,-54/823
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.4,rich,0,B,1092805414,31999038,B,B,-707019663/1239762998,-530403188/3099407495
+F05_historical,T,Additional,Total,APFD,Run 2,rich.4,rich,0,B,329,117,B,B,-212/823,-413/1646
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.4,rich,0,A,31999038,112106700,A,A,40053831/3099407495,2140026211/6198814990
+F05_historical,M,Additional,QTF,APFD,Median,boltons.4,boltons,0,mixed,127,8,defer,unresolved,-1067/2000,787/2000
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.4,boltons,0,mixed,81041826,1655458,defer,unresolved,-9876125271/13313332024,13930868/1664166503
+F05_historical,T,Additional,Total,APFD,Median,boltons.4,boltons,0,mixed,127,174,defer,A,43/1000,24/125
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.4,boltons,0,A,1655458,5321722990,A,A,2536956067/3328333006,21584263523/26626664048
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.4,boltons,0,mixed,127,17,defer,unresolved,-263/500,199/500
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.4,boltons,0,mixed,36692405,1389871,defer,unresolved,-4462711841/6012376668,34111502/4509282501
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.4,boltons,0,mixed,127,174,defer,A,43/1000,24/125
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.4,boltons,0,A,1389871,2366995168,A,A,6779009563/9018565002,9616853051/12024753336
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.4,boltons,0,mixed,127,12,defer,unresolved,-517/1000,791/2000
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.4,boltons,0,mixed,45992733,1773263,defer,unresolved,-1350692972/1825238839,50442790/5475716517
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.4,boltons,0,mixed,127,174,defer,A,43/1000,24/125
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.4,boltons,0,A,1773263,2954727822,A,A,2813739721/3650477678,2990346205/3650477678
+F05_historical,M,Additional,QTF,APFD,Median,yarl.4,yarl,0,mixed,9,271,defer,unresolved,-2483/8787,12817/17574
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.4,yarl,0,mixed,750078,47292229,defer,unresolved,-12261145263/16850545318,1727136290/58976908613
+F05_historical,T,Additional,Total,APFD,Median,yarl.4,yarl,0,mixed,9,21,defer,unresolved,-5387/17574,1376/2929
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.4,yarl,0,A,47292229,16426031667,A,A,63295886355/67402181272,49955560475/50551635954
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.4,yarl,0,mixed,9,315,defer,unresolved,-2386/8787,14232/20503
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.4,yarl,0,mixed,352669,27727606,defer,unresolved,-6001595713/8394372462,814284547/29380303617
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.4,yarl,0,mixed,9,21,defer,unresolved,-5387/17574,1376/2929
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.4,yarl,0,A,27727606,8190884381,A,A,63295751081/67154979696,58057720285/58760607234
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.4,yarl,0,mixed,9,306,defer,unresolved,-2321/8787,12991/17574
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.4,yarl,0,mixed,1277871,27551779,defer,unresolved,-5941806597/8456172856,522687855/16912345712
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.4,yarl,0,mixed,9,21,defer,unresolved,-5387/17574,1376/2929
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.4,yarl,0,A,27551779,8235147286,A,A,31688865461/33824691424,16699016741/16912345712
+F05_reconstructed,M,Additional,QTF,APFD,Median,flask.5,flask,0,A,51,204,A,A,235/874,211/437
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,flask.5,flask,0,mixed,191853988,260200390,defer,unresolved,-40695862/306916273,202676567/2148413911
+F05_reconstructed,T,Additional,Total,APFD,Median,flask.5,flask,0,mixed,51,35,defer,unresolved,-16/437,385/874
+F05_reconstructed,O,QTF,Observed,APFDc,Median,flask.5,flask,0,A,260200390,2109294656,A,A,1758502593/4296827822,2298821825/4296827822
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,flask.5,flask,0,A,51,202,A,A,6/23,415/874
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,flask.5,flask,0,mixed,83650475,128418066,defer,unresolved,-273193409/2048243828,387411667/4096487656
+F05_reconstructed,T,Additional,Total,APFD,Run 1,flask.5,flask,0,mixed,51,35,defer,unresolved,-16/437,385/874
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,flask.5,flask,0,A,128418066,1018302069,A,A,1702161705/4096487656,2212153847/4096487656
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,flask.5,flask,0,A,51,214,A,A,11/38,433/874
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,flask.5,flask,0,mixed,106235157,147018194,defer,unresolved,-47134405/374763999,427039561/4497167988
+F05_reconstructed,T,Additional,Total,APFD,Run 2,flask.5,flask,0,mixed,51,35,defer,unresolved,-16/437,385/874
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,flask.5,flask,0,A,147018194,1090992587,A,A,94506361/236693052,795271873/1499055996
+F05_historical,M,Additional,QTF,APFD,Median,python-dotenv.5,python-dotenv,0,mixed,25,14,defer,unresolved,-22/85,1/170
+F05_historical,S,CA-Add,QTF,APFDc,Median,python-dotenv.5,python-dotenv,0,mixed,16837517,3280635,defer,unresolved,-476355547/9994671925,84254571/399786877
+F05_historical,T,Additional,Total,APFD,Median,python-dotenv.5,python-dotenv,0,mixed,25,74,defer,A,14/425,4/17
+F05_historical,O,QTF,Observed,APFDc,Median,python-dotenv.5,python-dotenv,0,mixed,3280635,1290198680,defer,A,67718753/1599147508,5485579735/6396590032
+F05_historical,M,Additional,QTF,APFD,Run 1,python-dotenv.5,python-dotenv,0,mixed,25,10,defer,unresolved,-212/765,13/1020
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.5,python-dotenv,0,mixed,6336452,1179650,defer,unresolved,-279535153/4864670945,892041983/2918802567
+F05_historical,T,Additional,Total,APFD,Run 1,python-dotenv.5,python-dotenv,0,mixed,25,74,defer,A,14/425,4/17
+F05_historical,O,QTF,Observed,APFDc,Run 1,python-dotenv.5,python-dotenv,0,mixed,1179650,675594924,defer,unresolved,-31676516/972934189,13111592403/15566947024
+F05_historical,M,Additional,QTF,APFD,Run 2,python-dotenv.5,python-dotenv,0,mixed,25,15,defer,unresolved,-227/765,2/153
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.5,python-dotenv,0,mixed,1917404,1650223,defer,unresolved,-5762355/157846184,745739233/2052000392
+F05_historical,T,Additional,Total,APFD,Run 2,python-dotenv.5,python-dotenv,0,mixed,25,74,defer,A,14/425,4/17
+F05_historical,O,QTF,Observed,APFDc,Run 2,python-dotenv.5,python-dotenv,0,mixed,1650223,614603756,defer,unresolved,-326721931/4104000784,3576993669/4104000784
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.5,soupsieve,0,mixed,104,298,defer,unresolved,-3/2416,215/604
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.5,soupsieve,0,B,15157085858,417478567,B,B,-297821171/554577960,-14739607291/39929613120
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.5,soupsieve,0,mixed,104,135,defer,unresolved,-195/604,31/604
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.5,soupsieve,0,A,417478567,25472842098,A,A,49356357353/79859226240,89725239463/119788839360
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.5,soupsieve,0,mixed,104,306,defer,A,3/151,441/1208
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.5,soupsieve,0,B,7503140496,207139378,B,B,-26160797419/49281287910,-3648000559/9856257582
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.5,soupsieve,0,mixed,104,135,defer,unresolved,-195/604,31/604
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.5,soupsieve,0,A,207139378,12635746375,A,A,8148670621/13141676776,3688130525/4928128791
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.5,soupsieve,0,mixed,104,299,defer,unresolved,-7/1812,429/1208
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.5,soupsieve,0,B,7664953020,216490790,B,B,-27276891881/50542744890,-338566465/918958998
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.5,soupsieve,0,mixed,104,135,defer,unresolved,-195/604,31/604
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.5,soupsieve,0,A,216490790,12837095723,A,A,24895715003/40434195912,45419867677/60651293868
+F05_historical,M,Additional,QTF,APFD,Median,rich.5,rich,0,A,492,663,A,A,171/821,191/821
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.5,rich,0,B,2541499793,341749011,B,B,-3503550637/6285863424,-1099875391/6285863424
+F05_historical,T,Additional,Total,APFD,Median,rich.5,rich,0,B,492,102,B,B,-390/821,-371/821
+F05_historical,O,QTF,Observed,APFDc,Median,rich.5,rich,0,mixed,341749011,200209909,defer,unresolved,-70769551/6285863424,5610883477/12571726848
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.5,rich,0,A,492,673,A,A,181/821,199/821
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.5,rich,0,B,1230206245,170478912,B,B,-3467997973/6247684814,-151389619/892526402
+F05_historical,T,Additional,Total,APFD,Run 1,rich.5,rich,0,B,492,102,B,B,-390/821,-371/821
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.5,rich,0,mixed,170478912,98122551,defer,unresolved,-10336623/892526402,1393302206/3123842407
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.5,rich,0,A,492,662,A,A,170/821,189/821
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.5,rich,0,B,1307990310,177940499,B,B,-3534509541/6324042034,-1130049811/6324042034
+F05_historical,T,Additional,Total,APFD,Run 2,rich.5,rich,0,B,492,102,B,B,-390/821,-371/821
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.5,rich,0,mixed,177940499,102087358,defer,unresolved,-75853141/6324042034,2819339261/6324042034
+F05_historical,M,Additional,QTF,APFD,Median,boltons.5,boltons,0,A,115,318,A,A,203/496,19/32
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.5,boltons,0,mixed,53129535,99458815,defer,unresolved,-18554012/2989816197,99927541/5979632394
+F05_historical,T,Additional,Total,APFD,Median,boltons.5,boltons,0,A,115,174,A,A,115/1488,13/62
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.5,boltons,0,A,99458815,4684586496,A,A,8768655613/11959264788,269713393/351743082
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.5,boltons,0,A,115,356,A,A,241/496,1217/1984
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.5,boltons,0,mixed,25413123,50223167,defer,unresolved,-33897289/2855711080,21636253/1427855540
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.5,boltons,0,A,115,174,A,A,115/1488,13/62
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.5,boltons,0,A,50223167,2221861934,A,A,4196988017/5711422160,2171638767/2855711080
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.5,boltons,0,A,115,233,A,A,59/248,1089/1984
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.5,boltons,0,mixed,5736638,38993086,defer,unresolved,-1821482/1561960657,30356494/1561960657
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.5,boltons,0,A,115,174,A,A,115/1488,13/62
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.5,boltons,0,A,38993086,2462724562,A,A,2298046553/3123921314,1211865738/1561960657
+F05_historical,M,Additional,QTF,APFD,Median,yarl.5,yarl,0,mixed,6,761,defer,unresolved,-178/3321,1459/1722
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.5,yarl,0,mixed,3750193,159524822,defer,unresolved,-214404732059/259936605900,422526671/12996830295
+F05_historical,T,Additional,Total,APFD,Median,yarl.5,yarl,0,mixed,6,7,defer,unresolved,-1702/4797,2141/6642
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.5,yarl,0,A,159524822,17050768997,A,A,147787732909/155961963540,2558814431/2599366059
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.5,yarl,0,mixed,6,810,defer,unresolved,-1/21,719/861
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.5,yarl,0,mixed,1551246,74762944,defer,unresolved,-56254905153/68893550176,645417923/17223387544
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.5,yarl,0,mixed,6,7,defer,unresolved,-1702/4797,2141/6642
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.5,yarl,0,A,74762944,8397964916,A,A,12063667313/12917540658,25432781573/25835081316
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.5,yarl,0,mixed,6,836,defer,unresolved,-47/5166,740/861
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.5,yarl,0,mixed,2892242,100342386,defer,unresolved,-50076988473/61021893016,245059107/8717413288
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.5,yarl,0,mixed,6,7,defer,unresolved,-1702/4797,2141/6642
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.5,yarl,0,A,100342386,8652804081,A,A,83721809993/87174132880,12863828519/13076119932
+F05_historical,M,Additional,QTF,APFD,Median,humanize.6,humanize,0,A,3,20,A,A,47/864,17/288
+F05_historical,S,CA-Add,QTF,APFDc,Median,humanize.6,humanize,0,mixed,1203408,3485742,defer,unresolved,-126636515/578174792,1141167/578174792
+F05_historical,T,Additional,Total,APFD,Median,humanize.6,humanize,0,A,3,171,A,A,143/288,2/3
+F05_historical,O,QTF,Observed,APFDc,Median,humanize.6,humanize,0,mixed,3485742,13451480,defer,unresolved,-65199/1156349584,11692009/1156349584
+F05_historical,M,Additional,QTF,APFD,Run 1,humanize.6,humanize,0,A,3,18,A,A,1/24,97/864
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,humanize.6,humanize,0,mixed,653100,1585304,defer,unresolved,-14261059/54297540,233051/135743850
+F05_historical,T,Additional,Total,APFD,Run 1,humanize.6,humanize,0,A,3,171,A,A,143/288,2/3
+F05_historical,O,QTF,Observed,APFDc,Run 1,humanize.6,humanize,0,mixed,1585304,6427227,defer,unresolved,-420281/407231550,4841923/542975400
+F05_historical,M,Additional,QTF,APFD,Run 2,humanize.6,humanize,0,mixed,3,16,defer,unresolved,0,35/432
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,humanize.6,humanize,0,mixed,685128,1443024,defer,unresolved,-2027971/9893132,94737/76671773
+F05_historical,T,Additional,Total,APFD,Run 2,humanize.6,humanize,0,A,3,171,A,A,143/288,2/3
+F05_historical,O,QTF,Observed,APFDc,Run 2,humanize.6,humanize,0,mixed,1443024,7024253,defer,unresolved,-927763/1226748368,11692037/1226748368
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.6,soupsieve,0,mixed,95,157,defer,unresolved,-145/1202,649/1803
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.6,soupsieve,0,mixed,203466617,136690444,defer,B,-5109662043/13216247648,-66776173/39648742944
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.6,soupsieve,0,mixed,95,135,defer,unresolved,-195/601,40/601
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.6,soupsieve,0,A,136690444,25915713899,A,A,25779023455/39648742944,92038318109/118946228832
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.6,soupsieve,0,mixed,95,181,defer,unresolved,-91/1202,228/601
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.6,soupsieve,0,mixed,102105059,87901253,defer,B,-3776422168/9825860975,-7101903/9825860975
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.6,soupsieve,0,mixed,95,135,defer,unresolved,-195/601,40/601
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.6,soupsieve,0,A,87901253,12768519480,A,A,12680618227/19651721950,7570149772/9825860975
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.6,soupsieve,0,mixed,95,142,defer,unresolved,-341/1803,632/1803
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.6,soupsieve,0,mixed,3546577,58541683,defer,unresolved,-11534631736/29995531491,141593317/9998510497
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.6,soupsieve,0,mixed,95,135,defer,unresolved,-195/601,40/601
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.6,soupsieve,0,A,58541683,13147194419,A,A,6544326368/9998510497,15524895133/19997020994
+F05_historical,M,Additional,QTF,APFD,Median,rich.6,rich,0,A,246,748,A,A,392/821,502/821
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.6,rich,0,B,869350803,546570984,B,B,-1030274315/15012569746,-322779819/15012569746
+F05_historical,T,Additional,Total,APFD,Median,rich.6,rich,0,B,246,53,B,B,-583/1642,-193/821
+F05_historical,O,QTF,Observed,APFDc,Median,rich.6,rich,0,A,546570984,2544304862,A,A,998866939/7506284873,6195788563/15012569746
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.6,rich,0,A,246,764,A,A,797/1642,518/821
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.6,rich,0,B,369957448,320717945,B,B,-453247213/7593524288,-49239503/7593524288
+F05_historical,T,Additional,Total,APFD,Run 1,rich.6,rich,0,B,246,53,B,B,-583/1642,-193/821
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.6,rich,0,A,320717945,1478751617,A,A,144754209/949190536,1650596655/3796762144
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.6,rich,0,A,246,740,A,A,391/821,494/821
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.6,rich,0,B,460866943,284384735,B,B,-510251765/7419045458,-88241104/3709522729
+F05_historical,T,Additional,Total,APFD,Run 2,rich.6,rich,0,B,246,53,B,B,-583/1642,-193/821
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.6,rich,0,A,284384735,1065553245,A,A,390584255/3709522729,1424889291/3709522729
+F05_historical,M,Additional,QTF,APFD,Median,yarl.6,yarl,0,mixed,16,170,defer,unresolved,-673/5940,2813/3960
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.6,yarl,0,mixed,7934222,35100779,defer,unresolved,-16110239297/91396570450,586691323/25591039726
+F05_historical,T,Additional,Total,APFD,Median,yarl.6,yarl,0,mixed,16,65,defer,unresolved,-14/165,1121/3960
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.6,yarl,0,A,35100779,18057050492,A,A,87908768861/91396570450,1060114689/1075253770
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.6,yarl,0,mixed,16,183,defer,unresolved,-323/2970,383/550
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.6,yarl,0,mixed,5911595,21211762,defer,unresolved,-3326991827/26301502014,209891721/8767167338
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.6,yarl,0,mixed,16,65,defer,unresolved,-14/165,1121/3960
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.6,yarl,0,A,21211762,8710299703,A,A,16929741655/17534334676,8689087941/8767167338
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.6,yarl,0,mixed,16,206,defer,unresolved,-41/540,1421/1980
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.6,yarl,0,mixed,3729371,18884649,defer,unresolved,-797002507/4756073376,125223061/5548752272
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.6,yarl,0,mixed,16,65,defer,unresolved,-14/165,1121/3960
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.6,yarl,0,A,18884649,9346750789,A,A,4550330629/4756073376,2331966535/2378036688
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.7,soupsieve,0,mixed,15,31,defer,unresolved,-298/1797,971/2396
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.7,soupsieve,0,mixed,5424471,12572189,defer,unresolved,-3629266035/40480125274,113889716/20240062637
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.7,soupsieve,0,mixed,15,174,defer,unresolved,-14/599,1543/2396
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.7,soupsieve,0,A,12572189,25708146833,A,A,12804678471/20240062637,77981920384/101200313185
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.7,soupsieve,0,mixed,15,24,defer,unresolved,-94/599,477/1198
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.7,soupsieve,0,mixed,1204514,3882255,defer,unresolved,-3681429371/40402188672,68881555/13467396224
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.7,soupsieve,0,mixed,15,174,defer,unresolved,-14/599,1543/2396
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.7,soupsieve,0,A,3882255,12839646845,A,A,533181847/841712264,649164277/841712264
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.7,soupsieve,0,mixed,15,11,defer,unresolved,-98/599,971/2396
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.7,soupsieve,0,mixed,2606895,1821933,defer,unresolved,-3550689239/40558061876,130430327/20279030938
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.7,soupsieve,0,mixed,15,174,defer,unresolved,-14/599,1543/2396
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.7,soupsieve,0,A,1821933,12868499988,A,A,25636630693/40558061876,78024107227/101395154690
+F05_historical,M,Additional,QTF,APFD,Median,rich.7,rich,0,A,246,767,A,A,261/821,521/821
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.7,rich,0,B,805084774,678093612,B,B,-2039737704/7289185319,-63495581/7289185319
+F05_historical,T,Additional,Total,APFD,Median,rich.7,rich,0,B,246,53,B,B,-193/821,-193/1642
+F05_historical,O,QTF,Observed,APFDc,Median,rich.7,rich,0,mixed,678093612,1179734059,defer,A,501640447/14578370638,1412584737/7289185319
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.7,rich,0,A,246,768,A,A,523/1642,522/821
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.7,rich,0,B,366509966,310256946,B,B,-2038129669/7218404902,-28126510/3609202451
+F05_historical,T,Additional,Total,APFD,Run 1,rich.7,rich,0,B,246,53,B,B,-193/821,-193/1642
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.7,rich,0,mixed,310256946,603658992,defer,A,146701023/3609202451,739650787/3609202451
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.7,rich,0,A,246,767,A,A,261/821,521/821
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.7,rich,0,B,440573364,369402558,B,B,-2041562071/7359965736,-11861801/1226660956
+F05_historical,T,Additional,Total,APFD,Run 2,rich.7,rich,0,B,246,53,B,B,-193/821,-193/1642
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.7,rich,0,mixed,369402558,576075067,defer,A,206672509/7359965736,672542477/3679982868
+F05_historical,M,Additional,QTF,APFD,Median,yarl.7,yarl,0,mixed,125,416,defer,unresolved,-361/3448,3423/6896
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.7,yarl,0,mixed,12571490,74509641,defer,unresolved,-138512693549/172011907480,32201097/8600595374
+F05_historical,T,Additional,Total,APFD,Median,yarl.7,yarl,0,mixed,125,592,defer,unresolved,-631/13792,467/1724
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.7,yarl,0,A,74509641,8353081530,A,A,8032833789/17201190748,193489149241/206414288976
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.7,yarl,0,mixed,125,534,defer,unresolved,-136/2155,620/1293
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.7,yarl,0,mixed,45739113,47940885,defer,unresolved,-104962133/130104107,32536837/8326662848
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.7,yarl,0,mixed,125,592,defer,unresolved,-631/13792,467/1724
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.7,yarl,0,A,47940885,4233250192,A,A,12350329465/24979988544,94132327171/99919954176
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.7,yarl,0,mixed,125,435,defer,unresolved,-901/8620,1124/2155
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.7,yarl,0,mixed,7774251,38740832,defer,unresolved,-64299768317/79870751100,91941653/17749055800
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.7,yarl,0,mixed,125,592,defer,unresolved,-631/13792,467/1724
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.7,yarl,0,A,38740832,4119831338,A,A,3914241847/8874527900,9936243487/10649433480
+F05_reconstructed,M,Additional,QTF,APFD,Median,humanize.8,humanize,0,A,12,412,A,A,386/685,1033/1370
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,humanize.8,humanize,0,mixed,2653328,82744408,defer,A,2942867/3145998248,1385183931/3145998248
+F05_reconstructed,T,Additional,Total,APFD,Median,humanize.8,humanize,0,A,12,361,A,A,349/685,290/411
+F05_reconstructed,O,QTF,Observed,APFDc,Median,humanize.8,humanize,0,B,82744408,15359718,B,B,-421101227/3145998248,-33692345/1572999124
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,humanize.8,humanize,0,A,12,367,A,A,71/137,987/1370
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,humanize.8,humanize,0,mixed,1346686,38686014,defer,unresolved,-8294023/1977337264,60817893/141238376
+F05_reconstructed,T,Additional,Total,APFD,Run 1,humanize.8,humanize,0,A,12,361,A,A,349/685,290/411
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,humanize.8,humanize,0,B,38686014,7935059,B,B,-401616325/3954674528,-30750955/1977337264
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,humanize.8,humanize,0,A,12,419,A,A,78/137,483/685
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,humanize.8,humanize,0,mixed,1363510,40769954,defer,A,2966907/292165246,39217590/146082623
+F05_reconstructed,T,Additional,Total,APFD,Run 2,humanize.8,humanize,0,A,12,361,A,A,349/685,290/411
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,humanize.8,humanize,0,mixed,40769954,7424659,defer,B,-36769831/1168660984,-874827/2337321968
+F05_reconstructed,M,Additional,QTF,APFD,Median,python-dotenv.8,python-dotenv,0,mixed,46,40,defer,unresolved,-281/858,261/1144
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,python-dotenv.8,python-dotenv,0,mixed,69257967,9930125,defer,unresolved,-305194801/7458581931,2623110517/4972387954
+F05_reconstructed,T,Additional,Total,APFD,Median,python-dotenv.8,python-dotenv,0,mixed,46,53,defer,unresolved,-307/1144,86/429
+F05_reconstructed,O,QTF,Observed,APFDc,Median,python-dotenv.8,python-dotenv,0,mixed,9930125,2067448447,defer,unresolved,-1567978877/9944775908,27861547346/32320521701
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,python-dotenv.8,python-dotenv,0,mixed,46,53,defer,unresolved,-257/858,291/1144
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.8,python-dotenv,0,mixed,47551545,6665861,defer,unresolved,-162425501/3768586434,295142939/837463652
+F05_reconstructed,T,Additional,Total,APFD,Run 1,python-dotenv.8,python-dotenv,0,mixed,46,53,defer,unresolved,-307/1144,86/429
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,python-dotenv.8,python-dotenv,0,mixed,6665861,1093752092,defer,A,480575323/12561954780,182200256/209365913
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,python-dotenv.8,python-dotenv,0,mixed,46,37,defer,unresolved,-289/858,241/1144
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.8,python-dotenv,0,mixed,33061722,4490934,defer,unresolved,-143440417/3689995497,2610332443/4919993996
+F05_reconstructed,T,Additional,Total,APFD,Run 2,python-dotenv.8,python-dotenv,0,mixed,46,53,defer,unresolved,-307/1144,86/429
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,python-dotenv.8,python-dotenv,0,mixed,4490934,973696355,defer,unresolved,-893831731/4919993996,13633853865/15989980487
+F05_historical,M,Additional,QTF,APFD,Median,boltons.8,boltons,0,A,4,357,A,A,239/702,353/468
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.8,boltons,0,mixed,2966998,109692340,defer,unresolved,-2736486857/5804854768,53362671/2902427384
+F05_historical,T,Additional,Total,APFD,Median,boltons.8,boltons,0,mixed,4,37,defer,unresolved,-265/702,11/156
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.8,boltons,0,A,109692340,3351621705,A,A,3230744033/5804854768,7761142747/11609709536
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.8,boltons,0,A,4,355,A,A,497/1404,3/4
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.8,boltons,0,mixed,1225613,51059495,defer,unresolved,-1317486055/2791038682,54969933/2791038682
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.8,boltons,0,mixed,4,37,defer,unresolved,-265/702,11/156
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.8,boltons,0,A,51059495,1665232317,A,A,802718806/1395519341,943348873/1395519341
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.8,boltons,0,A,4,358,A,A,112/351,59/78
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.8,boltons,0,mixed,1816141,59605665,defer,unresolved,-701629493/1506908043,1256294/65517741
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.8,boltons,0,mixed,4,37,defer,unresolved,-265/702,11/156
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.8,boltons,0,A,59605665,1686389388,A,A,812914274/1506908043,3985787447/6027632172
+F05_historical,M,Additional,QTF,APFD,Median,yarl.8,yarl,0,mixed,99,737,defer,A,205/2288,266/429
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.8,yarl,0,mixed,74929512,146335358,defer,unresolved,-54686300479/69341288336,98052315/17335322084
+F05_historical,T,Additional,Total,APFD,Median,yarl.8,yarl,0,mixed,99,349,defer,unresolved,-11/195,133/572
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.8,yarl,0,A,146335358,8536250277,A,A,16512440555/34670644168,31078635045/34670644168
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.8,yarl,0,mixed,99,686,defer,A,97/1430,1019/1716
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.8,yarl,0,mixed,1334211,70276545,defer,unresolved,-14044669845/17844583948,71971983/8922291974
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.8,yarl,0,mixed,99,349,defer,unresolved,-11/195,133/572
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.8,yarl,0,A,70276545,4240521858,A,A,4129499021/8922291974,47853191371/53533751844
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.8,yarl,0,mixed,99,888,defer,A,1015/6864,2281/3432
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.8,yarl,0,mixed,37375548,89420120,defer,unresolved,-26581894361/33652120440,73437019/8413030110
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.8,yarl,0,mixed,99,349,defer,unresolved,-11/195,133/572
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.8,yarl,0,A,89420120,4295728419,A,A,4140076669/8413030110,3778523654/4206515055
+F05_reconstructed,M,Additional,QTF,APFD,Median,humanize.9,humanize,0,mixed,10,63,defer,unresolved,-400/959,149/548
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,humanize.9,humanize,0,mixed,1938090,12831849,defer,unresolved,-7581132713/11739100110,29430481/3521730033
+F05_reconstructed,T,Additional,Total,APFD,Median,humanize.9,humanize,0,mixed,10,198,defer,unresolved,-191/3836,505/1096
+F05_reconstructed,O,QTF,Observed,APFDc,Median,humanize.9,humanize,0,mixed,12831849,47996279,defer,A,8487304/5869550055,9576435785/18782560176
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,humanize.9,humanize,0,mixed,10,76,defer,unresolved,-1629/4384,22/137
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,humanize.9,humanize,0,mixed,420330,6793165,defer,unresolved,-3213594953/5226160560,7105291/696821408
+F05_reconstructed,T,Additional,Total,APFD,Run 1,humanize.9,humanize,0,mixed,10,198,defer,unresolved,-191/3836,505/1096
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,humanize.9,humanize,0,mixed,6793165,19860051,defer,unresolved,-7841243/3135696336,166627395/348410704
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,humanize.9,humanize,0,mixed,10,85,defer,unresolved,-139/274,387/1096
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,humanize.9,humanize,0,mixed,1901645,9489816,defer,unresolved,-7379707/10351692,8738014/651293955
+F05_reconstructed,T,Additional,Total,APFD,Run 2,humanize.9,humanize,0,mixed,10,198,defer,unresolved,-191/3836,505/1096
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,humanize.9,humanize,0,mixed,9489816,28136228,defer,A,1198121/651293955,549087467/1042070328
+F05_reconstructed,M,Additional,QTF,APFD,Median,python-dotenv.9,python-dotenv,0,mixed,4,137,defer,A,28/71,183/284
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,python-dotenv.9,python-dotenv,0,mixed,16815469,80229717,defer,A,31707124/2482398661,274695980/7447195983
+F05_reconstructed,T,Additional,Total,APFD,Median,python-dotenv.9,python-dotenv,0,A,4,74,A,A,63/284,85/284
+F05_reconstructed,O,QTF,Observed,APFDc,Median,python-dotenv.9,python-dotenv,0,A,80229717,4455500577,A,A,2112313141/2482398661,2187635430/2482398661
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,python-dotenv.9,python-dotenv,0,mixed,4,99,defer,A,23/71,83/142
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,python-dotenv.9,python-dotenv,0,mixed,8029448,16875664,defer,A,2211554/607894943,34919395/1215789886
+F05_reconstructed,T,Additional,Total,APFD,Run 1,python-dotenv.9,python-dotenv,0,A,4,74,A,A,63/284,85/284
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,python-dotenv.9,python-dotenv,0,A,16875664,2196154155,A,A,525806289/607894943,2179278491/2431579772
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,python-dotenv.9,python-dotenv,0,A,4,192,A,A,137/284,421/568
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,python-dotenv.9,python-dotenv,0,A,8434029,102989815,A,A,72465179/2533217550,131652481/2533217550
+F05_reconstructed,T,Additional,Total,APFD,Run 2,python-dotenv.9,python-dotenv,0,A,4,74,A,A,63/284,85/284
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,python-dotenv.9,python-dotenv,0,A,102989815,2259346422,A,A,422669743/506643510,2156356607/2533217550
+F05_historical,M,Additional,QTF,APFD,Median,soupsieve.9,soupsieve,0,mixed,99,99,defer,unresolved,-107/523,643/1569
+F05_historical,S,CA-Add,QTF,APFDc,Median,soupsieve.9,soupsieve,0,mixed,1030175325,64153412,defer,unresolved,-33369588653/68301288240,1443798729/11383548040
+F05_historical,T,Additional,Total,APFD,Median,soupsieve.9,soupsieve,0,mixed,99,108,defer,unresolved,-29/1046,223/2092
+F05_historical,O,QTF,Observed,APFDc,Median,soupsieve.9,soupsieve,0,A,64153412,24553917395,A,A,70661397517/102451932360,57095837059/68301288240
+F05_historical,M,Additional,QTF,APFD,Run 1,soupsieve.9,soupsieve,0,mixed,99,98,defer,unresolved,-101/523,214/523
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,soupsieve.9,soupsieve,0,mixed,36694121,32220763,defer,unresolved,-4112628607/8649256481,1168267384/8649256481
+F05_historical,T,Additional,Total,APFD,Run 1,soupsieve.9,soupsieve,0,mixed,99,108,defer,unresolved,-29/1046,223/2092
+F05_historical,O,QTF,Observed,APFDc,Run 1,soupsieve.9,soupsieve,0,A,32220763,12401810779,A,A,17831642245/25947769443,7231502043/8649256481
+F05_historical,M,Additional,QTF,APFD,Run 2,soupsieve.9,soupsieve,0,mixed,99,90,defer,unresolved,-225/1046,635/1569
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,soupsieve.9,soupsieve,0,mixed,66505306,26014178,defer,unresolved,-3996615884/8426065579,3892886846/25278196737
+F05_historical,T,Additional,Total,APFD,Run 2,soupsieve.9,soupsieve,0,mixed,99,108,defer,unresolved,-29/1046,223/2092
+F05_historical,O,QTF,Observed,APFDc,Run 2,soupsieve.9,soupsieve,0,A,26014178,12152106616,A,A,5631350581/8426065579,14087873679/16852131158
+F05_historical,M,Additional,QTF,APFD,Median,rich.9,rich,0,A,13,591,A,A,362/777,193/259
+F05_historical,S,CA-Add,QTF,APFDc,Median,rich.9,rich,0,mixed,60464662,229811102,defer,unresolved,-1468803691/12182813538,13546139/870200967
+F05_historical,T,Additional,Total,APFD,Median,rich.9,rich,0,A,13,78,A,A,109/1554,118/777
+F05_historical,O,QTF,Observed,APFDc,Median,rich.9,rich,0,mixed,229811102,146343213,defer,unresolved,-221917412/18274220307,9709610059/24365627076
+F05_historical,M,Additional,QTF,APFD,Run 1,rich.9,rich,0,A,13,606,A,A,376/777,85/111
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,rich.9,rich,0,mixed,32138929,120200737,defer,unresolved,-2896640143/6097243586,13729675/871034798
+F05_historical,T,Additional,Total,APFD,Run 1,rich.9,rich,0,A,13,78,A,A,109/1554,118/777
+F05_historical,O,QTF,Observed,APFDc,Run 1,rich.9,rich,0,mixed,120200737,70422091,defer,unresolved,-41432012/3048621793,2416654305/6097243586
+F05_historical,M,Additional,QTF,APFD,Run 2,rich.9,rich,0,A,13,580,A,A,709/1554,571/777
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,rich.9,rich,0,mixed,29201141,111521475,defer,unresolved,-736674541/6085569952,1067875/69154204
+F05_historical,T,Additional,Total,APFD,Run 2,rich.9,rich,0,A,13,78,A,A,109/1554,118/777
+F05_historical,O,QTF,Observed,APFDc,Run 2,rich.9,rich,0,mixed,111521475,75921122,defer,unresolved,-8537621/760696244,4869998039/12171139904
+F05_historical,M,Additional,QTF,APFD,Median,boltons.9,boltons,0,A,20,226,A,A,179/445,117/178
+F05_historical,S,CA-Add,QTF,APFDc,Median,boltons.9,boltons,0,A,21721476,56632300,A,A,8727706/1421122995,5035709/315805110
+F05_historical,T,Additional,Total,APFD,Median,boltons.9,boltons,0,A,20,191,A,A,143/445,219/445
+F05_historical,O,QTF,Observed,APFDc,Median,boltons.9,boltons,0,mixed,56632300,51395282,defer,unresolved,-54882023/3789661320,5507243873/11368983960
+F05_historical,M,Additional,QTF,APFD,Run 1,boltons.9,boltons,0,A,20,288,A,A,207/445,323/445
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,boltons.9,boltons,0,A,12521713,40123381,A,A,13800834/1403977091,25092446/1403977091
+F05_historical,T,Additional,Total,APFD,Run 1,boltons.9,boltons,0,A,20,191,A,A,143/445,219/445
+F05_historical,O,QTF,Observed,APFDc,Run 1,boltons.9,boltons,0,mixed,40123381,25135589,defer,unresolved,-88196095/5615908364,2709142537/5615908364
+F05_historical,M,Additional,QTF,APFD,Run 2,boltons.9,boltons,0,A,20,120,A,A,20/89,241/445
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,boltons.9,boltons,0,A,7584071,12557453,A,A,2486691/1438268899,23588542/1438268899
+F05_historical,T,Additional,Total,APFD,Run 2,boltons.9,boltons,0,A,20,191,A,A,143/445,219/445
+F05_historical,O,QTF,Observed,APFDc,Run 2,boltons.9,boltons,0,mixed,12557453,26259693,defer,unresolved,-42561863/2876537798,699123781/1438268899
+F05_historical,M,Additional,QTF,APFD,Median,yarl.9,yarl,0,A,3,563,A,A,496/1177,3441/4708
+F05_historical,S,CA-Add,QTF,APFDc,Median,yarl.9,yarl,0,A,10386963,120440649,A,A,6146491/381197630,41188277/1334191705
+F05_historical,T,Additional,Total,APFD,Median,yarl.9,yarl,0,mixed,3,5,defer,unresolved,-138/1177,2708/5885
+F05_historical,O,QTF,Observed,APFDc,Median,yarl.9,yarl,0,A,120440649,5121257551,A,A,14677019237/16010300460,20289128991/21347067280
+F05_historical,M,Additional,QTF,APFD,Run 1,yarl.9,yarl,0,A,3,626,A,A,559/1177,3517/4708
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,yarl.9,yarl,0,A,3529091,73876081,A,A,83656901/4111287450,192246843/5481716600
+F05_historical,T,Additional,Total,APFD,Run 1,yarl.9,yarl,0,mixed,3,5,defer,unresolved,-138/1177,2708/5885
+F05_historical,O,QTF,Observed,APFDc,Run 1,yarl.9,yarl,0,A,73876081,2612851667,A,A,2481303273/2740858300,5170597681/5481716600
+F05_historical,M,Additional,QTF,APFD,Run 2,yarl.9,yarl,0,A,3,641,A,A,1711/3531,859/1177
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,yarl.9,yarl,0,A,700833,62392808,A,A,1044313/57686856,2842819/96144760
+F05_historical,T,Additional,Total,APFD,Run 2,yarl.9,yarl,0,mixed,3,5,defer,unresolved,-138/1177,2708/5885
+F05_historical,O,QTF,Observed,APFDc,Run 2,yarl.9,yarl,0,A,62392808,2508405884,A,A,7222784113/7787725560,9891080773/10383634080
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Median,click.0,click,0,mixed,105569759,14797498,defer,unresolved,-880346009/7115363511,19473368613/37948605392
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 1,click.0,click,0,mixed,33897873,11220742,defer,unresolved,-3333830477/20647136250,16384484719/34411893750
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 2,click.0,click,0,mixed,25383542,3576756,defer,unresolved,-262206223/2604772598,1511565265/2604772598
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Median,click.1,click,0,mixed,1079765338,2144026023,defer,A,151451693/6624667324,14149086845/29811002958
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 1,click.1,click,0,mixed,806211531,1525546455,defer,A,6287911/1750598214,262590771/583532738
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 2,click.1,click,0,mixed,433083191,618479568,defer,A,32027923/1173843252,4199340089/8803824390
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Median,click.2,click,0,A,197153552,3204978318,A,A,4494534125/27072080892,22291970867/36096107856
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 1,click.2,click,0,mixed,86511286,1627052727,defer,A,1531174145/10747754388,575962585/895646199
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 2,click.2,click,0,A,53845740,1577925591,A,A,1396656707/5475224655,9334016561/14600599080
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,click.6,click,0,mixed,102220848,119690767,defer,unresolved,-202160755/3378402704,3928010883/6756805408
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,click.6,click,0,mixed,51826797,63813186,defer,unresolved,-40555523/1634015312,1919536175/3268030624
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,click.6,click,0,mixed,52167354,55877581,defer,unresolved,-181613317/1744387392,1956359467/3488774784
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,click.7,click,0,mixed,158544459,241936473,defer,unresolved,-62095632/698098837,137822327/698098837
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,click.7,click,0,mixed,72492687,115507158,defer,unresolved,-1793181/20441804,38761155/235080746
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,click.7,click,0,mixed,111301671,126429315,defer,unresolved,-20659077/172738859,93332141/690955436
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,click.9,click,0,mixed,2844789,317225921,defer,A,114920915/1105231802,1173302882/1657847703
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,click.9,click,0,mixed,2551541,150533141,defer,A,38077067/554499878,585267680/831749817
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,click.9,click,0,mixed,1635808,166692780,defer,A,75889285/550731924,293183341/413048943
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,jinja.0,jinja,0,mixed,915928265,645840430,defer,unresolved,-2230050599/10285487106,567347999/3428495702
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,jinja.0,jinja,0,mixed,472630328,315831915,defer,unresolved,-1240745071/5317407348,839859397/5317407348
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,jinja.0,jinja,0,mixed,455290426,330008515,defer,unresolved,-973419769/4968079758,403523846/2484039879
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,jinja.1,jinja,0,mixed,87615729,219462089,defer,A,65923180/2129222341,1392739691/4258444682
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,jinja.1,jinja,0,mixed,14365315,105648439,defer,A,22820781/526275785,1437099691/4210206280
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,jinja.1,jinja,0,mixed,85921203,113813650,defer,A,2535677/195758322,432277815/1435561028
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,jinja.2,jinja,0,mixed,725464255,113574034,defer,unresolved,-611890221/3391899052,3705342991/10175697156
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,jinja.2,jinja,0,mixed,476169192,60100396,defer,unresolved,-104017199/439146971,1720621205/5269763652
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,jinja.2,jinja,0,mixed,272812735,53473638,defer,unresolved,-219339097/1635311168,986426287/2452966752
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.0,sqlparse,0,mixed,124952770,385536947,defer,unresolved,-463149865/11536685008,2607737943/5768342504
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.0,sqlparse,0,mixed,69825090,188887310,defer,unresolved,-119474241/3048614618,691769178/1524307309
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.0,sqlparse,0,mixed,65564744,196649637,defer,unresolved,-234638447/5439455772,3628291945/8159183658
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.1,sqlparse,0,mixed,148363344,653304795,defer,A,276078355/4536815638,3167069069/9073631276
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.1,sqlparse,0,mixed,75601474,334202272,defer,A,69589431/1156443814,187790578/578221907
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.1,sqlparse,0,A,64209206,319102523,A,A,72537674/1111964005,1509646169/4447856020
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.2,sqlparse,0,A,445425154,823151318,A,A,188863082/2140725217,617554118/2140725217
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.2,sqlparse,0,A,251238989,436862751,A,A,92811881/1083539159,602040077/2167078318
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.2,sqlparse,0,A,203789579,386288567,A,A,45624747/528593029,631056399/2114372116
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.3,sqlparse,0,A,439125231,460686685,A,A,10780727/2377792599,590831351/2377792599
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.3,sqlparse,0,mixed,196541727,191430831,defer,unresolved,-319431/142844636,286816389/1142757088
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.3,sqlparse,0,A,256649620,269255854,A,A,331743/65001869,596388969/2470071022
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.4,sqlparse,0,A,178665269,3391456272,A,A,1566743413/3235599675,3212791003/6471199350
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.4,sqlparse,0,A,117765810,1594636574,A,A,716548587/1541669252,369217691/770834626
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.4,sqlparse,0,A,79884323,1796819698,A,A,1684847493/3387860846,1716935375/3387860846
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.5,sqlparse,0,mixed,18417159,365713041,defer,A,81243619/617588698,2950992583/4940709584
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.5,sqlparse,0,mixed,7930593,179749963,defer,A,58091829/618514010,934284308/1546285025
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.5,sqlparse,0,A,5816409,185963078,A,A,78036023/411108924,162730855/274072616
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.6,sqlparse,0,A,265331915,445584035,A,A,90126060/549790613,214905775/1099581226
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.6,sqlparse,0,A,153162850,238240234,A,A,42538692/302234539,137647935/604469078
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.6,sqlparse,0,A,121990095,207343801,A,A,83976831/495112148,42676853/247556074
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,sqlparse.9,sqlparse,0,A,42845267,562950604,A,A,990120457/2190266656,770723933/1095133328
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,sqlparse.9,sqlparse,0,A,17989694,258295022,A,A,74760547/168404528,22236781/31575849
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,sqlparse.9,sqlparse,0,A,21127413,304655582,A,A,548860885/1179839488,51050213/73739968
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,marshmallow.1,marshmallow,0,A,291226902,659795713,A,A,324856325/4279359108,4441406613/11411624288
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,marshmallow.1,marshmallow,0,A,69518801,369930714,A,A,99968692/686431291,2592569429/5491450328
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,marshmallow.1,marshmallow,0,mixed,115527730,289864999,defer,unresolved,-191062661/2960086980,1453743143/4440130470
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,marshmallow.2,marshmallow,0,mixed,211342992,270000072,defer,unresolved,-44844323/1400315444,195281793/700157722
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,marshmallow.2,marshmallow,0,mixed,86300603,81783472,defer,unresolved,-31261751/995318456,13034333/45241748
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,marshmallow.2,marshmallow,0,mixed,126219259,188216600,defer,unresolved,-68261115/1805312432,252768359/902656216
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,marshmallow.3,marshmallow,0,A,212051010,742211803,A,A,382384393/1003787758,530160793/1003787758
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,marshmallow.3,marshmallow,0,mixed,42964961,314355177,defer,A,84203971/212411083,135695108/212411083
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,marshmallow.3,marshmallow,0,A,146042753,427856626,A,A,103748001/289482796,281813873/578965592
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,marshmallow.4,marshmallow,0,mixed,492799674,162478082,defer,B,-82580398/293307993,-108723877/1173231972
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,marshmallow.4,marshmallow,0,mixed,61240203,80671397,defer,A,9715597/276531103,87687872/276531103
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,marshmallow.4,marshmallow,0,B,256646129,81806685,B,B,-4601038/16320257,-102355347/620169766
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,marshmallow.5,marshmallow,0,mixed,192935235,88244639,defer,B,-52345298/460277621,-23106109/920555242
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,marshmallow.5,marshmallow,0,mixed,115537082,44548542,defer,B,-7098854/46734669,-3775961/77891115
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,marshmallow.5,marshmallow,0,mixed,66792777,43696097,defer,B,-6621327/56651069,-3847967/226604276
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,marshmallow.6,marshmallow,0,mixed,716807,223587832,defer,A,110819945/860949338,970061943/1721898676
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,marshmallow.6,marshmallow,0,mixed,4701157,103894942,defer,A,66224603/810863120,899741909/1621726240
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,marshmallow.6,marshmallow,0,mixed,994442,119692890,defer,A,136477325/911035556,270564905/455517778
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,python-semver.0,python-semver,0,mixed,25601405,23028373,defer,unresolved,-19894543/266069266,385551581/665173165
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,python-semver.0,python-semver,0,mixed,15142003,12315002,defer,unresolved,-1723189/34469692,63170599/103409076
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,python-semver.0,python-semver,0,mixed,11761159,10713371,defer,unresolved,-2873699/27738913,227208155/443822608
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,python-semver.1,python-semver,0,mixed,57337598,23375226,defer,unresolved,-71108191/231680630,171649156/579201575
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,python-semver.1,python-semver,0,mixed,23645001,11338279,defer,unresolved,-30299045/111593232,9571829/34872885
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,python-semver.1,python-semver,0,mixed,36100191,12036947,defer,unresolved,-41012513/120087398,102100969/300218495
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,python-semver.2,python-semver,0,mixed,11530985,4473054,defer,unresolved,-62605393/241043366,194762417/482086732
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,python-semver.2,python-semver,0,mixed,4232563,1946869,defer,unresolved,-33148789/153353877,20565392/51117959
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,python-semver.2,python-semver,0,mixed,14063538,2526185,defer,unresolved,-123071315/416422344,97130769/277614896
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,python-semver.3,python-semver,0,mixed,2435739,21853268,defer,unresolved,-2530595/14159434,57073505/84956604
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,python-semver.3,python-semver,0,mixed,1933624,12231332,defer,unresolved,-10196551/59271695,201075844/296358475
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,python-semver.3,python-semver,0,mixed,812132,9621936,defer,unresolved,-32779327/187696240,124296139/187696240
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,python-semver.4,python-semver,0,mixed,24245160,22554188,defer,unresolved,-4234949/18119705,96283387/217436460
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,python-semver.4,python-semver,0,mixed,18293285,11333533,defer,unresolved,-19031273/72771960,5318471/12128660
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,python-semver.4,python-semver,0,mixed,12304713,11220655,defer,unresolved,-32083361/144371360,14891227/36092840
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,python-semver.5,python-semver,0,mixed,5890892,14373103,defer,unresolved,-199244579/739356512,390571297/739356512
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,python-semver.5,python-semver,0,mixed,2255999,6664981,defer,unresolved,-45845099/168898968,47830229/84449484
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,python-semver.5,python-semver,0,mixed,4783031,7708122,defer,unresolved,-26266129/100389644,177076617/401558576
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,python-semver.6,python-semver,0,mixed,2729661,14076362,defer,unresolved,-133944935/791522936,599962113/989403670
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,python-semver.6,python-semver,0,mixed,3843460,6242343,defer,unresolved,-73893683/373924648,57727581/93481162
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,python-semver.6,python-semver,0,mixed,2314937,7834019,defer,unresolved,-14426156/78299679,163964863/260998930
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,python-semver.9,python-semver,0,mixed,92156872,17785647,defer,unresolved,-49669576/106976115,32632853/1069761150
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,python-semver.9,python-semver,0,mixed,35809541,8023737,defer,unresolved,-11355559/27383748,1254284/25101769
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,python-semver.9,python-semver,0,mixed,27585626,9761910,defer,unresolved,-23835286/56772577,18298489/113545154
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Median,pyflakes.0,pyflakes,0,A,64232056,2201343387,A,A,2137111331/4728161442,1693703265/3152107628
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.0,pyflakes,0,A,35718737,1031855899,A,A,498068581/1141776529,1784264329/3425329587
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.0,pyflakes,0,A,46060205,1169487488,A,A,1123427283/2444608384,2585206961/4889216768
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Median,pyflakes.1,pyflakes,0,A,562233786,857006254,A,A,73693117/1292037776,1279789305/5168151104
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.1,pyflakes,0,A,264094936,360005802,A,A,47955433/1281605189,309552953/1281605189
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.1,pyflakes,0,A,341177584,497000452,A,A,77911434/1302470363,644108991/2604940726
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Median,pyflakes.3,pyflakes,0,mixed,611106415,143208890,defer,unresolved,-467897525/4422654398,1567282485/4422654398
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.3,pyflakes,0,mixed,329429949,76622345,defer,unresolved,-291253/2721449,203647728/590554433
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.3,pyflakes,0,mixed,188879489,66586545,defer,unresolved,-61146472/1030218333,249597451/686812222
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Median,pyflakes.4,pyflakes,0,mixed,205592443,542922124,defer,A,112443227/1437615612,319271507/718807806
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.4,pyflakes,0,mixed,52580591,270349721,defer,A,108884565/1123180061,531091698/1123180061
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.4,pyflakes,0,mixed,163178660,272572403,defer,A,109393743/2066486714,431846645/1033243357
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,pyflakes.6,pyflakes,0,A,914128227,3557880851,A,A,1321876312/2410501035,991832999/1607000690
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.6,pyflakes,0,A,513492159,1768639391,A,A,627573616/1220314307,1534470281/2440628614
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.6,pyflakes,0,A,326357312,1789241460,A,A,365721037/595093364,1493920455/2380373456
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,pyflakes.7,pyflakes,0,mixed,418138767,188557651,defer,unresolved,-114790558/2216123427,490092685/1477415618
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.7,pyflakes,0,mixed,274271915,95531275,defer,unresolved,-44685160/544497319,162634224/544497319
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.7,pyflakes,0,mixed,181499624,93026376,defer,unresolved,-44236624/1127128789,394477607/1127128789
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,pyflakes.8,pyflakes,0,mixed,172055206,433422289,defer,A,261367083/4707331316,529537000/1176832829
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.8,pyflakes,0,mixed,80248265,234441929,defer,A,12849472/209569395,91622639/179630910
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.8,pyflakes,0,mixed,104383339,198980360,defer,A,94597021/2192498576,3073941647/6577495728
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,pyflakes.9,pyflakes,0,mixed,956109462,541168284,defer,unresolved,-207470589/2240740309,691038789/4481480618
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,pyflakes.9,pyflakes,0,A,149760760,273998260,A,A,10353125/177033537,230686133/1062201222
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,pyflakes.9,pyflakes,0,mixed,568620663,267170024,defer,unresolved,-301450639/2357078174,167660730/1178539087
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,pycodestyle.4,pycodestyle,0,B,4061765420,49671014,B,B,-668682401/1390541293,-1606878886/4171623879
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,pycodestyle.4,pycodestyle,0,B,2029994927,22968035,B,B,-1003513446/1968245993,-755013874/1968245993
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,pycodestyle.4,pycodestyle,0,B,2140135263,26702979,B,B,-528358071/1101688943,-1750826465/4406755772
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,pycodestyle.9,pycodestyle,0,mixed,410236020,1717678898,defer,A,796454747/3100305016,653721439/1550152508
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,pycodestyle.9,pycodestyle,0,mixed,143345156,741851814,defer,A,8171257/40372989,299253329/726713802
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,pycodestyle.9,pycodestyle,0,mixed,386755930,975827084,defer,A,221178481/823438706,294535577/823438706
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,chart/chart_4.tar.bz2,chart,0,mixed,2686458610,3529317456,defer,unresolved,-22798278583/103916077593,72303063235/138554770124
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_3.tar.bz2,lang,0,A,23818661668,41770784132,A,A,8976061232/27792912651,3680297141/9264304217
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_4.tar.bz2,lang,0,A,23684673307,37286821165,A,A,12223793009/56600999136,563188339/1572249976
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_5.tar.bz2,lang,0,A,5397753784,21039227916,A,A,1851366149/9322408869,10867413148/27967226607
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_6.tar.bz2,lang,0,A,4844134486,20168292426,A,A,10933295817/54532247618,32014086557/81798371427
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_7.tar.bz2,lang,0,mixed,5104466936,13533191261,defer,A,2625558217/55834685038,1745987679/5075880458
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_8.tar.bz2,lang,0,mixed,4418562607,470223306,defer,unresolved,-9204673154/27263363809,55820479163/218106910472
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_9.tar.bz2,lang,0,mixed,5212924709,13912310612,defer,A,594354772/27099863173,55879503083/162599179038
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_10.tar.bz2,lang,0,mixed,5693038627,3916880657,defer,unresolved,-55484549051/173348490846,16485276947/57782830282
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_11.tar.bz2,lang,0,mixed,5574562086,14407619317,defer,A,10352188389/105118966744,814785269/2389067426
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_12.tar.bz2,lang,0,mixed,5439659208,3498369947,defer,unresolved,-14218745335/104941942972,20938775123/52470971486
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_13.tar.bz2,lang,0,mixed,4947132118,13206808053,defer,unresolved,-6354093507/104156107940,36139889697/104156107940
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_14.tar.bz2,lang,0,mixed,5575520902,13631069975,defer,A,1219310035/94345919564,24657091172/70759439673
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_15.tar.bz2,lang,0,mixed,5950695508,461117765,defer,unresolved,-5401481831/22704971446,27569622671/136229828676
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_16.tar.bz2,lang,0,mixed,5248767336,449746576,defer,unresolved,-5136347993/25260514908,3742040836/18945386181
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_17.tar.bz2,lang,0,mixed,3454166483,419874792,defer,unresolved,-15102919205/73120220764,4368292764/18280055191
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_18.tar.bz2,lang,0,mixed,4239195824,418933771,defer,unresolved,-32104467905/111223259364,13295435465/55611629682
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_19.tar.bz2,lang,0,mixed,3612263784,379464589,defer,unresolved,-27395768833/101197282602,11927237722/50598641301
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_20.tar.bz2,lang,0,mixed,3568464459,359744365,defer,unresolved,-7387711507/25510403199,11175505439/34013870932
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_21.tar.bz2,lang,0,mixed,3553484732,324419318,defer,unresolved,-10592181549/40473366184,20923531927/91065073914
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_22.tar.bz2,lang,0,mixed,3622107371,333390909,defer,unresolved,-32602346471/122387701296,20930184277/91790775972
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_23.tar.bz2,lang,0,mixed,3632241562,319783801,defer,unresolved,-24267697481/91697120262,1171257829/5094284459
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_24.tar.bz2,lang,0,mixed,3388416452,308786910,defer,unresolved,-4361980853/15807535197,11252712895/47422605591
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_25.tar.bz2,lang,0,mixed,4163247568,310034134,defer,unresolved,-10125456005/26651647794,13379633845/53303295588
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_26.tar.bz2,lang,0,mixed,3475423810,421622022,defer,unresolved,-266785405/847020894,1596161759/6776167152
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_27.tar.bz2,lang,0,mixed,3863016240,382508274,defer,unresolved,-16222467733/49011703791,21957130645/98023407582
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_28.tar.bz2,lang,0,mixed,3728902770,7836227415,defer,unresolved,-36171220403/134400542016,16272281603/50400203256
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_29.tar.bz2,lang,0,mixed,4268530156,7171098820,defer,unresolved,-2909471799/10624957358,4610634985/15937436037
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_30.tar.bz2,lang,0,mixed,4288347996,2126339412,defer,unresolved,-10280918523/32625117970,42371615334/81562794925
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_31.tar.bz2,lang,0,mixed,3239678313,1770601373,defer,unresolved,-2021844411/7309907102,31584771907/87718885224
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_32.tar.bz2,lang,0,mixed,2784482862,6707234883,defer,unresolved,-3793430765/16799573848,5059807395/14699627117
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_33.tar.bz2,lang,0,mixed,3054070039,10617955,defer,unresolved,-14151759089/45684753750,3328858517/15228251250
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_34.tar.bz2,lang,0,mixed,3751512301,1999608523,defer,unresolved,-12518331083/44063211702,87538599815/176252846808
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_35.tar.bz2,lang,0,mixed,68727065,7190672473,defer,unresolved,-3713662765/16044030923,12456921311/32088061846
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_36.tar.bz2,lang,0,mixed,80459546,6792265086,defer,unresolved,-2737017212/14477909147,5342566016/14477909147
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_37.tar.bz2,lang,0,mixed,100875754,6732660472,defer,unresolved,-2198942771/13447196388,15825342769/40341589164
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_38.tar.bz2,lang,0,mixed,89458990,6482881085,defer,unresolved,-18227830681/107734381208,31814238971/80800785906
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,lang/lang_39.tar.bz2,lang,0,mixed,58640651,6004492172,defer,unresolved,-12167009301/94971297424,28008203093/71228473068
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_2.tar.bz2,math,0,mixed,92821057831,64175449881,defer,unresolved,-14322803975/475543112092,160050550023/475543112092
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_3.tar.bz2,math,0,mixed,121267974058,24827483199,defer,unresolved,-792792124567/1483336655400,148365576956/556251245775
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_4.tar.bz2,math,0,mixed,84459243828,25571027551,defer,unresolved,-358081001649/705544658156,878027977583/2822178632624
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_5.tar.bz2,math,0,mixed,34054584542,18496466876,defer,unresolved,-584851424823/1187738952278,402002323243/1187738952278
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_6.tar.bz2,math,0,mixed,59749624735,20615929202,defer,unresolved,-597207221443/1193569599272,4598536964323/10742126393448
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_7.tar.bz2,math,0,mixed,40806984831,26681702541,defer,unresolved,-685091889109/1402374318222,392991742564/1168645265185
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_8.tar.bz2,math,0,mixed,46577057181,19206904063,defer,unresolved,-1186648194477/2390639554480,2305735965501/5976598886200
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_9.tar.bz2,math,0,mixed,30487064812,20155661185,defer,unresolved,-1206957208729/2472586820096,450046962237/1236293410048
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_10.tar.bz2,math,0,mixed,853261341,15462910130,defer,unresolved,-1098341355519/2287335813452,232442750263/571833953363
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_11.tar.bz2,math,0,mixed,703895519,12960314902,defer,unresolved,-6511121187/13513858310,2160031257797/4324434659200
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_13.tar.bz2,math,0,mixed,669716725,13102495775,defer,unresolved,-407295894289/735401978148,494705051917/1225669963580
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_14.tar.bz2,math,0,mixed,763637902,10328096305,defer,unresolved,-49536532187/102105114876,3078026815679/7351568271072
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_15.tar.bz2,math,0,mixed,818965915,6689334649,defer,unresolved,-394742712095/759561342346,792340212263/3038245369384
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_16.tar.bz2,math,0,mixed,631690832,4836821550,defer,unresolved,-978697546159/1546516505284,195793730001/773258252642
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_17.tar.bz2,math,0,mixed,493050913,4356465038,defer,unresolved,-1516732435517/2420665512608,425663606127/1512915945380
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_18.tar.bz2,math,0,mixed,867509424,4181719909,defer,unresolved,-63514351801/99720524615,54531958137/199441049230
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_19.tar.bz2,math,0,mixed,430788398,3800954921,defer,unresolved,-384152489191/605669884404,789994907947/3028349422020
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_20.tar.bz2,math,0,mixed,429667758,3833846807,defer,unresolved,-1505872710199/2377977859800,44176849067/165137351375
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_22.tar.bz2,math,0,mixed,456926305,4162517045,defer,unresolved,-724817161177/1151690351964,259220398102/863767763973
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_23.tar.bz2,math,0,mixed,450029758,3954711279,defer,unresolved,-763455692813/1207761624512,784757850811/3019404061280
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_24.tar.bz2,math,0,mixed,518517650,4143903903,defer,unresolved,-195198534251/309869646432,841250709563/3098696464320
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_25.tar.bz2,math,0,mixed,537837247,4830795182,defer,unresolved,-402848730595/637899358802,889040748089/3189496794010
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_26.tar.bz2,math,0,mixed,19255800074,4789715046,defer,unresolved,-546929702855/864203735704,920843894537/3240764008890
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_27.tar.bz2,math,0,mixed,20382368390,4945835599,defer,unresolved,-1667392540467/2594497379896,887544657977/3243121724870
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_28.tar.bz2,math,0,mixed,20475978921,4494722067,defer,unresolved,-414976386875/651333611128,915650673123/3256668055640
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_29.tar.bz2,math,0,mixed,7311789537,4044587668,defer,unresolved,-1543736240085/2415810738928,1220268619133/4227668793124
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_30.tar.bz2,math,0,mixed,8014196734,4396603008,defer,unresolved,-390310204059/618095143358,866255354703/3090475716790
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_31.tar.bz2,math,0,mixed,7755900869,3982584861,defer,unresolved,-367861970861/587451452690,1034628940061/3524708716140
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_32.tar.bz2,math,0,mixed,7331318234,4275673325,defer,unresolved,-1429328436117/2286837391544,813606191713/2858546739430
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_33.tar.bz2,math,0,mixed,7236767439,4033588926,defer,unresolved,-502833675319/791052971888,194464032676/741612161145
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_34.tar.bz2,math,0,mixed,7412772415,3814339578,defer,unresolved,-1406160809661/2259796738328,792592821969/2824745922910
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_35.tar.bz2,math,0,mixed,7845446771,4220750607,defer,unresolved,-756373630475/1189689930304,1137732199465/4163914756064
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_37.tar.bz2,math,0,A,7633674962,26258393402,A,A,13553336589/589088399498,188130705084/294544199749
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_38.tar.bz2,math,0,A,8228682059,24935597305,A,A,2489544191/59542327274,272095272946/446567454555
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_39.tar.bz2,math,0,mixed,7754877167,25679924377,defer,unresolved,-300145537/148745902718,272236506929/446237708154
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_40.tar.bz2,math,0,A,5645778809,25928312414,A,A,29916098919/602426445700,554938803487/903639668550
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_41.tar.bz2,math,0,A,8402619935,28638489705,A,A,2183009417/46319622374,299126921396/486356034927
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_42.tar.bz2,math,0,mixed,8249814592,28322745220,defer,unresolved,-932365939/83354174461,305931391205/500125046766
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_43.tar.bz2,math,0,mixed,8588255535,29525836079,defer,unresolved,-66416571311/494816086224,16791086633/27489782568
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_44.tar.bz2,math,0,A,8733991038,27752580324,A,A,13648728023/327376998924,16835952465/27281416577
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_45.tar.bz2,math,0,mixed,8172678552,26679041672,defer,A,51583831/261493333934,233598763133/392240000901
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_46.tar.bz2,math,0,mixed,192392382460,29321519040,defer,unresolved,-41982165700/498974966449,1973193608235/3991799731592
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_48.tar.bz2,math,0,mixed,166342948195,192881455136,defer,unresolved,-148911353295/3881462317372,536852671913/970365579343
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_49.tar.bz2,math,0,mixed,240413068018,187278074144,defer,unresolved,-241242724443/1915562750282,1447775300266/2873344125423
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_50.tar.bz2,math,0,mixed,156910547220,182129918606,defer,unresolved,-183740107577/1856429827116,34789942027/62929824648
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_52.tar.bz2,math,0,mixed,262445952577,203274533865,defer,unresolved,-127470292858/1011055200849,508200334253/1011055200849
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_53.tar.bz2,math,0,mixed,168338687859,255920855332,defer,unresolved,-298608667243/3509251220588,1278403873915/3509251220588
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_54.tar.bz2,math,0,mixed,160005875923,260182225128,defer,unresolved,-189327015983/3687643595968,2411260472471/5531465393952
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_55.tar.bz2,math,0,mixed,143819443627,252632444482,defer,unresolved,-171223810115/3559931830824,272196524805/593321971804
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_56.tar.bz2,math,0,mixed,139725599274,208252218725,defer,unresolved,-444000646399/1139577465640,2329916780057/5128098595380
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_57.tar.bz2,math,0,mixed,440075219186,216226871525,defer,unresolved,-776120356177/1797346034418,204770654125/1198230689612
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_58.tar.bz2,math,0,mixed,423375983492,211669412022,defer,unresolved,-376375081273/877452362984,150309888433/877452362984
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_59.tar.bz2,math,0,B,586655893161,35035982546,B,B,-1356843485864/2100828044679,-551619910615/1400552029786
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_60.tar.bz2,math,0,B,229395879219,34594793451,B,B,-605433812426/1018886053353,-48700271442/339628684451
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_61.tar.bz2,math,0,mixed,238963725470,41143064544,defer,unresolved,-1258453562345/2114604877041,97957391311/704868292347
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_62.tar.bz2,math,0,mixed,240522881359,42007748559,defer,unresolved,-423026366459/708582904090,27515815281/354291452045
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_63.tar.bz2,math,0,B,230323715108,165412227105,B,B,-191424440302/347759743553,-64911488003/1391038974212
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_64.tar.bz2,math,0,mixed,5438848769,5917246952,defer,unresolved,-22120294227/52365645632,478398183/52365645632
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_65.tar.bz2,math,0,mixed,5448597435,5529277724,defer,unresolved,-12766800813/27050793473,80680289/54101586946
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_66.tar.bz2,math,0,mixed,5382219940,5349922966,defer,B,-6249345067/12740213350,-16148487/25480426700
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_67.tar.bz2,math,0,mixed,5231303803,5522152884,defer,unresolved,-12045379245/25809932864,290849081/51619865728
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_68.tar.bz2,math,0,mixed,3225550741,4377875561,defer,unresolved,-9804009031/39744587482,576162410/19872293741
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_69.tar.bz2,math,0,mixed,2857871400,4291824461,defer,unresolved,-970455108/3210874361,1433953061/38530492332
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_71.tar.bz2,math,0,mixed,1487371754,3111698380,defer,unresolved,-6184783545/19897735292,4739846275/19897735292
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_72.tar.bz2,math,0,mixed,1129702836,4102920034,defer,unresolved,-6776010002/50202394155,11489804843/33468262770
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_73.tar.bz2,math,0,mixed,1495984467,2852048631,defer,unresolved,-9726912005/33201348538,17045780156/49802022807
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_74.tar.bz2,math,0,mixed,1053743678,3168299339,defer,unresolved,-18512581269/66581979536,18396903481/49936484652
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_75.tar.bz2,math,0,mixed,1125270183,2876913626,defer,unresolved,-43988810399/107493873408,19864300943/53746936704
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_76.tar.bz2,math,0,mixed,1024933422,2830219453,defer,unresolved,-46297849471/111933066006,2292107282/6218503667
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_77.tar.bz2,math,0,mixed,1048500913,2899791344,defer,unresolved,-24952954617/74243692628,28435032599/74243692628
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_78.tar.bz2,math,0,mixed,914890242,2767725757,defer,unresolved,-37403772029/106884677214,19752888431/53442338607
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_79.tar.bz2,math,0,mixed,897496030,3031899665,defer,unresolved,-25848129307/78154104844,22004148871/58615578633
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_80.tar.bz2,math,0,mixed,907972100,2760456922,defer,unresolved,-11734642789/35360047188,1102774111/2946670599
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_81.tar.bz2,math,0,mixed,901053944,2618191568,defer,unresolved,-639848675/1916148631,19382552474/51736013037
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_82.tar.bz2,math,0,mixed,681865124,2783049047,defer,unresolved,-28782704429/93517355280,4344176953/11689669410
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_83.tar.bz2,math,0,mixed,687463754,2819325518,defer,unresolved,-4866970673/15688617721,5795140382/15688617721
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_84.tar.bz2,math,0,mixed,756227209,2788530551,defer,unresolved,-8799522491/24846297384,18204673175/49692594768
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_85.tar.bz2,math,0,mixed,721456154,1240065676,defer,unresolved,-5719409111/16707410038,11858756955/33414820076
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_86.tar.bz2,math,0,mixed,625958741,3414756317,defer,unresolved,-7642887893/45413031900,4216634632/11353257975
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_87.tar.bz2,math,0,mixed,602947626,3514577648,defer,unresolved,-7939851251/47086558569,17447978242/47086558569
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_88.tar.bz2,math,0,mixed,774169477,3258405378,defer,unresolved,-4728839363/35639653028,3898076206/8909913257
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_89.tar.bz2,math,0,mixed,552143477,1995326577,defer,unresolved,-390988647/2467622914,13349606387/37014343710
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_91.tar.bz2,math,0,mixed,515384860,2279569706,defer,unresolved,-3733607211/24235591472,6625706539/18176693604
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_92.tar.bz2,math,0,mixed,442750664,2086922788,defer,unresolved,-16349957674/38700514995,1854034817/5160068666
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_93.tar.bz2,math,0,mixed,443296729,1935165140,defer,unresolved,-19337467777/74767082352,4385758633/12461180392
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_94.tar.bz2,math,0,B,10070979773,5553928845,B,B,-8507190031/24755589492,-1129262732/6188897373
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_95.tar.bz2,math,0,mixed,1310249294,4138989281,defer,unresolved,-4593924745/20034944002,1824440399/10017472001
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_96.tar.bz2,math,0,mixed,695330017,4092751003,defer,unresolved,-6311207390/29710796019,4006942240/9903598673
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_97.tar.bz2,math,0,mixed,332647351,3100852879,defer,unresolved,-21866243/87613478,11126970043/26152623183
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_98.tar.bz2,math,0,mixed,324801570,1848293999,defer,unresolved,-20659675871/67480110616,6966490733/16870027654
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_99.tar.bz2,math,0,mixed,5935423181,6306924645,defer,unresolved,-6827461221/22586044832,46437683/2823255604
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_100.tar.bz2,math,0,B,7345775736,1822700732,B,B,-3731180527/8595562690,-1380768751/4297781345
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_101.tar.bz2,math,0,mixed,635946205,1580714039,defer,unresolved,-4007513686/13052281149,2846777059/5801013844
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_102.tar.bz2,math,0,B,9817034348,1976440786,B,B,-17364551755/25330297422,-2212575209/8443432474
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_103.tar.bz2,math,0,B,5804205788,1515758278,B,B,-3062472846/7344637531,-2144223755/7344637531
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_104.tar.bz2,math,0,B,6088512883,1492661789,B,B,-3270609063/7416476974,-839450643/3708238487
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_105.tar.bz2,math,0,B,8590217333,1772135379,B,B,-7162115227/12704965184,-251783275/794060324
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,math/math_106.tar.bz2,math,0,B,7180809789,1743039053,B,B,-2921100810/5617468249,-1656732100/5617468249
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,time/time_4.tar.bz2,time,0,mixed,53859614592,17063425680,defer,unresolved,-2628299208/12192080317,4331760417/24384160634
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,time/time_5.tar.bz2,time,0,mixed,52945506658,15408154292,defer,unresolved,-18768676183/82237635159,101958340586/411188175795
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,time/time_6.tar.bz2,time,0,mixed,55165184229,16330769517,defer,unresolved,-3478966489/8568774345,35754823219/142812905750
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,time/time_7.tar.bz2,time,0,mixed,48894104638,16458996658,defer,unresolved,-11804525115/26937325538,36799426651/134686627690
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,time/time_8.tar.bz2,time,0,mixed,7496568574,16076502049,defer,unresolved,-99063279811/322327351024,207061473825/644654702048
+F04D_Closure,C0,Lexical,404C hash,APFDc,Stored,closure/closure_7.tar.bz2,closure,0,mixed,241003547314,6770930951,defer,unresolved,-2180520275093/5310184952100,99356999941/252865950100
+F04D_Closure,C0,Lexical,404C hash,APFDc,Stored,closure/closure_21.tar.bz2,closure,0,mixed,169197108200,161284488595,defer,unresolved,-3521143180145/10981259241592,7841884903953/13726574051990
+F04D_Closure,C0,Lexical,404C hash,APFDc,Stored,closure/closure_75.tar.bz2,closure,0,mixed,75182367070,132463405066,defer,unresolved,-4101632403179/7573413198036,533089833611/1081916171148

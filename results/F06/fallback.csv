@@ -1,0 +1,48 @@
+panel,config,schedule_a,schedule_b,metric,timing,budget,cases,deferred,D_A,D_B,D_tie,D_unresolved
+F04C_transplants,C0,Lexical,404C hash,APFDc,Stored,0,141,122,5,1,0,116
+F04D_Closure,C0,Lexical,404C hash,APFDc,Stored,0,3,3,0,0,0,3
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Median,0,4,2,1,0,0,1
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 1,0,4,2,1,0,0,1
+F04D_dev-historical,D0,Duration,F04D hash,APFDc,Run 2,0,4,2,1,0,0,1
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Median,0,6,4,2,0,0,2
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,0,6,3,2,0,0,1
+F04D_dev-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,0,6,4,2,0,0,2
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Median,0,22,15,4,2,0,9
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 1,0,22,17,6,1,0,10
+F04D_held-historical,D0,Duration,F04D hash,APFDc,Run 2,0,22,13,2,1,0,10
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Median,0,6,6,1,0,0,5
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 1,0,6,6,1,0,0,5
+F04D_held-reconstructed,D0,Duration,F04D hash,APFDc,Run 2,0,6,6,1,0,0,5
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Median,0,3,2,1,0,0,1
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 1,0,3,3,2,0,0,1
+F04D_secondary-historical,D0,Duration,F04D hash,APFDc,Run 2,0,3,2,1,0,0,1
+F05_historical,M,Additional,QTF,APFD,Median,0,41,28,4,2,0,22
+F05_historical,M,Additional,QTF,APFD,Run 1,0,41,28,5,2,0,21
+F05_historical,M,Additional,QTF,APFD,Run 2,0,41,30,4,2,0,24
+F05_historical,O,QTF,Observed,APFDc,Median,0,41,14,4,0,0,10
+F05_historical,O,QTF,Observed,APFDc,Run 1,0,41,13,2,0,0,11
+F05_historical,O,QTF,Observed,APFDc,Run 2,0,41,14,2,0,0,12
+F05_historical,S,CA-Add,QTF,APFDc,Median,0,41,28,0,1,0,27
+F05_historical,S,CA-Add,QTF,APFDc,Run 1,0,41,28,0,1,0,27
+F05_historical,S,CA-Add,QTF,APFDc,Run 2,0,41,29,1,0,0,28
+F05_historical,T,Additional,Total,APFD,Median,0,41,29,6,2,0,21
+F05_historical,T,Additional,Total,APFD,Run 1,0,41,29,6,2,0,21
+F05_historical,T,Additional,Total,APFD,Run 2,0,41,29,6,2,0,21
+F05_historical,base,Additional,QTF,APFDc,Median,0,41,15,1,3,0,11
+F05_historical,base,Additional,QTF,APFDc,Run 1,0,41,14,1,2,0,11
+F05_historical,base,Additional,QTF,APFDc,Run 2,0,41,14,0,3,0,11
+F05_reconstructed,M,Additional,QTF,APFD,Median,0,7,5,2,0,0,3
+F05_reconstructed,M,Additional,QTF,APFD,Run 1,0,7,5,2,0,0,3
+F05_reconstructed,M,Additional,QTF,APFD,Run 2,0,7,4,1,0,0,3
+F05_reconstructed,O,QTF,Observed,APFDc,Median,0,7,2,1,0,0,1
+F05_reconstructed,O,QTF,Observed,APFDc,Run 1,0,7,2,1,0,0,1
+F05_reconstructed,O,QTF,Observed,APFDc,Run 2,0,7,3,1,1,0,1
+F05_reconstructed,S,CA-Add,QTF,APFDc,Median,0,7,6,2,0,0,4
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 1,0,7,6,1,0,0,5
+F05_reconstructed,S,CA-Add,QTF,APFDc,Run 2,0,7,5,1,0,0,4
+F05_reconstructed,T,Additional,Total,APFD,Median,0,7,4,1,0,0,3
+F05_reconstructed,T,Additional,Total,APFD,Run 1,0,7,4,1,0,0,3
+F05_reconstructed,T,Additional,Total,APFD,Run 2,0,7,4,1,0,0,3
+F05_reconstructed,base,Additional,QTF,APFDc,Median,0,7,5,1,2,0,2
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,0,7,4,1,1,0,2
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,0,7,5,1,1,0,3
