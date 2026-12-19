@@ -1,0 +1,39 @@
+# F06 internal lock • before evaluating new schedules
+
+Base `c1dbe3d0d95a8e2b987f390230f3f7cbaab04b85`. Offline, post hoc sensitivity study. Preserve F05 as the locked comparison. Gate C stays HOLD. Run gates in numerical order only after every required check for the preceding gate passes. Stop at FAIL_VERIFICATION on any manifest, test, replay, score, optimum, certificate, witness or readback discrepancy. Only unavailable optional cross inputs receive BLOCKED_INPUT.
+
+## 1. Inputs and preconditions
+
+First verify every line of F04_D, F04_E and F05 SHA256SUMS, plus the unique line for results/F04_C/join.json in F04_C/SHA256SUMS before reading observations. The old NEXT_ACTIONS.md is outside that one-file check. Use only frozen inputs. No tests of upstream projects. Rerun the offline F05 tests and byte-compare the nine outputs and manuscript tables. Replay Additional/QTF APFDc on every eligible F05 pair, three timings and four budgets. Compare signs, scores, bounds, decisions, questions and orders against the original. Before opening Gate 2 test APFD orders (x,y,z,p) and (x,z,y,p) with three failures and a pass. Both extremes tie but the partitions xy|z and xz|y attain −1/8 and +1/8. Require both_tie and unresolved.
+
+X1 would apply the F04-D fixed duration versus SHA-256("F04D|" + raw node ID) comparison on F05 (41 historical, 7 reconstructed separately). Require the original UTF-8 IDs or their exact archived F04-D permutation. Bare SHA-256 IDs cannot reproduce that rule. X2 would apply the coverage comparisons below on the F04-D held histories (22 historical and 6 reconstructed separately). Require equivalent fixed production line contexts, ID alignment and trace provenance. Evaluate availability independently. Do not hash digests, infer spectra or substitute orders. If either is unavailable restrict conclusions to within-F05 sensitivity. Never attribute the F04–F05 contrast to projects or schedules alone.
+
+## 2. Paired contrasts and observations
+
+The unit is one eligible patch pair. Never pool timings, schedules, metrics or panels. Retain zeros. In each of the historical (41) and reconstructed (7) panels run each entry under Median (sum of two plain costs, a common scale), Run 1 (first fixed and first AB) and Run 2 (second fixed and second AB). Use the same trace. One-based APFD ranks include all passes and D=N. APFDc uses twice the midpoint of each failure and D=twice total AB call cost with common costs by ID. Positive means the first schedule wins. All inputs are retrospective.
+
+| ID | First / second | Metric | Role |
+|---|---|---|---|
+| base | Additional / QTF | APFDc | Locked F05 |
+| M | Additional / QTF | APFD | Primary metric change only |
+| S | CA-Add / QTF | APFDc | Primary first-schedule change only |
+| T | Additional / Total | APFD | Secondary |
+| O | QTF / Observed | APFDc | Secondary |
+
+QTF sorts by increasing fixed cost. Total sorts by decreasing production-line count. Observed is the local fixed run 1 invocation order restricted to retained IDs, held fixed at every timing. No claim of historical CI order. Additional maximizes uncovered line count. CA-Add maximizes gain divided by fixed cost by exact rational comparison. A positive gain with zero cost outranks any finite ratio, with all such infinities tied. Zero gain scores zero even at zero cost. For both greedy schedules reset covered lines when every remaining gain is zero, recompute once, then still select if all gains remain zero. Break every scheduling tie by ascending lexical original ID (stored ordinal). Validate schedules independently. Do not use intervention outcomes to rank.
+
+At budget zero compare base to each configuration by case, stratum and timing. Only M and S isolate one factor. Preserve raw sign pairs for the one-block and singleton partitions. Distinguish strict agreement (+/+ or −/−), both_tie, one_tie and opposing_signs. Store reference sign separately. Agreement against a reference tie is wrong and separately flagged. Actual reversal requires strictly opposite signs. A contrary witness to an agreed sign here means an attainable strictly opposite sign at zero questions. Report a zero-only refutation separately. Count cases once within each cell, never count multiple attaining partitions as additional cases. A contrary witness need not be the reference. If there is none among the four new configurations, give the verified old jinja.0 example separately. Show a free strict certification as well. Keep direction and full transition records even when the classification stays the same.
+
+For exact L,U decide A if L>0, B if U<0, proved_tie only for L=U=0, otherwise unresolved. Store the extreme class even if decided. Exclusive reporting groups are certified_win, proved_tie, withheld_correct, wrong_agreement, both_tie (unresolved), one_tie (unresolved), opposing_signs (unresolved). A false certificate is fatal. At budgets 1–3 each configuration follows its own unchanged F05 leverage rule. Only after selecting an original-ID pair reveal the answer from the intervention labels. Stop at a decision, carrying state forward. Record full prefixes and actual cumulative counts. Report these budgets as whole-pipeline comparisons with potentially different transcripts.
+
+Contract SAME components by separate coordinate minima, project DIFFERENT on those groups, deduplicate and reject contradictions. UNKNOWN adds no edge. Compare D frontier to uncapped B with exact fractions. Expand and validate both solvers' endpoints against original membership and relations. Alternative optimal partitions are valid. Independently integrate from complete orders for every reference and endpoint on the Python panels, using unit times for APFD. Verify monotone bounds and containment. For transplants and Closure only derived failure coordinates exist, so check stored coordinates, labels and expanded partition scores without claiming a full-suite replay.
+
+## 3. Sign screen
+
+Budget zero only. Exhaust all ordered pairs of coordinate vectors on {0,1,2} through five failures, including equal minima, and check all rank permutations through five failures. Use independent partition enumeration and compare with D. Compare every screen decision to D on all eligible F05 and new configurations, F04-D (duration/hash, held historical and reconstructed, development historical and reconstructed, secondary Click separately, each stored timing), F04-C transplants (141) and Closure (3, separate). For the last two use the supplied lexical/hash APFDc coordinates at the sole stored timing. Track screen hits among exact decisions and among all cases, distinguish strict wins and exact ties, and report D fallback separately. Always compute exact bounds. No timing experiment.
+
+## 4. Conservative benchmark means
+
+For each unique panel, comparison, metric, timing and budget 0–3 separately report exact means of L, reference and U. Use equal case weights 1/M, and separately equal project weights 1/J with equal case weights 1/n_j within each represented project j. Use the project field or the first component of the transplant path. Empty projects have no defined mean and receive no weight. No pooling. Apply the same schedule-specific leverage protocol to the archived control panels for these descriptive bounds. Certify a mean direction only when the lower mean is strictly positive or the upper mean strictly negative. Otherwise direction is uncertified, including [0,0]. These are outer bounds for fixed observations. No independence, simultaneous attainment, confidence interval, significance, population inference or new algorithmic novelty claim.
+
+Finish with an offline overlap audit and python3-only clean replay. Verify manifests before work, regenerate every deterministic result, compare bytes, and check the manifest itself. No network or publication.
