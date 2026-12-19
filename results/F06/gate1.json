@@ -1,0 +1,16 @@
+{
+  "base": "c1dbe3d0",
+  "budgets": 4,
+  "edge": "both_tie, unresolved, [-1/8,1/8]",
+  "expanded_D_and_B_witnesses": 2304,
+  "gate": 1,
+  "panels": {
+    "historical": 41,
+    "reconstructed": 7
+  },
+  "replayed_outputs": 9,
+  "status": "PASS",
+  "timings": 3,
+  "verified_manuscript_tables": 7,
+  "verified_states": 576
+}

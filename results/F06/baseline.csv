@@ -1,0 +1,577 @@
+panel,config,schedule_a,schedule_b,metric,timing,project,case,budget,m,sign_one,sign_singletons,extremes,reference_sign,truth,lo,hi,verifier_decision,classification,wrong_guess,reversal,wrong_vs_tie,contrary,zero_only,requests,transcript
+F05_reconstructed,base,Additional,QTF,APFDc,Median,werkzeug,werkzeug.2,0,2,-1,-1,agreement,-1,-2180146760/6924200971,-2180146760/6924200971,-4652909163/27696803884,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,werkzeug,werkzeug.2,1,2,-1,-1,agreement,-1,-2180146760/6924200971,-2180146760/6924200971,-4652909163/27696803884,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,werkzeug,werkzeug.2,2,2,-1,-1,agreement,-1,-2180146760/6924200971,-2180146760/6924200971,-4652909163/27696803884,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,werkzeug,werkzeug.2,3,2,-1,-1,agreement,-1,-2180146760/6924200971,-2180146760/6924200971,-4652909163/27696803884,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,werkzeug,werkzeug.2,0,2,-1,-1,agreement,-1,-2178387439/7079993036,-2178387439/7079993036,-1159867761/7079993036,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,werkzeug,werkzeug.2,1,2,-1,-1,agreement,-1,-2178387439/7079993036,-2178387439/7079993036,-1159867761/7079993036,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,werkzeug,werkzeug.2,2,2,-1,-1,agreement,-1,-2178387439/7079993036,-2178387439/7079993036,-1159867761/7079993036,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,werkzeug,werkzeug.2,3,2,-1,-1,agreement,-1,-2178387439/7079993036,-2178387439/7079993036,-1159867761/7079993036,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,werkzeug,werkzeug.2,0,2,-1,-1,agreement,-1,-1088704060/3384204453,-1088704060/3384204453,-776710337/4512272604,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,werkzeug,werkzeug.2,1,2,-1,-1,agreement,-1,-1088704060/3384204453,-1088704060/3384204453,-776710337/4512272604,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,werkzeug,werkzeug.2,2,2,-1,-1,agreement,-1,-1088704060/3384204453,-1088704060/3384204453,-776710337/4512272604,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,werkzeug,werkzeug.2,3,2,-1,-1,agreement,-1,-1088704060/3384204453,-1088704060/3384204453,-776710337/4512272604,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.4,0,4,-1,-1,agreement,-1,-3899974653/9386917372,-3899974653/9386917372,-77792066/2346729343,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.4,1,4,-1,-1,agreement,-1,-3899974653/9386917372,-3899974653/9386917372,-77792066/2346729343,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.4,2,4,-1,-1,agreement,-1,-3899974653/9386917372,-3899974653/9386917372,-77792066/2346729343,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.4,3,4,-1,-1,agreement,-1,-3899974653/9386917372,-3899974653/9386917372,-77792066/2346729343,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.4,0,4,-1,-1,agreement,-1,-482198227/1188072259,-482198227/1188072259,-34018594/1188072259,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.4,1,4,-1,-1,agreement,-1,-482198227/1188072259,-482198227/1188072259,-34018594/1188072259,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.4,2,4,-1,-1,agreement,-1,-482198227/1188072259,-482198227/1188072259,-34018594/1188072259,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.4,3,4,-1,-1,agreement,-1,-482198227/1188072259,-482198227/1188072259,-34018594/1188072259,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.4,0,4,-1,-1,agreement,-1,-986177197/2317314168,-986177197/2317314168,-13386065/386219028,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.4,1,4,-1,-1,agreement,-1,-986177197/2317314168,-986177197/2317314168,-13386065/386219028,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.4,2,4,-1,-1,agreement,-1,-986177197/2317314168,-986177197/2317314168,-13386065/386219028,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.4,3,4,-1,-1,agreement,-1,-986177197/2317314168,-986177197/2317314168,-13386065/386219028,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.5,0,4,-1,-1,agreement,-1,-43316844/306916273,-1365417867/4296827822,-60652485/2148413911,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.5,1,4,-1,-1,agreement,-1,-43316844/306916273,-1365417867/4296827822,-60652485/2148413911,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.5,2,4,-1,-1,agreement,-1,-43316844/306916273,-1365417867/4296827822,-60652485/2148413911,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,flask,flask.5,3,4,-1,-1,agreement,-1,-43316844/306916273,-1365417867/4296827822,-60652485/2148413911,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.5,0,4,-1,-1,agreement,-1,-606846681/4096487656,-643172447/2048243828,-50906797/2048243828,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.5,1,4,-1,-1,agreement,-1,-606846681/4096487656,-643172447/2048243828,-50906797/2048243828,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.5,2,4,-1,-1,agreement,-1,-606846681/4096487656,-643172447/2048243828,-50906797/2048243828,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,flask,flask.5,3,4,-1,-1,agreement,-1,-606846681/4096487656,-643172447/2048243828,-50906797/2048243828,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.5,0,4,-1,-1,agreement,-1,-606350767/4497167988,-354771788/1124291997,-55162303/2248583994,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.5,1,4,-1,-1,agreement,-1,-606350767/4497167988,-354771788/1124291997,-55162303/2248583994,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.5,2,4,-1,-1,agreement,-1,-606350767/4497167988,-354771788/1124291997,-55162303/2248583994,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,flask,flask.5,3,4,-1,-1,agreement,-1,-606350767/4497167988,-354771788/1124291997,-55162303/2248583994,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.0,0,3,-1,-1,agreement,-1,-121999207/210761499,-1327113590/1896853491,-208566889/843045996,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.0,1,3,-1,-1,agreement,-1,-121999207/210761499,-1327113590/1896853491,-208566889/843045996,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.0,2,3,-1,-1,agreement,-1,-121999207/210761499,-1327113590/1896853491,-208566889/843045996,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.0,3,3,-1,-1,agreement,-1,-121999207/210761499,-1327113590/1896853491,-208566889/843045996,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.0,0,3,-1,-1,agreement,-1,-702081083/1198021096,-1268090621/1797031644,-309655249/1198021096,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.0,1,3,-1,-1,agreement,-1,-702081083/1198021096,-1268090621/1797031644,-309655249/1198021096,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.0,2,3,-1,-1,agreement,-1,-702081083/1198021096,-1268090621/1797031644,-309655249/1198021096,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.0,3,3,-1,-1,agreement,-1,-702081083/1198021096,-1268090621/1797031644,-309655249/1198021096,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.0,0,3,-1,-1,agreement,-1,-379926079/665558446,-1379442091/1996675338,-77801490/332779223,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.0,1,3,-1,-1,agreement,-1,-379926079/665558446,-1379442091/1996675338,-77801490/332779223,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.0,2,3,-1,-1,agreement,-1,-379926079/665558446,-1379442091/1996675338,-77801490/332779223,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.0,3,3,-1,-1,agreement,-1,-379926079/665558446,-1379442091/1996675338,-77801490/332779223,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.2,0,5,1,-1,opposing_signs,-1,-1829843047/3983492440,-1829843047/3983492440,10931731/1991746220,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.2,1,5,1,-1,opposing_signs,-1,-1829843047/3983492440,-1829843047/3983492440,-20837715/796698488,B,certified_win,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.2,2,5,1,-1,opposing_signs,-1,-1829843047/3983492440,-1829843047/3983492440,-20837715/796698488,B,certified_win,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.2,3,5,1,-1,opposing_signs,-1,-1829843047/3983492440,-1829843047/3983492440,-20837715/796698488,B,certified_win,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.2,0,5,1,-1,opposing_signs,-1,-921670267/2013885060,-921670267/2013885060,4943267/1006942530,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.2,1,5,1,-1,opposing_signs,-1,-921670267/2013885060,-921670267/2013885060,-9870805/402777012,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.2,2,5,1,-1,opposing_signs,-1,-921670267/2013885060,-921670267/2013885060,-9870805/402777012,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.2,3,5,1,-1,opposing_signs,-1,-921670267/2013885060,-921670267/2013885060,-9870805/402777012,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.2,0,5,1,-1,opposing_signs,-1,-89656849/196960738,-89656849/196960738,6961109/984803690,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.2,1,5,1,-1,opposing_signs,-1,-89656849/196960738,-89656849/196960738,-2161513/98480369,B,certified_win,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.2,2,5,1,-1,opposing_signs,-1,-89656849/196960738,-89656849/196960738,-2161513/98480369,B,certified_win,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.2,3,5,1,-1,opposing_signs,-1,-89656849/196960738,-89656849/196960738,-2161513/98480369,B,certified_win,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.3,0,22,-1,-1,agreement,-1,-3519693/1038097283,-390116141/1038097283,-6253551/2076194566,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.3,1,22,-1,-1,agreement,-1,-3519693/1038097283,-390116141/1038097283,-6253551/2076194566,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.3,2,22,-1,-1,agreement,-1,-3519693/1038097283,-390116141/1038097283,-6253551/2076194566,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.3,3,22,-1,-1,agreement,-1,-3519693/1038097283,-390116141/1038097283,-6253551/2076194566,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.3,0,22,-1,-1,agreement,-1,-5230495/1079979054,-271792967/719986036,-2821803/719986036,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.3,1,22,-1,-1,agreement,-1,-5230495/1079979054,-271792967/719986036,-2821803/719986036,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.3,2,22,-1,-1,agreement,-1,-5230495/1079979054,-271792967/719986036,-2821803/719986036,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.3,3,22,-1,-1,agreement,-1,-5230495/1079979054,-271792967/719986036,-2821803/719986036,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.3,0,22,-1,-1,agreement,-1,-17977383/1992431024,-378815735/996215512,-1905937/498107756,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.3,1,22,-1,-1,agreement,-1,-17977383/1992431024,-378815735/996215512,-1905937/498107756,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.3,2,22,-1,-1,agreement,-1,-17977383/1992431024,-378815735/996215512,-1905937/498107756,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.3,3,22,-1,-1,agreement,-1,-17977383/1992431024,-378815735/996215512,-1905937/498107756,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.6,0,4,1,-1,opposing_signs,-1,-10294655/1156349584,-142404693/1156349584,537437/1156349584,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.6,1,4,1,-1,opposing_signs,-1,-10294655/1156349584,-142404693/1156349584,-10294655/1156349584,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.6,2,4,1,-1,opposing_signs,-1,-10294655/1156349584,-142404693/1156349584,-10294655/1156349584,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,humanize,humanize.6,3,4,1,-1,opposing_signs,-1,-10294655/1156349584,-142404693/1156349584,-10294655/1156349584,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.6,0,4,1,-1,opposing_signs,-1,-100897/13574385,-140001217/1085950800,111757/542975400,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.6,1,4,1,-1,opposing_signs,-1,-100897/13574385,-140001217/1085950800,-100897/13574385,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.6,2,4,1,-1,opposing_signs,-1,-100897/13574385,-140001217/1085950800,-100897/13574385,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,humanize,humanize.6,3,4,1,-1,opposing_signs,-1,-100897/13574385,-140001217/1085950800,-100897/13574385,B,certified_win,0,0,0,0,0,1,"[[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.6,0,4,-1,-1,agreement,-1,-1228477/153343546,-109276403/920061276,-15867/306687092,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.6,1,4,-1,-1,agreement,-1,-1228477/153343546,-109276403/920061276,-15867/306687092,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.6,2,4,-1,-1,agreement,-1,-1228477/153343546,-109276403/920061276,-15867/306687092,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,humanize,humanize.6,3,4,-1,-1,agreement,-1,-1228477/153343546,-109276403/920061276,-15867/306687092,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.8,0,3,1,1,agreement,1,689269051/1572999124,-44375637/3145998248,689269051/1572999124,unresolved,withheld_correct,0,0,0,1,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.8,1,3,1,1,agreement,1,689269051/1572999124,-44375637/3145998248,689269051/1572999124,unresolved,withheld_correct,0,0,0,1,0,1,"[[[1,2],""DIFFERENT""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.8,2,3,1,1,agreement,1,689269051/1572999124,689269051/1572999124,689269051/1572999124,A,certified_win,0,0,0,0,0,2,"[[[1,2],""DIFFERENT""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.8,3,3,1,1,agreement,1,689269051/1572999124,689269051/1572999124,689269051/1572999124,A,certified_win,0,0,0,0,0,2,"[[[1,2],""DIFFERENT""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.8,0,3,1,1,agreement,1,1696551915/3954674528,-6225499/282476752,1696551915/3954674528,unresolved,withheld_correct,0,0,0,1,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.8,1,3,1,1,agreement,1,1696551915/3954674528,-6225499/282476752,1696551915/3954674528,unresolved,withheld_correct,0,0,0,1,0,1,"[[[1,2],""DIFFERENT""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.8,2,3,1,1,agreement,1,1696551915/3954674528,1696551915/3954674528,1696551915/3954674528,A,certified_win,0,0,0,0,0,2,"[[[1,2],""DIFFERENT""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.8,3,3,1,1,agreement,1,1696551915/3954674528,1696551915/3954674528,1696551915/3954674528,A,certified_win,0,0,0,0,0,2,"[[[1,2],""DIFFERENT""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.8,0,3,1,1,agreement,1,620812987/2337321968,-2635159/1168660984,620812987/2337321968,unresolved,withheld_correct,0,0,0,1,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.8,1,3,1,1,agreement,1,620812987/2337321968,-2635159/1168660984,620812987/2337321968,unresolved,withheld_correct,0,0,0,1,0,1,"[[[1,2],""DIFFERENT""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.8,2,3,1,1,agreement,1,620812987/2337321968,620812987/2337321968,620812987/2337321968,A,certified_win,0,0,0,0,0,2,"[[[1,2],""DIFFERENT""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.8,3,3,1,1,agreement,1,620812987/2337321968,620812987/2337321968,620812987/2337321968,A,certified_win,0,0,0,0,0,2,"[[[1,2],""DIFFERENT""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.9,0,17,-1,-1,agreement,-1,-96625759/2347820022,-4886403145/7043460066,-158529/782606674,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.9,1,17,-1,-1,agreement,-1,-96625759/2347820022,-4886403145/7043460066,-158529/782606674,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.9,2,17,-1,-1,agreement,-1,-96625759/2347820022,-4886403145/7043460066,-158529/782606674,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,humanize,humanize.9,3,17,-1,-1,agreement,-1,-96625759/2347820022,-4886403145/7043460066,-158529/782606674,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.9,0,17,-1,-1,agreement,-1,-91633685/2090464224,-4365220525/6271392672,-9453085/1045232112,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.9,1,17,-1,-1,agreement,-1,-91633685/2090464224,-4365220525/6271392672,-9453085/1045232112,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.9,2,17,-1,-1,agreement,-1,-91633685/2090464224,-4365220525/6271392672,-9453085/1045232112,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,humanize,humanize.9,3,17,-1,-1,agreement,-1,-91633685/2090464224,-4365220525/6271392672,-9453085/1045232112,B,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.9,0,17,-1,-1,agreement,-1,-89015137/2605175820,-602415251/868391940,7867427/868391940,unresolved,withheld_correct,0,0,0,1,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.9,1,17,-1,-1,agreement,-1,-89015137/2605175820,-602415251/868391940,-2214359/1302587910,B,certified_win,0,0,0,0,0,1,"[[[10,12],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.9,2,17,-1,-1,agreement,-1,-89015137/2605175820,-602415251/868391940,-2214359/1302587910,B,certified_win,0,0,0,0,0,1,"[[[10,12],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,humanize,humanize.9,3,17,-1,-1,agreement,-1,-89015137/2605175820,-602415251/868391940,-2214359/1302587910,B,certified_win,0,0,0,0,0,1,"[[[10,12],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.0,0,3,-1,-1,agreement,-1,-112226555/5122401934,-180255107/7683602901,-45508071/2561200967,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.0,1,3,-1,-1,agreement,-1,-112226555/5122401934,-180255107/7683602901,-45508071/2561200967,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.0,2,3,-1,-1,agreement,-1,-112226555/5122401934,-180255107/7683602901,-45508071/2561200967,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.0,3,3,-1,-1,agreement,-1,-112226555/5122401934,-180255107/7683602901,-45508071/2561200967,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.0,0,3,-1,-1,agreement,-1,-58267767/2681466002,-92556895/4022199003,-22792856/1340733001,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.0,1,3,-1,-1,agreement,-1,-58267767/2681466002,-92556895/4022199003,-22792856/1340733001,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.0,2,3,-1,-1,agreement,-1,-58267767/2681466002,-92556895/4022199003,-22792856/1340733001,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.0,3,3,-1,-1,agreement,-1,-58267767/2681466002,-92556895/4022199003,-22792856/1340733001,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.0,0,3,-1,-1,agreement,-1,-9914281/610233983,-56601247/2440935932,-9914281/610233983,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.0,1,3,-1,-1,agreement,-1,-9914281/610233983,-56601247/2440935932,-9914281/610233983,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.0,2,3,-1,-1,agreement,-1,-9914281/610233983,-56601247/2440935932,-9914281/610233983,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.0,3,3,-1,-1,agreement,-1,-9914281/610233983,-56601247/2440935932,-9914281/610233983,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.1,0,17,-1,1,opposing_signs,-1,-63900873/2277776576,-647351341/11388882880,9726088677/28472207200,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.1,1,17,-1,1,opposing_signs,-1,-63900873/2277776576,-93070605/2277776576,9726088677/28472207200,unresolved,opposing_signs,0,0,0,0,0,1,"[[[13,14],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.1,2,17,-1,1,opposing_signs,-1,-63900873/2277776576,-93070605/2277776576,1650252813/5694441440,unresolved,opposing_signs,0,0,0,0,0,2,"[[[13,14],""SAME""],[[0,3],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.1,3,17,-1,1,opposing_signs,-1,-63900873/2277776576,-93070605/2277776576,5818170393/22777765760,unresolved,opposing_signs,0,0,0,0,0,3,"[[[13,14],""SAME""],[[0,3],""SAME""],[[0,4],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.1,0,17,-1,1,opposing_signs,-1,-86751663/2744140736,-20348237/343017592,2385063953/5488281472,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.1,1,17,-1,1,opposing_signs,-1,-86751663/2744140736,-108506291/2744140736,2385063953/5488281472,unresolved,opposing_signs,0,0,0,0,0,1,"[[[13,14],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.1,2,17,-1,1,opposing_signs,-1,-86751663/2744140736,-108506291/2744140736,370042733/1029052776,unresolved,opposing_signs,0,0,0,0,0,2,"[[[13,14],""SAME""],[[0,1],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.1,3,17,-1,1,opposing_signs,-1,-86751663/2744140736,-108506291/2744140736,47837289/171508796,unresolved,opposing_signs,0,0,0,0,0,3,"[[[13,14],""SAME""],[[0,1],""SAME""],[[0,2],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.1,0,17,-1,1,opposing_signs,-1,-11166745/453892416,-321604435/5900601408,4599728243/11801202816,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.1,1,17,-1,1,opposing_signs,-1,-11166745/453892416,-321604435/5900601408,283554991/907784832,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,3],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.1,2,17,-1,1,opposing_signs,-1,-11166745/453892416,-321604435/5900601408,990788133/3933734272,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,3],""SAME""],[[0,5],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.1,3,17,-1,1,opposing_signs,-1,-11166745/453892416,-321604435/5900601408,1649900299/8850902112,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,3],""SAME""],[[0,5],""SAME""],[[0,4],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.2,0,19,-1,1,opposing_signs,1,174021117/10493159812,-199325859/5246579906,5182315351/15739739718,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.2,1,19,-1,1,opposing_signs,1,174021117/10493159812,-376880545/15739739718,5182315351/15739739718,unresolved,opposing_signs,0,0,0,0,0,1,"[[[13,14],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.2,2,19,-1,1,opposing_signs,1,174021117/10493159812,-376880545/15739739718,6912172991/26232899530,unresolved,opposing_signs,0,0,0,0,0,2,"[[[13,14],""SAME""],[[5,18],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.2,3,19,-1,1,opposing_signs,1,174021117/10493159812,-376880545/15739739718,690170455/2623289953,unresolved,opposing_signs,0,0,0,0,0,3,"[[[13,14],""SAME""],[[5,18],""DIFFERENT""],[[5,16],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.2,0,19,1,1,agreement,1,91825407/5388774380,-102068261/2694387190,843855457/2694387190,unresolved,withheld_correct,0,0,0,1,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.2,1,19,1,1,agreement,1,91825407/5388774380,-20124682/808316157,843855457/2694387190,unresolved,withheld_correct,0,0,0,1,0,1,"[[[13,14],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.2,2,19,1,1,agreement,1,91825407/5388774380,-68860102/4041580785,843855457/2694387190,unresolved,withheld_correct,0,0,0,1,0,2,"[[[13,14],""SAME""],[[5,8],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.2,3,19,1,1,agreement,1,91825407/5388774380,-95697167/8083161570,843855457/2694387190,unresolved,withheld_correct,0,0,0,1,0,3,"[[[13,14],""SAME""],[[5,8],""SAME""],[[13,15],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.2,0,19,-1,1,opposing_signs,1,20954729/1276096358,-24172609/638048179,1848088907/5104385432,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.2,1,19,-1,1,opposing_signs,1,20954729/1276096358,-162127937/7656578148,1848088907/5104385432,unresolved,opposing_signs,0,0,0,0,0,1,"[[[13,14],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.2,2,19,-1,1,opposing_signs,1,20954729/1276096358,-162127937/7656578148,959085902/3190240895,unresolved,opposing_signs,0,0,0,0,0,2,"[[[13,14],""SAME""],[[5,18],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.2,3,19,-1,1,opposing_signs,1,20954729/1276096358,-162127937/7656578148,766753957/2552192716,unresolved,opposing_signs,0,0,0,0,0,3,"[[[13,14],""SAME""],[[5,18],""DIFFERENT""],[[5,16],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.3,0,7,1,1,agreement,1,84737395/2771400216,8650939/8314200648,695985673/16628401296,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.3,1,7,1,1,agreement,1,84737395/2771400216,8650939/8314200648,695985673/16628401296,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.3,2,7,1,1,agreement,1,84737395/2771400216,8650939/8314200648,695985673/16628401296,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.3,3,7,1,1,agreement,1,84737395/2771400216,8650939/8314200648,695985673/16628401296,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.3,0,7,1,1,agreement,1,158808397/3787396460,3881649/946849115,405047983/7574792920,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.3,1,7,1,1,agreement,1,158808397/3787396460,3881649/946849115,405047983/7574792920,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.3,2,7,1,1,agreement,1,158808397/3787396460,3881649/946849115,405047983/7574792920,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.3,3,7,1,1,agreement,1,158808397/3787396460,3881649/946849115,405047983/7574792920,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.3,0,7,1,1,agreement,1,26819061/1131701047,-4895224/1131701047,194763872/5658505235,unresolved,withheld_correct,0,0,0,1,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.3,1,7,1,1,agreement,1,26819061/1131701047,3605635/2263402094,194763872/5658505235,A,certified_win,0,0,0,0,0,1,"[[[5,6],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.3,2,7,1,1,agreement,1,26819061/1131701047,3605635/2263402094,194763872/5658505235,A,certified_win,0,0,0,0,0,1,"[[[5,6],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.3,3,7,1,1,agreement,1,26819061/1131701047,3605635/2263402094,194763872/5658505235,A,certified_win,0,0,0,0,0,1,"[[[5,6],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.4,0,3,1,1,agreement,1,141444301/665963453,2712637/68892771,1709107543/5993671077,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.4,1,3,1,1,agreement,1,141444301/665963453,2712637/68892771,1709107543/5993671077,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.4,2,3,1,1,agreement,1,141444301/665963453,2712637/68892771,1709107543/5993671077,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.4,3,3,1,1,agreement,1,141444301/665963453,2712637/68892771,1709107543/5993671077,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.4,0,3,1,1,agreement,1,48564763/200240334,4443517/128725929,843061115/2703244509,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.4,1,3,1,1,agreement,1,48564763/200240334,4443517/128725929,843061115/2703244509,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.4,2,3,1,1,agreement,1,48564763/200240334,4443517/128725929,843061115/2703244509,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.4,3,3,1,1,agreement,1,48564763/200240334,4443517/128725929,843061115/2703244509,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.4,0,3,1,1,agreement,1,582966961/2193617712,54521849/1096808856,370470691/1096808856,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.4,1,3,1,1,agreement,1,582966961/2193617712,54521849/1096808856,370470691/1096808856,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.4,2,3,1,1,agreement,1,582966961/2193617712,54521849/1096808856,370470691/1096808856,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.4,3,3,1,1,agreement,1,582966961/2193617712,54521849/1096808856,370470691/1096808856,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.5,0,10,-1,1,opposing_signs,1,236152151/1599147508,-525130511/9994671925,2451357761/11993606310,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.5,1,10,-1,1,opposing_signs,1,236152151/1599147508,-525130511/9994671925,2451357761/11993606310,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,2],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.5,2,10,-1,1,opposing_signs,1,236152151/1599147508,-525130511/9994671925,2451357761/11993606310,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,2],""DIFFERENT""],[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.5,3,10,-1,1,opposing_signs,1,236152151/1599147508,-525130511/9994671925,2451357761/11993606310,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,2],""DIFFERENT""],[[0,3],""DIFFERENT""],[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.5,0,10,-1,1,opposing_signs,1,194036305/972934189,-638990279/9729341890,860236154/2918802567,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.5,1,10,-1,1,opposing_signs,1,194036305/972934189,-638990279/9729341890,194036305/972934189,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,1],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.5,2,10,-1,1,opposing_signs,1,194036305/972934189,-638990279/9729341890,194036305/972934189,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,1],""SAME""],[[0,2],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.5,3,10,-1,1,opposing_signs,1,194036305/972934189,-638990279/9729341890,194036305/972934189,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,1],""SAME""],[[0,2],""DIFFERENT""],[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.5,0,10,-1,1,opposing_signs,1,1097223887/4104000784,-50541399/1282500245,2215966327/6156001176,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.5,1,10,-1,1,opposing_signs,1,1097223887/4104000784,-50541399/1282500245,2215966327/6156001176,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,2],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.5,2,10,-1,1,opposing_signs,1,1097223887/4104000784,-50541399/1282500245,2215966327/6156001176,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,2],""DIFFERENT""],[[0,3],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.5,3,10,-1,1,opposing_signs,1,1097223887/4104000784,-50541399/1282500245,2215966327/6156001176,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,2],""DIFFERENT""],[[0,3],""DIFFERENT""],[[0,4],""DIFFERENT""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.8,0,18,-1,1,opposing_signs,-1,-82006271/4972387954,-314915474/7458581931,2619043241/4972387954,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.8,1,18,-1,1,opposing_signs,-1,-82006271/4972387954,-314915474/7458581931,4369468329/9944775908,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,5],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.8,2,18,-1,1,opposing_signs,-1,-82006271/4972387954,-314915474/7458581931,2543156809/7458581931,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,5],""SAME""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.8,3,18,-1,1,opposing_signs,-1,-82006271/4972387954,-314915474/7458581931,1160185053/4972387954,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,5],""SAME""],[[0,1],""SAME""],[[0,3],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.8,0,18,-1,1,opposing_signs,-1,-27550155/1674927304,-161794487/3768586434,221700551/628097739,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.8,1,18,-1,1,opposing_signs,-1,-27550155/1674927304,-161794487/3768586434,300494795/1256195478,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,2],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.8,2,18,-1,1,opposing_signs,-1,-27550155/1674927304,-161794487/3768586434,1096903279/5024781912,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,2],""SAME""],[[0,4],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.8,3,18,-1,1,opposing_signs,-1,-27550155/1674927304,-161794487/3768586434,115276367/628097739,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,2],""SAME""],[[0,4],""SAME""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.8,0,18,-1,1,opposing_signs,-1,-78010989/4919993996,-150754772/3689995497,1303251077/2459996998,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.8,1,18,-1,1,opposing_signs,-1,-78010989/4919993996,-150754772/3689995497,2148452655/4919993996,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,5],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.8,2,18,-1,1,opposing_signs,-1,-78010989/4919993996,-150754772/3689995497,1268309047/3689995497,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,5],""SAME""],[[0,1],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.8,3,18,-1,1,opposing_signs,-1,-78010989/4919993996,-150754772/3689995497,280319670/1229998499,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,5],""SAME""],[[0,1],""SAME""],[[0,3],""SAME""]]"
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.9,0,4,1,1,agreement,1,27780362/2482398661,27780362/2482398661,92728660/2482398661,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.9,1,4,1,1,agreement,1,27780362/2482398661,27780362/2482398661,92728660/2482398661,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.9,2,4,1,1,agreement,1,27780362/2482398661,27780362/2482398661,92728660/2482398661,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Median,python-dotenv,python-dotenv.9,3,4,1,1,agreement,1,27780362/2482398661,27780362/2482398661,92728660/2482398661,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.9,0,4,1,1,agreement,1,20575231/4863159544,20575231/4863159544,104899307/3647369658,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.9,1,4,1,1,agreement,1,20575231/4863159544,20575231/4863159544,104899307/3647369658,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.9,2,4,1,1,agreement,1,20575231/4863159544,20575231/4863159544,104899307/3647369658,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 1,python-dotenv,python-dotenv.9,3,4,1,1,agreement,1,20575231/4863159544,20575231/4863159544,104899307/3647369658,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.9,0,4,1,1,agreement,1,40828063/1688811700,40828063/1688811700,266036729/5066435100,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.9,1,4,1,1,agreement,1,40828063/1688811700,40828063/1688811700,266036729/5066435100,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.9,2,4,1,1,agreement,1,40828063/1688811700,40828063/1688811700,266036729/5066435100,A,certified_win,0,0,0,0,0,0,[]
+F05_reconstructed,base,Additional,QTF,APFDc,Run 2,python-dotenv,python-dotenv.9,3,4,1,1,agreement,1,40828063/1688811700,40828063/1688811700,266036729/5066435100,A,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.2,0,5,-1,-1,agreement,-1,-11918168831/41904425608,-3292059069/10476106402,-3651511789/41904425608,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.2,1,5,-1,-1,agreement,-1,-11918168831/41904425608,-3292059069/10476106402,-3651511789/41904425608,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.2,2,5,-1,-1,agreement,-1,-11918168831/41904425608,-3292059069/10476106402,-3651511789/41904425608,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.2,3,5,-1,-1,agreement,-1,-11918168831/41904425608,-3292059069/10476106402,-3651511789/41904425608,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.2,0,5,-1,-1,agreement,-1,-5971740089/20470483140,-9897944561/30705724710,-1840402807/20470483140,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.2,1,5,-1,-1,agreement,-1,-5971740089/20470483140,-9897944561/30705724710,-1840402807/20470483140,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.2,2,5,-1,-1,agreement,-1,-5971740089/20470483140,-9897944561/30705724710,-1840402807/20470483140,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.2,3,5,-1,-1,agreement,-1,-5971740089/20470483140,-9897944561/30705724710,-1840402807/20470483140,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.2,0,5,-1,-1,agreement,-1,-2971482059/10716971234,-9849898463/32150913702,-1809864303/21433942468,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.2,1,5,-1,-1,agreement,-1,-2971482059/10716971234,-9849898463/32150913702,-1809864303/21433942468,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.2,2,5,-1,-1,agreement,-1,-2971482059/10716971234,-9849898463/32150913702,-1809864303/21433942468,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.2,3,5,-1,-1,agreement,-1,-2971482059/10716971234,-9849898463/32150913702,-1809864303/21433942468,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.3,0,7,-1,-1,agreement,-1,-1820586344/19958063797,-34806826797/99790318985,-2923222277/39916127594,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.3,1,7,-1,-1,agreement,-1,-1820586344/19958063797,-34806826797/99790318985,-2923222277/39916127594,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.3,2,7,-1,-1,agreement,-1,-1820586344/19958063797,-34806826797/99790318985,-2923222277/39916127594,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.3,3,7,-1,-1,agreement,-1,-1820586344/19958063797,-34806826797/99790318985,-2923222277/39916127594,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.3,0,7,-1,-1,agreement,-1,-3513687773/40357143256,-34810136493/100892858140,-721081951/10089285814,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.3,1,7,-1,-1,agreement,-1,-3513687773/40357143256,-34810136493/100892858140,-721081951/10089285814,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.3,2,7,-1,-1,agreement,-1,-3513687773/40357143256,-34810136493/100892858140,-721081951/10089285814,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.3,3,7,-1,-1,agreement,-1,-3513687773/40357143256,-34810136493/100892858140,-721081951/10089285814,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.3,0,7,-1,-1,agreement,-1,-3688423895/39475111932,-3433229584/9868777983,-1476110465/19737555966,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.3,1,7,-1,-1,agreement,-1,-3688423895/39475111932,-3433229584/9868777983,-1476110465/19737555966,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.3,2,7,-1,-1,agreement,-1,-3688423895/39475111932,-3433229584/9868777983,-1476110465/19737555966,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.3,3,7,-1,-1,agreement,-1,-3688423895/39475111932,-3433229584/9868777983,-1476110465/19737555966,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.4,0,5,-1,-1,agreement,-1,-4759398231/20667099415,-40948610042/62001298245,-298286078/4133419883,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.4,1,5,-1,-1,agreement,-1,-4759398231/20667099415,-40948610042/62001298245,-298286078/4133419883,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.4,2,5,-1,-1,agreement,-1,-4759398231/20667099415,-40948610042/62001298245,-298286078/4133419883,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.4,3,5,-1,-1,agreement,-1,-4759398231/20667099415,-40948610042/62001298245,-298286078/4133419883,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.4,0,5,-1,-1,agreement,-1,-9374069749/41430527760,-5125974547/7768223955,-1473585277/20715263880,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.4,1,5,-1,-1,agreement,-1,-9374069749/41430527760,-5125974547/7768223955,-1473585277/20715263880,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.4,2,5,-1,-1,agreement,-1,-9374069749/41430527760,-5125974547/7768223955,-1473585277/20715263880,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.4,3,5,-1,-1,agreement,-1,-9374069749/41430527760,-5125974547/7768223955,-1473585277/20715263880,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.4,0,5,-1,-1,agreement,-1,-9656438851/41237869900,-20461435913/30928402425,-1494542107/20618934950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.4,1,5,-1,-1,agreement,-1,-9656438851/41237869900,-20461435913/30928402425,-1494542107/20618934950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.4,2,5,-1,-1,agreement,-1,-9656438851/41237869900,-20461435913/30928402425,-1494542107/20618934950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.4,3,5,-1,-1,agreement,-1,-9656438851/41237869900,-20461435913/30928402425,-1494542107/20618934950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.5,0,5,-1,-1,agreement,-1,-13429538519/39929613120,-44546627333/79859226240,-1222654931/13309871040,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.5,1,5,-1,-1,agreement,-1,-13429538519/39929613120,-44546627333/79859226240,-1222654931/13309871040,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.5,2,5,-1,-1,agreement,-1,-13429538519/39929613120,-44546627333/79859226240,-1222654931/13309871040,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.5,3,5,-1,-1,agreement,-1,-13429538519/39929613120,-44546627333/79859226240,-1222654931/13309871040,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.5,0,5,-1,-1,agreement,-1,-1659110452/4928128791,-43885796119/78850060656,-946279889/9856257582,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.5,1,5,-1,-1,agreement,-1,-1659110452/4928128791,-43885796119/78850060656,-946279889/9856257582,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.5,2,5,-1,-1,agreement,-1,-1659110452/4928128791,-43885796119/78850060656,-946279889/9856257582,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.5,3,5,-1,-1,agreement,-1,-1659110452/4928128791,-43885796119/78850060656,-946279889/9856257582,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.5,0,5,-1,-1,agreement,-1,-1235823133/3675835992,-4104084419/7351671984,-294875569/3369516326,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.5,1,5,-1,-1,agreement,-1,-1235823133/3675835992,-4104084419/7351671984,-294875569/3369516326,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.5,2,5,-1,-1,agreement,-1,-1235823133/3675835992,-4104084419/7351671984,-294875569/3369516326,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.5,3,5,-1,-1,agreement,-1,-1235823133/3675835992,-4104084419/7351671984,-294875569/3369516326,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.6,0,6,-1,-1,agreement,-1,-26708789491/79297485888,-21768085393/39648742944,-1221241837/13216247648,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.6,1,6,-1,-1,agreement,-1,-26708789491/79297485888,-21768085393/39648742944,-1221241837/13216247648,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.6,2,6,-1,-1,agreement,-1,-26708789491/79297485888,-21768085393/39648742944,-1221241837/13216247648,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.6,3,6,-1,-1,agreement,-1,-26708789491/79297485888,-21768085393/39648742944,-1221241837/13216247648,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.6,0,6,-1,-1,agreement,-1,-13232221823/39303443900,-3220398859/5895516585,-179578916/1965172195,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.6,1,6,-1,-1,agreement,-1,-13232221823/39303443900,-3220398859/5895516585,-179578916/1965172195,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.6,2,6,-1,-1,agreement,-1,-13232221823/39303443900,-3220398859/5895516585,-179578916/1965172195,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.6,3,6,-1,-1,agreement,-1,-13232221823/39303443900,-3220398859/5895516585,-179578916/1965172195,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.6,0,6,-1,-1,agreement,-1,-6735056343/19997020994,-11007530207/19997020994,-1858183859/19997020994,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.6,1,6,-1,-1,agreement,-1,-6735056343/19997020994,-11007530207/19997020994,-1858183859/19997020994,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.6,2,6,-1,-1,agreement,-1,-6735056343/19997020994,-11007530207/19997020994,-1858183859/19997020994,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.6,3,6,-1,-1,agreement,-1,-6735056343/19997020994,-11007530207/19997020994,-1858183859/19997020994,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.7,0,8,-1,-1,agreement,-1,-6981073291/80960250548,-6565509369/20240062637,-2814393161/40480125274,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.7,1,8,-1,-1,agreement,-1,-6981073291/80960250548,-6565509369/20240062637,-2814393161/40480125274,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.7,2,8,-1,-1,agreement,-1,-6981073291/80960250548,-6565509369/20240062637,-2814393161/40480125274,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.7,3,8,-1,-1,agreement,-1,-6981073291/80960250548,-6565509369/20240062637,-2814393161/40480125274,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.7,0,8,-1,-1,agreement,-1,-3571616443/40402188672,-26534199001/80804377344,-487167683/6733698112,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.7,1,8,-1,-1,agreement,-1,-3571616443/40402188672,-26534199001/80804377344,-487167683/6733698112,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.7,2,8,-1,-1,agreement,-1,-3571616443/40402188672,-26534199001/80804377344,-487167683/6733698112,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.7,3,8,-1,-1,agreement,-1,-3571616443/40402188672,-26534199001/80804377344,-487167683/6733698112,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.7,0,8,-1,-1,agreement,-1,-3414122127/40558061876,-25970586635/81116123752,-2693692981/40558061876,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.7,1,8,-1,-1,agreement,-1,-3414122127/40558061876,-25970586635/81116123752,-2693692981/40558061876,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.7,2,8,-1,-1,agreement,-1,-3414122127/40558061876,-25970586635/81116123752,-2693692981/40558061876,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.7,3,8,-1,-1,agreement,-1,-3414122127/40558061876,-25970586635/81116123752,-2693692981/40558061876,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.9,0,5,-1,-1,agreement,-1,-15789008569/68301288240,-53359463641/102451932360,-538586281/8537661030,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.9,1,5,-1,-1,agreement,-1,-15789008569/68301288240,-53359463641/102451932360,-538586281/8537661030,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.9,2,5,-1,-1,agreement,-1,-15789008569/68301288240,-53359463641/102451932360,-538586281/8537661030,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,soupsieve,soupsieve.9,3,5,-1,-1,agreement,-1,-15789008569/68301288240,-53359463641/102451932360,-538586281/8537661030,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.9,0,5,-1,-1,agreement,-1,-8247030799/34597025924,-13614495131/25947769443,-1148401037/17298512962,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.9,1,5,-1,-1,agreement,-1,-8247030799/34597025924,-13614495131/25947769443,-1148401037/17298512962,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.9,2,5,-1,-1,agreement,-1,-8247030799/34597025924,-13614495131/25947769443,-1148401037/17298512962,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,soupsieve,soupsieve.9,3,5,-1,-1,agreement,-1,-8247030799/34597025924,-13614495131/25947769443,-1148401037/17298512962,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.9,0,5,-1,-1,agreement,-1,-7547896241/33704262316,-17434328319/33704262316,-1051469377/33704262316,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.9,1,5,-1,-1,agreement,-1,-7547896241/33704262316,-17434328319/33704262316,-1051469377/33704262316,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.9,2,5,-1,-1,agreement,-1,-7547896241/33704262316,-17434328319/33704262316,-1051469377/33704262316,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,soupsieve,soupsieve.9,3,5,-1,-1,agreement,-1,-7547896241/33704262316,-17434328319/33704262316,-1051469377/33704262316,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.1,0,5,-1,-1,agreement,-1,-2031989249/2471472070,-2031989249/2471472070,-4815352927/5931532968,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.1,1,5,-1,-1,agreement,-1,-2031989249/2471472070,-2031989249/2471472070,-4815352927/5931532968,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.1,2,5,-1,-1,agreement,-1,-2031989249/2471472070,-2031989249/2471472070,-4815352927/5931532968,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.1,3,5,-1,-1,agreement,-1,-2031989249/2471472070,-2031989249/2471472070,-4815352927/5931532968,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.1,0,5,-1,-1,agreement,-1,-2043951287/2411015098,-2043951287/2411015098,-2015916447/2411015098,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.1,1,5,-1,-1,agreement,-1,-2043951287/2411015098,-2043951287/2411015098,-2015916447/2411015098,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.1,2,5,-1,-1,agreement,-1,-2043951287/2411015098,-2043951287/2411015098,-2015916447/2411015098,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.1,3,5,-1,-1,agreement,-1,-2043951287/2411015098,-2043951287/2411015098,-2015916447/2411015098,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.1,0,5,-1,-1,agreement,-1,-12119961623/15191574252,-12119961623/15191574252,-11972108101/15191574252,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.1,1,5,-1,-1,agreement,-1,-12119961623/15191574252,-12119961623/15191574252,-11972108101/15191574252,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.1,2,5,-1,-1,agreement,-1,-12119961623/15191574252,-12119961623/15191574252,-11972108101/15191574252,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.1,3,5,-1,-1,agreement,-1,-12119961623/15191574252,-12119961623/15191574252,-11972108101/15191574252,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.3,0,2,-1,-1,agreement,-1,-7166936407/12956012568,-7166936407/12956012568,-1832650313/12956012568,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.3,1,2,-1,-1,agreement,-1,-7166936407/12956012568,-7166936407/12956012568,-1832650313/12956012568,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.3,2,2,-1,-1,agreement,-1,-7166936407/12956012568,-7166936407/12956012568,-1832650313/12956012568,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.3,3,2,-1,-1,agreement,-1,-7166936407/12956012568,-7166936407/12956012568,-1832650313/12956012568,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.3,0,2,-1,-1,agreement,-1,-3516951963/6414818324,-3516951963/6414818324,-870323523/6414818324,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.3,1,2,-1,-1,agreement,-1,-3516951963/6414818324,-3516951963/6414818324,-870323523/6414818324,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.3,2,2,-1,-1,agreement,-1,-3516951963/6414818324,-3516951963/6414818324,-870323523/6414818324,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.3,3,2,-1,-1,agreement,-1,-3516951963/6414818324,-3516951963/6414818324,-870323523/6414818324,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.3,0,2,-1,-1,agreement,-1,-3640466087/6541194244,-3640466087/6541194244,-27685103/192388066,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.3,1,2,-1,-1,agreement,-1,-3640466087/6541194244,-3640466087/6541194244,-27685103/192388066,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.3,2,2,-1,-1,agreement,-1,-3640466087/6541194244,-3640466087/6541194244,-27685103/192388066,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.3,3,2,-1,-1,agreement,-1,-3640466087/6541194244,-3640466087/6541194244,-27685103/192388066,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.4,0,2,-1,-1,agreement,-1,-1895567944/3196858491,-1895567944/3196858491,-2818270195/12787433964,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.4,1,2,-1,-1,agreement,-1,-1895567944/3196858491,-1895567944/3196858491,-2818270195/12787433964,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.4,2,2,-1,-1,agreement,-1,-1895567944/3196858491,-1895567944/3196858491,-2818270195/12787433964,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.4,3,2,-1,-1,agreement,-1,-1895567944/3196858491,-1895567944/3196858491,-2818270195/12787433964,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.4,0,2,-1,-1,agreement,-1,-3917140419/6588618974,-3917140419/6588618974,-1514094789/6588618974,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.4,1,2,-1,-1,agreement,-1,-3917140419/6588618974,-3917140419/6588618974,-1514094789/6588618974,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.4,2,2,-1,-1,agreement,-1,-3917140419/6588618974,-3917140419/6588618974,-1514094789/6588618974,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.4,3,2,-1,-1,agreement,-1,-3917140419/6588618974,-3917140419/6588618974,-1514094789/6588618974,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.4,0,2,-1,-1,agreement,-1,-3663125281/6198814990,-3663125281/6198814990,-654217759/3099407495,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.4,1,2,-1,-1,agreement,-1,-3663125281/6198814990,-3663125281/6198814990,-654217759/3099407495,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.4,2,2,-1,-1,agreement,-1,-3663125281/6198814990,-3663125281/6198814990,-654217759/3099407495,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.4,3,2,-1,-1,agreement,-1,-3663125281/6198814990,-3663125281/6198814990,-654217759/3099407495,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.5,0,2,-1,-1,agreement,-1,-701437241/739513344,-5996293235/6285863424,-701437241/739513344,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.5,1,2,-1,-1,agreement,-1,-701437241/739513344,-5996293235/6285863424,-701437241/739513344,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.5,2,2,-1,-1,agreement,-1,-701437241/739513344,-5996293235/6285863424,-701437241/739513344,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.5,3,2,-1,-1,agreement,-1,-701437241/739513344,-5996293235/6285863424,-701437241/739513344,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.5,0,2,-1,-1,agreement,-1,-2964543255/3123842407,-5964255895/6247684814,-2964543255/3123842407,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.5,1,2,-1,-1,agreement,-1,-2964543255/3123842407,-5964255895/6247684814,-2964543255/3123842407,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.5,2,2,-1,-1,agreement,-1,-2964543255/3123842407,-5964255895/6247684814,-2964543255/3123842407,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.5,3,2,-1,-1,agreement,-1,-2964543255/3123842407,-5964255895/6247684814,-2964543255/3123842407,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.5,0,2,-1,-1,agreement,-1,-5990406783/6324042034,-6021660175/6324042034,-5990406783/6324042034,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.5,1,2,-1,-1,agreement,-1,-5990406783/6324042034,-6021660175/6324042034,-5990406783/6324042034,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.5,2,2,-1,-1,agreement,-1,-5990406783/6324042034,-6021660175/6324042034,-5990406783/6324042034,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.5,3,2,-1,-1,agreement,-1,-5990406783/6324042034,-6021660175/6324042034,-5990406783/6324042034,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.6,0,2,-1,-1,agreement,-1,-3434973221/7506284873,-3434973221/7506284873,-2061245755/15012569746,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.6,1,2,-1,-1,agreement,-1,-3434973221/7506284873,-3434973221/7506284873,-2061245755/15012569746,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.6,2,2,-1,-1,agreement,-1,-3434973221/7506284873,-3434973221/7506284873,-2061245755/15012569746,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.6,3,2,-1,-1,agreement,-1,-3434973221/7506284873,-3434973221/7506284873,-2061245755/15012569746,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.6,0,2,-1,-1,agreement,-1,-473770717/1084789184,-473770717/1084789184,-870626249/7593524288,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.6,1,2,-1,-1,agreement,-1,-473770717/1084789184,-473770717/1084789184,-870626249/7593524288,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.6,2,2,-1,-1,agreement,-1,-473770717/1084789184,-473770717/1084789184,-870626249/7593524288,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.6,3,2,-1,-1,agreement,-1,-473770717/1084789184,-473770717/1084789184,-870626249/7593524288,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.6,0,2,-1,-1,agreement,-1,-1754367376/3709522729,-1754367376/3709522729,-566043905/3709522729,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.6,1,2,-1,-1,agreement,-1,-1754367376/3709522729,-1754367376/3709522729,-566043905/3709522729,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.6,2,2,-1,-1,agreement,-1,-1754367376/3709522729,-1754367376/3709522729,-566043905/3709522729,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.6,3,2,-1,-1,agreement,-1,-1754367376/3709522729,-1754367376/3709522729,-566043905/3709522729,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.7,0,2,-1,-1,agreement,-1,-4972539413/14578370638,-4972539413/14578370638,-956559586/7289185319,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.7,1,2,-1,-1,agreement,-1,-4972539413/14578370638,-4972539413/14578370638,-956559586/7289185319,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.7,2,2,-1,-1,agreement,-1,-4972539413/14578370638,-4972539413/14578370638,-956559586/7289185319,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.7,3,2,-1,-1,agreement,-1,-4972539413/14578370638,-4972539413/14578370638,-956559586/7289185319,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.7,0,2,-1,-1,agreement,-1,-2474413099/7218404902,-2474413099/7218404902,-464409940/3609202451,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.7,1,2,-1,-1,agreement,-1,-2474413099/7218404902,-2474413099/7218404902,-464409940/3609202451,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.7,2,2,-1,-1,agreement,-1,-2474413099/7218404902,-2474413099/7218404902,-464409940/3609202451,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.7,3,2,-1,-1,agreement,-1,-2474413099/7218404902,-2474413099/7218404902,-464409940/3609202451,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.7,0,2,-1,-1,agreement,-1,-312167921/919995717,-312167921/919995717,-40947225/306665239,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.7,1,2,-1,-1,agreement,-1,-312167921/919995717,-312167921/919995717,-40947225/306665239,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.7,2,2,-1,-1,agreement,-1,-312167921/919995717,-312167921/919995717,-40947225/306665239,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.7,3,2,-1,-1,agreement,-1,-312167921/919995717,-312167921/919995717,-40947225/306665239,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.9,0,4,-1,-1,agreement,-1,-7163253/14848036,-7163253/14848036,-20314037/12182813538,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.9,1,4,-1,-1,agreement,-1,-7163253/14848036,-7163253/14848036,-20314037/12182813538,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.9,2,4,-1,-1,agreement,-1,-7163253/14848036,-7163253/14848036,-20314037/12182813538,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,rich,rich.9,3,4,-1,-1,agreement,-1,-7163253/14848036,-7163253/14848036,-20314037/12182813538,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.9,0,4,-1,-1,agreement,-1,-2938905647/6097243586,-2938905647/6097243586,-2445743/3048621793,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.9,1,4,-1,-1,agreement,-1,-2938905647/6097243586,-2938905647/6097243586,-2445743/3048621793,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.9,2,4,-1,-1,agreement,-1,-2938905647/6097243586,-2938905647/6097243586,-2445743/3048621793,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,rich,rich.9,3,4,-1,-1,agreement,-1,-2938905647/6097243586,-2938905647/6097243586,-2445743/3048621793,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.9,0,4,-1,-1,agreement,-1,-5870783469/12171139904,-5870783469/12171139904,-13511441/6085569952,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.9,1,4,-1,-1,agreement,-1,-5870783469/12171139904,-5870783469/12171139904,-13511441/6085569952,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.9,2,4,-1,-1,agreement,-1,-5870783469/12171139904,-5870783469/12171139904,-13511441/6085569952,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,rich,rich.9,3,4,-1,-1,agreement,-1,-5870783469/12171139904,-5870783469/12171139904,-13511441/6085569952,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.0,0,5,-1,-1,agreement,-1,-1990313680/3002822063,-12807039292/15014110315,-1184080509/3002822063,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.0,1,5,-1,-1,agreement,-1,-1990313680/3002822063,-12807039292/15014110315,-1184080509/3002822063,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.0,2,5,-1,-1,agreement,-1,-1990313680/3002822063,-12807039292/15014110315,-1184080509/3002822063,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.0,3,5,-1,-1,agreement,-1,-1990313680/3002822063,-12807039292/15014110315,-1184080509/3002822063,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.0,0,5,-1,-1,agreement,-1,-496496099/749119584,-1064814041/1248532640,-590962943/1498239168,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.0,1,5,-1,-1,agreement,-1,-496496099/749119584,-1064814041/1248532640,-590962943/1498239168,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.0,2,5,-1,-1,agreement,-1,-496496099/749119584,-1064814041/1248532640,-590962943/1498239168,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.0,3,5,-1,-1,agreement,-1,-496496099/749119584,-1064814041/1248532640,-590962943/1498239168,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.0,0,5,-1,-1,agreement,-1,-1994208707/3009165790,-1283302251/1504582895,-118631113/300916579,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.0,1,5,-1,-1,agreement,-1,-1994208707/3009165790,-1283302251/1504582895,-118631113/300916579,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.0,2,5,-1,-1,agreement,-1,-1994208707/3009165790,-1283302251/1504582895,-118631113/300916579,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.0,3,5,-1,-1,agreement,-1,-1994208707/3009165790,-1283302251/1504582895,-118631113/300916579,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.1,0,2,-1,-1,agreement,-1,-3945471221/6025323200,-3945471221/6025323200,-1101631253/3012661600,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.1,1,2,-1,-1,agreement,-1,-3945471221/6025323200,-3945471221/6025323200,-1101631253/3012661600,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.1,2,2,-1,-1,agreement,-1,-3945471221/6025323200,-3945471221/6025323200,-1101631253/3012661600,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.1,3,2,-1,-1,agreement,-1,-3945471221/6025323200,-3945471221/6025323200,-1101631253/3012661600,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.1,0,2,-1,-1,agreement,-1,-992993654/1514444489,-992993654/1514444489,-558531546/1514444489,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.1,1,2,-1,-1,agreement,-1,-992993654/1514444489,-992993654/1514444489,-558531546/1514444489,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.1,2,2,-1,-1,agreement,-1,-992993654/1514444489,-992993654/1514444489,-558531546/1514444489,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.1,3,2,-1,-1,agreement,-1,-992993654/1514444489,-992993654/1514444489,-558531546/1514444489,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.1,0,2,-1,-1,agreement,-1,-980974980/1498217111,-980974980/1498217111,-545786809/1498217111,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.1,1,2,-1,-1,agreement,-1,-980974980/1498217111,-980974980/1498217111,-545786809/1498217111,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.1,2,2,-1,-1,agreement,-1,-980974980/1498217111,-980974980/1498217111,-545786809/1498217111,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.1,3,2,-1,-1,agreement,-1,-980974980/1498217111,-980974980/1498217111,-545786809/1498217111,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.2,0,3,-1,-1,agreement,-1,-7439684143/12484249816,-6593048821/9363187362,-1610070519/6242124908,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.2,1,3,-1,-1,agreement,-1,-7439684143/12484249816,-6593048821/9363187362,-1610070519/6242124908,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.2,2,3,-1,-1,agreement,-1,-7439684143/12484249816,-6593048821/9363187362,-1610070519/6242124908,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.2,3,3,-1,-1,agreement,-1,-7439684143/12484249816,-6593048821/9363187362,-1610070519/6242124908,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.2,0,3,-1,-1,agreement,-1,-1942804085/3252486696,-3446499767/4878730044,-420446671/1626243348,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.2,1,3,-1,-1,agreement,-1,-1942804085/3252486696,-3446499767/4878730044,-420446671/1626243348,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.2,2,3,-1,-1,agreement,-1,-1942804085/3252486696,-3446499767/4878730044,-420446671/1626243348,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.2,3,3,-1,-1,agreement,-1,-1942804085/3252486696,-3446499767/4878730044,-420446671/1626243348,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.2,0,3,-1,-1,agreement,-1,-3567770321/5979276424,-525549473/747409553,-779869929/2989638212,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.2,1,3,-1,-1,agreement,-1,-3567770321/5979276424,-525549473/747409553,-779869929/2989638212,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.2,2,3,-1,-1,agreement,-1,-3567770321/5979276424,-525549473/747409553,-779869929/2989638212,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.2,3,3,-1,-1,agreement,-1,-3567770321/5979276424,-525549473/747409553,-779869929/2989638212,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.3,0,5,-1,-1,agreement,-1,-2783888095/2964167759,-1652090635/1693810148,-2783888095/2964167759,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.3,1,5,-1,-1,agreement,-1,-2783888095/2964167759,-1652090635/1693810148,-2783888095/2964167759,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.3,2,5,-1,-1,agreement,-1,-2783888095/2964167759,-1652090635/1693810148,-2783888095/2964167759,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.3,3,5,-1,-1,agreement,-1,-2783888095/2964167759,-1652090635/1693810148,-2783888095/2964167759,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.3,0,5,-1,-1,agreement,-1,-902562879/957824258,-1869424097/1915648516,-902562879/957824258,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.3,1,5,-1,-1,agreement,-1,-902562879/957824258,-1869424097/1915648516,-902562879/957824258,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.3,2,5,-1,-1,agreement,-1,-902562879/957824258,-1869424097/1915648516,-902562879/957824258,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.3,3,5,-1,-1,agreement,-1,-902562879/957824258,-1869424097/1915648516,-902562879/957824258,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.3,0,5,-1,-1,agreement,-1,-2859729543/3054862744,-2977579879/3054862744,-2859729543/3054862744,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.3,1,5,-1,-1,agreement,-1,-2859729543/3054862744,-2977579879/3054862744,-2859729543/3054862744,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.3,2,5,-1,-1,agreement,-1,-2859729543/3054862744,-2977579879/3054862744,-2859729543/3054862744,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.3,3,5,-1,-1,agreement,-1,-2859729543/3054862744,-2977579879/3054862744,-2859729543/3054862744,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.4,0,7,-1,-1,agreement,-1,-4523090027/6656666012,-28719904307/33283330060,-2940084357/6656666012,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.4,1,7,-1,-1,agreement,-1,-4523090027/6656666012,-28719904307/33283330060,-2940084357/6656666012,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.4,2,7,-1,-1,agreement,-1,-4523090027/6656666012,-28719904307/33283330060,-2940084357/6656666012,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.4,3,7,-1,-1,agreement,-1,-4523090027/6656666012,-28719904307/33283330060,-2940084357/6656666012,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.4,0,7,-1,-1,agreement,-1,-987398489/1503094167,-6422915788/7515470835,-1186225577/3006188334,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.4,1,7,-1,-1,agreement,-1,-987398489/1503094167,-6422915788/7515470835,-1186225577/3006188334,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.4,2,7,-1,-1,agreement,-1,-987398489/1503094167,-6422915788/7515470835,-1186225577/3006188334,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.4,3,7,-1,-1,agreement,-1,-987398489/1503094167,-6422915788/7515470835,-1186225577/3006188334,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.4,0,7,-1,-1,agreement,-1,-2547539211/3650477678,-15868047079/18252388390,-876175552/1825238839,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.4,1,7,-1,-1,agreement,-1,-2547539211/3650477678,-15868047079/18252388390,-876175552/1825238839,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.4,2,7,-1,-1,agreement,-1,-2547539211/3650477678,-15868047079/18252388390,-876175552/1825238839,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.4,3,7,-1,-1,agreement,-1,-2547539211/3650477678,-15868047079/18252388390,-876175552/1825238839,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.5,0,4,-1,-1,agreement,-1,-102889997/351743082,-4082602118/8969448591,-244565909/996605399,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.5,1,4,-1,-1,agreement,-1,-102889997/351743082,-4082602118/8969448591,-244565909/996605399,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.5,2,4,-1,-1,agreement,-1,-102889997/351743082,-4082602118/8969448591,-244565909/996605399,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.5,3,4,-1,-1,agreement,-1,-102889997/351743082,-4082602118/8969448591,-244565909/996605399,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.5,0,4,-1,-1,agreement,-1,-1637621997/5711422160,-1936597501/4283566620,-350366129/1427855540,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.5,1,4,-1,-1,agreement,-1,-1637621997/5711422160,-1936597501/4283566620,-350366129/1427855540,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.5,2,4,-1,-1,agreement,-1,-1637621997/5711422160,-1936597501/4283566620,-350366129/1427855540,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.5,3,4,-1,-1,agreement,-1,-1637621997/5711422160,-1936597501/4283566620,-350366129/1427855540,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.5,0,4,-1,-1,agreement,-1,-1874270201/6247842628,-2154515636/4685881971,-388452879/1561960657,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.5,1,4,-1,-1,agreement,-1,-1874270201/6247842628,-2154515636/4685881971,-388452879/1561960657,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.5,2,4,-1,-1,agreement,-1,-1874270201/6247842628,-2154515636/4685881971,-388452879/1561960657,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.5,3,4,-1,-1,agreement,-1,-1874270201/6247842628,-2154515636/4685881971,-388452879/1561960657,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.8,0,3,-1,-1,agreement,-1,-3185609311/5804854768,-6002532499/8707282152,-2604928/19094917,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.8,1,3,-1,-1,agreement,-1,-3185609311/5804854768,-6002532499/8707282152,-2604928/19094917,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.8,2,3,-1,-1,agreement,-1,-3185609311/5804854768,-6002532499/8707282152,-2604928/19094917,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.8,3,3,-1,-1,agreement,-1,-3185609311/5804854768,-6002532499/8707282152,-2604928/19094917,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.8,0,3,-1,-1,agreement,-1,-769004850/1395519341,-2889523958/4186558023,-195873231/1395519341,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.8,1,3,-1,-1,agreement,-1,-769004850/1395519341,-2889523958/4186558023,-195873231/1395519341,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.8,2,3,-1,-1,agreement,-1,-769004850/1395519341,-2889523958/4186558023,-195873231/1395519341,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.8,3,3,-1,-1,agreement,-1,-769004850/1395519341,-2889523958/4186558023,-195873231/1395519341,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.8,0,3,-1,-1,agreement,-1,-1646619707/3013816086,-1037679058/1506908043,-66529805/502302681,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.8,1,3,-1,-1,agreement,-1,-1646619707/3013816086,-1037679058/1506908043,-66529805/502302681,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.8,2,3,-1,-1,agreement,-1,-1646619707/3013816086,-1037679058/1506908043,-66529805/502302681,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.8,3,3,-1,-1,agreement,-1,-1646619707/3013816086,-1037679058/1506908043,-66529805/502302681,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.9,0,3,-1,-1,agreement,-1,-2276512489/11368983960,-651255571/1136898396,-272569712/1421122995,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.9,1,3,-1,-1,agreement,-1,-2276512489/11368983960,-651255571/1136898396,-272569712/1421122995,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.9,2,3,-1,-1,agreement,-1,-2276512489/11368983960,-651255571/1136898396,-272569712/1421122995,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,boltons,boltons.9,3,3,-1,-1,agreement,-1,-2276512489/11368983960,-651255571/1136898396,-272569712/1421122995,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.9,0,3,-1,-1,agreement,-1,-103847215/510537124,-805015659/1403977091,-270880090/1403977091,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.9,1,3,-1,-1,agreement,-1,-103847215/510537124,-805015659/1403977091,-270880090/1403977091,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.9,2,3,-1,-1,agreement,-1,-103847215/510537124,-805015659/1403977091,-270880090/1403977091,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,boltons,boltons.9,3,3,-1,-1,agreement,-1,-103847215/510537124,-805015659/1403977091,-270880090/1403977091,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.9,0,3,-1,-1,agreement,-1,-283146728/1438268899,-1645443431/2876537798,-268017608/1438268899,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.9,1,3,-1,-1,agreement,-1,-283146728/1438268899,-1645443431/2876537798,-268017608/1438268899,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.9,2,3,-1,-1,agreement,-1,-283146728/1438268899,-1645443431/2876537798,-268017608/1438268899,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,boltons,boltons.9,3,3,-1,-1,agreement,-1,-283146728/1438268899,-1645443431/2876537798,-268017608/1438268899,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.0,0,51,1,-1,opposing_signs,-1,-1166273414/9115482195,-63568932934/75962351625,6179083/9115482195,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.0,1,51,1,-1,opposing_signs,-1,-1166273414/9115482195,-181619491799/218771572680,6179083/9115482195,unresolved,opposing_signs,0,0,0,0,0,1,"[[[16,40],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.0,2,51,1,-1,opposing_signs,-1,-1166273414/9115482195,-34680469448/41931218097,6179083/9115482195,unresolved,opposing_signs,0,0,0,0,0,2,"[[[16,40],""SAME""],[[5,13],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.0,3,51,1,-1,opposing_signs,-1,-1166273414/9115482195,-172750172437/209656090485,6179083/9115482195,unresolved,opposing_signs,0,0,0,0,0,3,"[[[16,40],""SAME""],[[5,13],""SAME""],[[2,15],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.0,0,51,1,-1,opposing_signs,-1,-2191198145/18126547816,-38092148793/45316369540,14407221/9063273908,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.0,1,51,1,-1,opposing_signs,-1,-2191198145/18126547816,-181430155109/217518573792,14407221/9063273908,unresolved,opposing_signs,0,0,0,0,0,1,"[[[16,40],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.0,2,51,1,-1,opposing_signs,-1,-2191198145/18126547816,-173219577521/208455299884,14407221/9063273908,unresolved,opposing_signs,0,0,0,0,0,2,"[[[16,40],""SAME""],[[0,13],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.0,3,51,1,-1,opposing_signs,-1,-2191198145/18126547816,-172592299369/208455299884,14407221/9063273908,unresolved,opposing_signs,0,0,0,0,0,3,"[[[16,40],""SAME""],[[0,13],""SAME""],[[0,39],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.0,0,51,1,-1,opposing_signs,-1,-2455860477/18335380964,-168072032765/201689190604,3625903/9167690482,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.0,1,51,1,-1,opposing_signs,-1,-2455860477/18335380964,-174123167833/210856881086,3625903/9167690482,unresolved,opposing_signs,0,0,0,0,0,1,"[[[16,40],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.0,2,51,1,-1,opposing_signs,-1,-2455860477/18335380964,-173463821767/210856881086,3625903/9167690482,unresolved,opposing_signs,0,0,0,0,0,2,"[[[16,40],""SAME""],[[2,13],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.0,3,51,1,-1,opposing_signs,-1,-2455860477/18335380964,-172800614405/210856881086,3625903/9167690482,unresolved,opposing_signs,0,0,0,0,0,3,"[[[16,40],""SAME""],[[2,13],""SAME""],[[2,15],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.1,0,66,1,-1,opposing_signs,1,159715621/17546972394,-179064514336/219337154925,549381643/17546972394,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.1,1,66,1,-1,opposing_signs,1,159715621/17546972394,-3625088119/4595635627,549381643/17546972394,unresolved,opposing_signs,0,0,0,0,0,1,"[[[35,50],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.1,2,66,1,-1,opposing_signs,1,159715621/17546972394,-3625088119/4595635627,549381643/17546972394,unresolved,opposing_signs,0,0,0,0,0,2,"[[[35,50],""DIFFERENT""],[[35,55],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.1,3,66,1,-1,opposing_signs,1,159715621/17546972394,-227747990102/289525044501,288890435/11697981596,unresolved,opposing_signs,0,0,0,0,0,3,"[[[35,50],""DIFFERENT""],[[35,55],""DIFFERENT""],[[35,44],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.1,0,66,1,-1,opposing_signs,1,14572707/1461464150,-11767200271/14614641500,80195144/2192196225,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.1,1,66,1,-1,opposing_signs,1,14572707/1461464150,-52723746623/67958082975,80195144/2192196225,unresolved,opposing_signs,0,0,0,0,0,1,"[[[35,50],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.1,2,66,1,-1,opposing_signs,1,14572707/1461464150,-52723746623/67958082975,80195144/2192196225,unresolved,opposing_signs,0,0,0,0,0,2,"[[[35,50],""DIFFERENT""],[[35,55],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.1,3,66,1,-1,opposing_signs,1,14572707/1461464150,-17520359161/22652694325,261083941/8768784900,unresolved,opposing_signs,0,0,0,0,0,3,"[[[35,50],""DIFFERENT""],[[35,55],""DIFFERENT""],[[35,44],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.1,0,66,1,-1,opposing_signs,1,169925897/17556374988,-189411652835/228232874844,463922689/17556374988,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.1,1,66,1,-1,opposing_signs,1,169925897/17556374988,-24685414160/30723656229,463922689/17556374988,unresolved,opposing_signs,0,0,0,0,0,1,"[[[35,50],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.1,2,66,1,-1,opposing_signs,1,169925897/17556374988,-24685414160/30723656229,463922689/17556374988,unresolved,opposing_signs,0,0,0,0,0,2,"[[[35,50],""DIFFERENT""],[[35,55],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.1,3,66,1,-1,opposing_signs,1,169925897/17556374988,-119608932437/149229187398,19917343/975354166,unresolved,opposing_signs,0,0,0,0,0,3,"[[[35,50],""DIFFERENT""],[[35,55],""DIFFERENT""],[[35,44],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.2,0,58,1,-1,opposing_signs,-1,-4190831479/34612247432,-490819879453/571102082628,35920804/4326530929,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.2,1,58,1,-1,opposing_signs,-1,-4190831479/34612247432,-67858568291/79113708416,35920804/4326530929,unresolved,opposing_signs,0,0,0,0,0,1,"[[[9,20],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.2,2,58,1,-1,opposing_signs,-1,-4190831479/34612247432,-459226539563/536489835196,35920804/4326530929,unresolved,opposing_signs,0,0,0,0,0,2,"[[[9,20],""SAME""],[[2,8],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.2,3,58,1,-1,opposing_signs,-1,-4190831479/34612247432,-147829799701/173061237160,35920804/4326530929,unresolved,opposing_signs,0,0,0,0,0,3,"[[[9,20],""SAME""],[[2,8],""SAME""],[[2,6],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.2,0,58,1,-1,opposing_signs,-1,-1054117623/8756046406,-30057025771/35024185624,75419731/8756046406,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.2,1,58,1,-1,opposing_signs,-1,-1054117623/8756046406,-59991838375/70048371248,75419731/8756046406,unresolved,opposing_signs,0,0,0,0,0,1,"[[[8,20],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.2,2,58,1,-1,opposing_signs,-1,-1054117623/8756046406,-115990945383/135718719293,75419731/8756046406,unresolved,opposing_signs,0,0,0,0,0,2,"[[[8,20],""SAME""],[[2,9],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.2,3,58,1,-1,opposing_signs,-1,-1054117623/8756046406,-112008561797/131340696090,75419731/8756046406,unresolved,opposing_signs,0,0,0,0,0,3,"[[[8,20],""SAME""],[[2,9],""SAME""],[[2,8],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.2,0,58,1,-1,opposing_signs,-1,-515061479/4275038655,-58828025027/68400618480,66990059/8550077310,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.2,1,58,1,-1,opposing_signs,-1,-515061479/4275038655,-117434408893/136801236960,66990059/8550077310,unresolved,opposing_signs,0,0,0,0,0,1,"[[[9,20],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.2,2,58,1,-1,opposing_signs,-1,-515061479/4275038655,-365103817/426129255,66990059/8550077310,unresolved,opposing_signs,0,0,0,0,0,2,"[[[9,20],""SAME""],[[2,8],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.2,3,58,1,-1,opposing_signs,-1,-515061479/4275038655,-54831636361/64125579825,66990059/8550077310,unresolved,opposing_signs,0,0,0,0,0,3,"[[[9,20],""SAME""],[[2,8],""SAME""],[[2,6],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.4,0,49,1,-1,opposing_signs,-1,-2024551561/16850545318,-150332909285/185355998498,42087389/16850545318,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.4,1,49,1,-1,opposing_signs,-1,-2024551561/16850545318,-26971208905/33701090636,42087389/16850545318,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,22],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.4,2,49,1,-1,opposing_signs,-1,-2024551561/16850545318,-13273562147/16850545318,42087389/16850545318,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,22],""SAME""],[[0,23],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.4,3,49,1,-1,opposing_signs,-1,-2024551561/16850545318,-104241485167/134804362544,42087389/16850545318,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,22],""SAME""],[[0,23],""SAME""],[[0,20],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.4,0,49,1,-1,opposing_signs,-1,-1966922233/16788744924,-37773997484/46169048541,12619304/4197186231,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.4,1,49,1,-1,opposing_signs,-1,-1966922233/16788744924,-11298507981/13990620770,12619304/4197186231,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,22],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.4,2,49,1,-1,opposing_signs,-1,-1966922233/16788744924,-10011764816/12591558693,12619304/4197186231,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,22],""SAME""],[[0,23],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.4,3,49,1,-1,opposing_signs,-1,-1966922233/16788744924,-4370506137/5596248308,12619304/4197186231,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,22],""SAME""],[[0,23],""SAME""],[[0,20],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.4,0,49,1,-1,opposing_signs,-1,-2064259879/16912345712,-74800682601/93017901416,24835937/8456172856,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.4,1,49,1,-1,opposing_signs,-1,-2064259879/16912345712,-13418238757/16912345712,24835937/8456172856,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,22],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.4,2,49,1,-1,opposing_signs,-1,-2064259879/16912345712,-19808677663/25368518568,24835937/8456172856,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,22],""SAME""],[[0,23],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.4,3,49,1,-1,opposing_signs,-1,-2064259879/16912345712,-51848061517/67649382848,24835937/8456172856,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,22],""SAME""],[[0,23],""SAME""],[[0,20],""SAME""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.5,0,74,1,-1,opposing_signs,1,64951615/6931642824,-69053593741/79713892476,897973351/34658214120,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.5,1,74,1,-1,opposing_signs,1,64951615/6931642824,-9585060131/11552738040,897973351/34658214120,unresolved,opposing_signs,0,0,0,0,0,1,"[[[40,65],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.5,2,74,1,-1,opposing_signs,1,64951615/6931642824,-9585060131/11552738040,897973351/34658214120,unresolved,opposing_signs,0,0,0,0,0,2,"[[[40,65],""DIFFERENT""],[[40,50],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.5,3,74,1,-1,opposing_signs,1,64951615/6931642824,-9585060131/11552738040,897973351/34658214120,unresolved,opposing_signs,0,0,0,0,0,3,"[[[40,65],""DIFFERENT""],[[40,50],""DIFFERENT""],[[40,62],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.5,0,74,1,-1,opposing_signs,1,73280133/8611693772,-172545615413/198068956756,5634703/195720313,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.5,1,74,1,-1,opposing_signs,1,73280133/8611693772,-172451740255/206680650528,5634703/195720313,unresolved,opposing_signs,0,0,0,0,0,1,"[[[40,65],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.5,2,74,1,-1,opposing_signs,1,73280133/8611693772,-172451740255/206680650528,5634703/195720313,unresolved,opposing_signs,0,0,0,0,0,2,"[[[40,65],""DIFFERENT""],[[40,50],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.5,3,74,1,-1,opposing_signs,1,73280133/8611693772,-172451740255/206680650528,5634703/195720313,unresolved,opposing_signs,0,0,0,0,0,3,"[[[40,65],""DIFFERENT""],[[40,50],""DIFFERENT""],[[40,62],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.5,0,74,1,-1,opposing_signs,1,103051519/8717413288,-21622439298/25062563203,413555781/17434826576,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.5,1,74,1,-1,opposing_signs,1,103051519/8717413288,-14404923365/17434826576,413555781/17434826576,unresolved,opposing_signs,0,0,0,0,0,1,"[[[40,65],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.5,2,74,1,-1,opposing_signs,1,103051519/8717413288,-14404923365/17434826576,413555781/17434826576,unresolved,opposing_signs,0,0,0,0,0,2,"[[[40,65],""DIFFERENT""],[[40,50],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.5,3,74,1,-1,opposing_signs,1,103051519/8717413288,-14404923365/17434826576,413555781/17434826576,unresolved,opposing_signs,0,0,0,0,0,3,"[[[40,65],""DIFFERENT""],[[40,50],""DIFFERENT""],[[40,62],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.6,0,24,-1,-1,agreement,-1,-231160649/1075253770,-6696921461/18279314090,-1880973409/9139657045,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.6,1,24,-1,-1,agreement,-1,-231160649/1075253770,-6696921461/18279314090,-1880973409/9139657045,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.6,2,24,-1,-1,agreement,-1,-231160649/1075253770,-6696921461/18279314090,-1880973409/9139657045,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.6,3,24,-1,-1,agreement,-1,-231160649/1075253770,-6696921461/18279314090,-1880973409/9139657045,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.6,0,24,-1,-1,agreement,-1,-3915106391/17534334676,-22511257463/61370171366,-919782263/4383583669,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.6,1,24,-1,-1,agreement,-1,-3915106391/17534334676,-22511257463/61370171366,-919782263/4383583669,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.6,2,24,-1,-1,agreement,-1,-3915106391/17534334676,-22511257463/61370171366,-919782263/4383583669,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.6,3,24,-1,-1,agreement,-1,-3915106391/17534334676,-22511257463/61370171366,-919782263/4383583669,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.6,0,24,-1,-1,agreement,-1,-3968005067/19024293504,-4059150345/11097504544,-475326995/2378036688,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.6,1,24,-1,-1,agreement,-1,-3968005067/19024293504,-4059150345/11097504544,-475326995/2378036688,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.6,2,24,-1,-1,agreement,-1,-3968005067/19024293504,-4059150345/11097504544,-475326995/2378036688,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.6,3,24,-1,-1,agreement,-1,-3968005067/19024293504,-4059150345/11097504544,-475326995/2378036688,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.7,0,17,-1,-1,agreement,-1,-413628037/1228656482,-176664212911/206414288976,-368427691/1228656482,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.7,1,17,-1,-1,agreement,-1,-413628037/1228656482,-176664212911/206414288976,-368427691/1228656482,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.7,2,17,-1,-1,agreement,-1,-413628037/1228656482,-176664212911/206414288976,-368427691/1228656482,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.7,3,17,-1,-1,agreement,-1,-413628037/1228656482,-176664212911/206414288976,-368427691/1228656482,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.7,0,17,-1,-1,agreement,-1,-420348639/1189523264,-42760247965/49959977088,-654791093/2081665712,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.7,1,17,-1,-1,agreement,-1,-420348639/1189523264,-42760247965/49959977088,-654791093/2081665712,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.7,2,17,-1,-1,agreement,-1,-420348639/1189523264,-42760247965/49959977088,-654791093/2081665712,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.7,3,17,-1,-1,agreement,-1,-420348639/1189523264,-42760247965/49959977088,-654791093/2081665712,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.7,0,17,-1,-1,agreement,-1,-814608037/2535579400,-91205234507/106494334800,-1263325613/4437263950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.7,1,17,-1,-1,agreement,-1,-814608037/2535579400,-91205234507/106494334800,-1263325613/4437263950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.7,2,17,-1,-1,agreement,-1,-814608037/2535579400,-91205234507/106494334800,-1263325613/4437263950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.7,3,17,-1,-1,agreement,-1,-814608037/2535579400,-91205234507/106494334800,-1263325613/4437263950,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.8,0,10,-1,-1,agreement,-1,-4539216201/17335322084,-24914220113/30336813647,-4445557775/17335322084,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.8,1,10,-1,-1,agreement,-1,-4539216201/17335322084,-24914220113/30336813647,-4445557775/17335322084,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.8,2,10,-1,-1,agreement,-1,-4539216201/17335322084,-24914220113/30336813647,-4445557775/17335322084,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.8,3,10,-1,-1,agreement,-1,-4539216201/17335322084,-24914220113/30336813647,-4445557775/17335322084,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.8,0,10,-1,-1,agreement,-1,-1161240419/4461145987,-51359188313/62456043818,-4551477123/17844583948,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.8,1,10,-1,-1,agreement,-1,-1161240419/4461145987,-51359188313/62456043818,-4551477123/17844583948,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.8,2,10,-1,-1,agreement,-1,-1161240419/4461145987,-51359188313/62456043818,-4551477123/17844583948,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.8,3,10,-1,-1,agreement,-1,-1161240419/4461145987,-51359188313/62456043818,-4551477123/17844583948,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.8,0,10,-1,-1,agreement,-1,-4402641511/16826060220,-24112278391/29445605385,-360682533/1402171685,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.8,1,10,-1,-1,agreement,-1,-4402641511/16826060220,-24112278391/29445605385,-360682533/1402171685,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.8,2,10,-1,-1,agreement,-1,-4402641511/16826060220,-24112278391/29445605385,-360682533/1402171685,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.8,3,10,-1,-1,agreement,-1,-4402641511/16826060220,-24112278391/29445605385,-360682533/1402171685,B,certified_win,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.9,0,9,1,-1,opposing_signs,1,6758582/266838341,-251524099/8005150230,10991421/304958104,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.9,1,9,1,-1,opposing_signs,1,6758582/266838341,-19356539/1067353364,10991421/304958104,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.9,2,9,1,-1,opposing_signs,1,6758582/266838341,-19356539/1067353364,10991421/304958104,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,4],""DIFFERENT""],[[0,8],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Median,yarl,yarl.9,3,9,1,-1,opposing_signs,1,6758582/266838341,-19356539/1067353364,33850511/970321240,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,4],""DIFFERENT""],[[0,8],""DIFFERENT""],[[1,8],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.9,0,9,1,-1,opposing_signs,1,83680887/2740858300,-18626714/685214575,5738567/137042915,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.9,1,9,1,-1,opposing_signs,1,83680887/2740858300,-9315112/685214575,5738567/137042915,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.9,2,9,1,-1,opposing_signs,1,83680887/2740858300,-9315112/685214575,5738567/137042915,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,4],""DIFFERENT""],[[0,8],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 1,yarl,yarl.9,3,9,1,-1,opposing_signs,1,83680887/2740858300,-9315112/685214575,42269569/1096343320,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,4],""DIFFERENT""],[[0,8],""DIFFERENT""],[[1,8],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.9,0,9,1,-1,opposing_signs,1,1217981/48072380,-4217887/129795426,168840083/5191817040,unresolved,opposing_signs,0,0,0,0,0,0,[]
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.9,1,9,1,-1,opposing_signs,1,1217981/48072380,-97381973/5191817040,168840083/5191817040,unresolved,opposing_signs,0,0,0,0,0,1,"[[[0,4],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.9,2,9,1,-1,opposing_signs,1,1217981/48072380,-97381973/5191817040,168840083/5191817040,unresolved,opposing_signs,0,0,0,0,0,2,"[[[0,4],""DIFFERENT""],[[1,8],""DIFFERENT""]]"
+F05_historical,base,Additional,QTF,APFDc,Run 2,yarl,yarl.9,3,9,1,-1,opposing_signs,1,1217981/48072380,-97381973/5191817040,168840083/5191817040,unresolved,opposing_signs,0,0,0,0,0,3,"[[[0,4],""DIFFERENT""],[[1,8],""DIFFERENT""],[[0,8],""DIFFERENT""]]"
