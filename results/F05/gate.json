@@ -1,0 +1,14 @@
+{
+  "GateB": "PASS",
+  "GateC": "HOLD",
+  "engine": "f04d.solver.interval / f04d.solver.kernel(mode=frontier)",
+  "complete": true,
+  "errors": [],
+  "screened": 91,
+  "historical": 41,
+  "historical_projects": 6,
+  "intermediate": 35,
+  "intermediate_projects": 6,
+  "verified_rows": 576,
+  "witnesses": 1152
+}

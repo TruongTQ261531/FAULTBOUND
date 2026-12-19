@@ -1,0 +1,21 @@
+project,panel,acquisition,screened,eligible,distinct_patches,reused_slots,exclusions
+markdown,historical,ok,10,0,0,0,"{""collection/process"": 10}"
+markdown,reconstructed,ok,0,0,0,0,{}
+werkzeug,historical,ok,1,0,0,0,"{""no single signal"": 1}"
+werkzeug,reconstructed,ok,2,1,2,0,"{""collection/process"": 1}"
+flask,historical,ok,1,0,0,0,"{""no single signal"": 1}"
+flask,reconstructed,ok,7,2,3,1,"{""no single signal"": 5}"
+humanize,historical,ok,7,4,8,0,"{""no single signal"": 3}"
+humanize,reconstructed,ok,3,2,4,0,"{""no single signal"": 1}"
+python-dotenv,historical,ok,8,6,8,4,"{""collection/process"": 2}"
+python-dotenv,reconstructed,ok,2,2,4,0,{}
+pyparsing,historical,ok,9,0,0,0,"{""collection/process"": 1, ""timeout"": 8}"
+pyparsing,reconstructed,ok,1,0,0,0,"{""timeout"": 1}"
+soupsieve,historical,ok,10,7,11,3,"{""no single signal"": 3}"
+soupsieve,reconstructed,ok,0,0,0,0,{}
+rich,historical,ok,10,7,12,2,"{""no single signal"": 1, ""unstable"": 2}"
+rich,reconstructed,ok,0,0,0,0,{}
+boltons,historical,ok,10,8,12,4,"{""no single signal"": 2}"
+boltons,reconstructed,ok,0,0,0,0,{}
+yarl,historical,ok,10,9,15,3,"{""no single signal"": 1}"
+yarl,reconstructed,ok,0,0,0,0,{}
