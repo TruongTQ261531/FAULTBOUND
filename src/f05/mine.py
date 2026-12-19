@@ -1,6 +1,6 @@
 """Isolated mining processes extend F04-D's in-memory layout only."""
 
-import json, subprocess, sys, time
+import json, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from f04d import history as h

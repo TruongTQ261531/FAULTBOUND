@@ -1,0 +1,81 @@
+{
+  "closure": {
+    "screened": 88,
+    "versions": [
+      "21",
+      "7",
+      "75"
+    ]
+  },
+  "controlled_by_project": {
+    "itsdangerous": 1,
+    "jmespath": 3,
+    "more-itertools": 12,
+    "packaging": 0,
+    "pathspec": 12,
+    "semantic-version": 12,
+    "wcwidth": 2
+  },
+  "fastest_complete_D": 21,
+  "grid": {
+    "D": {
+      "calls": 154,
+      "digits": 0,
+      "exact": 154
+    },
+    "E": {
+      "calls": 154,
+      "digits": 60,
+      "exact": 94
+    }
+  },
+  "grid_cells": 22,
+  "histories_rows": 336,
+  "old_historical": {
+    "agrees": 19,
+    "hindsight_at_three": 19,
+    "leverage": [
+      13,
+      15,
+      15,
+      15
+    ],
+    "n": 22,
+    "timing_errors": [
+      4,
+      2,
+      2
+    ],
+    "two_issues": 10,
+    "withheld": [
+      "click.6",
+      "click.7",
+      "jinja.0",
+      "sqlparse.0",
+      "marshmallow.2",
+      "python-semver.3"
+    ],
+    "wrong": [
+      "click.7",
+      "jinja.0",
+      "sqlparse.0",
+      "marshmallow.2"
+    ],
+    "wrong_two_issues": [
+      "jinja.0"
+    ]
+  },
+  "python_eligible": {
+    "dev_historical": 4,
+    "dev_reconstructed": 6,
+    "held_historical": 22,
+    "held_reconstructed": 6,
+    "secondary": 3
+  },
+  "python_screened": 68,
+  "transplants": {
+    "eligible": 141,
+    "screened": 311,
+    "timed_rows": 3347
+  }
+}

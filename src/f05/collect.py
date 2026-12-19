@@ -1,6 +1,6 @@
 """Online collection. Each subprocess works in a fresh pinned export."""
 
-import gzip, hashlib, json, os, signal, subprocess, sys, tempfile, time
+import hashlib, json, os, signal, subprocess, sys, tempfile, time
 from pathlib import Path
 from f04d import history as h
 
@@ -34,6 +34,10 @@ def execute(repo, p, mode, trace=False):
             PYTHONPATH=folder + "/src:" + folder,
             PYTEST_DISABLE_PLUGIN_AUTOLOAD="1",
         )
+        if "F05_SCM" in os.environ:
+            from .repair import provision
+
+            provision(repo.name, path, p["B"], env)
         cmd = [
             sys.executable,
             "-B",
