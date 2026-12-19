@@ -1,6 +1,6 @@
 """Matched experiments on complete schedules. No collection or policy changes."""
 
-import csv, gzip, json, random, signal, sys, tracemalloc, resource
+import csv, random, signal, sys, tracemalloc, resource
 from pathlib import Path
 from fractions import Fraction as F
 from collections import defaultdict, Counter

@@ -1,3 +1,7 @@
+test_boundaries (test_grid.Comparison.test_boundaries) ... ok
+test_order (test_grid.Comparison.test_order) ... ok
+test_direct_deletion (test_local.Local.test_direct_deletion) ... ok
+test_local_marginals (test_local.Local.test_local_marginals) ... ok
 test_boundary (test_partition.Verification.test_boundary) ... ok
 test_coloring (test_partition.Verification.test_coloring) ... ok
 test_every_cover (test_partition.Verification.test_every_cover) ... ok
@@ -6,7 +10,7 @@ test_signed (test_partition.Verification.test_signed) ... ok
 test_supplied_grid (test_partition.Verification.test_supplied_grid) ... ok
 
 ----------------------------------------------------------------------
-Ran 6 tests in 26.981s
+Ran 10 tests in 21.082s
 
 OK
 color schedule sign checks 13008

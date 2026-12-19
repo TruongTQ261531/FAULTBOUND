@@ -1,0 +1,8 @@
+historical 0 22 agree 19 wrong 4 strict [13, 15, 15, 15] rows using D 14
+hindsight Counter({0: 13, 1: 3, '>3': 3, 3: 2, 2: 1})
+historical 1 22 agree 17 wrong 2 strict [12, 15, 17, 17] rows using D 12
+historical 2 22 agree 18 wrong 2 strict [12, 14, 14, 15] rows using D 18
+reconstructed 0 6 agree 4 wrong 0 strict [1, 1, 2, 3] rows using D 10
+reconstructed 1 6 agree 4 wrong 0 strict [1, 1, 2, 3] rows using D 6
+reconstructed 2 6 agree 4 wrong 0 strict [1, 1, 1, 2] rows using D 10
+336 fixed comparisons per method, all exact

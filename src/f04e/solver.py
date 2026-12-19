@@ -107,12 +107,22 @@ def recover(node, t, core):
         s = (s - 1) & t
 
 
-def slots(a, b, p, q, edges, core, donors, gains, prune):
+def slots(a, b, p, q, edges, core, donors, gains, prune, local=False):
     blocks = d.independent(a, b, edges, p, q, core)
     bare = [None if w is None else w[2] for w in blocks]
     bare[0] = 0
     yield None, bare
     for i, ban in donors:
+        if (
+            local
+            and prune
+            and not any(
+                q * (max(0, a[j] - a[i]) - max(0, b[j] - b[i])) > gains[i]
+                for bit, j in enumerate(core)
+                if not (ban >> bit & 1)
+            )
+        ):
+            continue
         f = [None] * len(blocks)
         f[0] = 0
         useful = False
@@ -126,11 +136,20 @@ def slots(a, b, p, q, edges, core, donors, gains, prune):
             yield i, f
 
 
-def losses(tables, h, uniform, scale):
+def small_masks(h):
+    for i in range(h):
+        yield 1 << i
+        for j in range(i):
+            yield (1 << i) | (1 << j)
+
+
+def losses(tables, h, uniform, scale, local=False):
     bare = tables[0][1]
     lam = [bare[1 << i] for i in range(h)]
     for _, f in tables:
-        for s, v in enumerate(f):
+        masks = small_masks(h) if local else range(len(f))
+        for s in masks:
+            v = f[s]
             if v is not None:
                 for i in indices(s):
                     lam[i] = max(lam[i], v - f[s ^ (1 << i)])
@@ -171,6 +190,7 @@ def kernel(
     *,
     mode="packed",
     reduce=True,
+    local=False,
     scale=True,
     max_bits=1_000_000,
     max_h=16,
@@ -195,8 +215,8 @@ def kernel(
         return tuple((i,) for i in range(len(a)))
     base = sum(gains[i] for group in types.values() for i in group)
     donors = d.retain(a, b, core, types, gains, q, "frontier" if reduce else "all")
-    rows = list(slots(a, b, p, q, edges, core, donors, gains, reduce))
-    offset, cap, unit = losses(rows, h, mode == "uniform", scale)
+    rows = list(slots(a, b, p, q, edges, core, donors, gains, reduce, local))
+    offset, cap, unit = losses(rows, h, mode == "uniform", scale, local)
     bits = (2 * h + 1) * (cap + 1)
     out.update(span=cap, bits=bits, slots=h + len(rows) - 1, unit=unit)
     if mode != "direct" and max_bits is not None and bits > max_bits:
