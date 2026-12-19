@@ -1,0 +1,14 @@
+test_boundary (test_partition.Verification.test_boundary) ... ok
+test_coloring (test_partition.Verification.test_coloring) ... ok
+test_every_cover (test_partition.Verification.test_every_cover) ... ok
+test_properties (test_partition.Verification.test_properties) ... ok
+test_signed (test_partition.Verification.test_signed) ... ok
+test_supplied_grid (test_partition.Verification.test_supplied_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 26.981s
+
+OK
+color schedule sign checks 13008
+all binary coordinate pairs x graphs x covers through n=4 142520
+grid x four engines/settings 6594 6110 398
