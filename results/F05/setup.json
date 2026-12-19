@@ -1,0 +1,744 @@
+{
+  "corrections": [
+    {
+      "case": "markdown.0",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          517585160,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "werkzeug.0",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          207080702,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "ephemeral-port-reserve, xprocess and test dependencies"
+    },
+    {
+      "case": "flask.0",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          198840789,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.0",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          413081896,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.0",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          786874249,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.0",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1907014899,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.1",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          465368164,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "werkzeug.1",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          154914290,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "ephemeral-port-reserve, xprocess and test dependencies"
+    },
+    {
+      "case": "flask.1",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          192742265,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.1",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          360673836,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.1",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          718974225,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.1",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1849206265,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.2",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          462738499,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "werkzeug.2",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          154937243,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "ephemeral-port-reserve, xprocess and test dependencies"
+    },
+    {
+      "case": "flask.2",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          201726895,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.2",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          341926995,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.2",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          930163547,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.2",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1975851653,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.3",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          529978062,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "flask.3",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          197511177,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.3",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          368372414,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.3",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          793934741,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.3",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          2144531193,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.4",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          500156323,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "flask.4",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          199978548,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.4",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          407700659,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.4",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          703679960,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.4",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1655882552,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.5",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          821078858,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "flask.5",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          203276609,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.5",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          359349985,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.5",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          716628431,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.5",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1350304590,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.6",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          543202259,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "humanize.6",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          566632504,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "python-dotenv.6",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          277038671,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "mock and IPython modules for older test paths"
+    },
+    {
+      "case": "pyparsing.6",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          772065249,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.6",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1360885114,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.7",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          472045893,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "flask.7",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          238939329,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "legacy Jinja2, Werkzeug, itsdangerous and Click APIs"
+    },
+    {
+      "case": "humanize.7",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          380604605,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "python-dotenv.7",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          285049319,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "mock and IPython modules for older test paths"
+    },
+    {
+      "case": "pyparsing.7",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          582493972,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.7",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1177907292,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.8",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          436447431,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "humanize.8",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          315437009,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.8",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          592690820,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.8",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1516669574,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    },
+    {
+      "case": "markdown.9",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          498998253,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "PyYAML testing dependency"
+    },
+    {
+      "case": "humanize.9",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          434455512,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "SCM-generated package version or distribution metadata"
+    },
+    {
+      "case": "pyparsing.9",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          679547251,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "railroad-diagrams"
+    },
+    {
+      "case": "yarl.9",
+      "phase": "fixed",
+      "status": "collection/process",
+      "attempts": [
+        [
+          "fixed",
+          1124737610,
+          0,
+          "collection/process"
+        ]
+      ],
+      "profile": "declared pure Python mode and in-tree PEP 517 backend path"
+    }
+  ],
+  "versions": {
+    "1399e049734bd7c779b38fa64dd02742b6aadb06": "4.9.1.dev32",
+    "19b43d3b8d80959d75097d8e145690be811465bd": "4.10.1.dev40",
+    "1f43d3018be57420dc2ef35d70907b14e4d7aa8c": "2.0.1.dev4",
+    "218a86ecf1e87802ec6ce31299c5933f0870c7d6": "4.9.1.dev38",
+    "392aef707c0e74341ab4a51420984e9ea6b566c5": "4.16.1.dev27",
+    "6871118b30bdbae7965f303742b1d7d6df60e8e6": "4.2.1.dev6",
+    "874eeb7ae265dc92192e42520940378d3869817c": "4.16.1.dev54",
+    "a47a89ea9111a5eaba138c391e8a564134a15c60": "4.15.1.dev15",
+    "bada0f88b4d115b96d94db1fe73b20579e84fc14": "4.16.1.dev23",
+    "c6927228bed2fe90477537f96fa4ffc2564b5791": "4.2.2"
+  }
+}

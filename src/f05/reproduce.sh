@@ -21,3 +21,4 @@ for file in inventory.json adapter.json gate.json attrition.csv screen.csv agree
     cmp "$data/$file" "$out/$file"
     echo "$file byte-identical"
 done
+python -B -S -m f05.exhibits "$out"

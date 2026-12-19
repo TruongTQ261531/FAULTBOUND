@@ -1,0 +1,67 @@
+pass,case,phase,diagnostic
+screen,flask.0,fixed,ImportError: cannot import name 'escape' from 'jinja2'
+screen,flask.1,fixed,ImportError: cannot import name 'BaseResponse' from 'werkzeug.wrappers'
+screen,flask.2,fixed,ImportError: cannot import name 'BaseResponse' from 'werkzeug.wrappers'
+screen,flask.3,fixed,ImportError: cannot import name 'escape' from 'jinja2'
+screen,flask.4,fixed,ImportError: cannot import name 'BaseResponse' from 'werkzeug.wrappers'
+screen,flask.5,fixed,ImportError: cannot import name 'BaseResponse' from 'werkzeug.wrappers'
+screen,flask.7,fixed,ImportError: cannot import name 'BaseResponse' from 'werkzeug.wrappers'
+screen,humanize.0,fixed,ModuleNotFoundError: No module named 'humanize._version'
+screen,humanize.1,fixed,ModuleNotFoundError: No module named 'humanize._version'
+screen,humanize.2,fixed,ModuleNotFoundError: No module named 'humanize._version'
+screen,humanize.3,fixed,importlib.metadata.PackageNotFoundError: No package metadata was found for humanize
+screen,humanize.4,fixed,importlib.metadata.PackageNotFoundError: No package metadata was found for humanize
+screen,humanize.5,fixed,importlib.metadata.PackageNotFoundError: No package metadata was found for humanize
+screen,humanize.6,fixed,pkg_resources.DistributionNotFound: The 'humanize' distribution was not found and is required by the application
+screen,humanize.7,fixed,ModuleNotFoundError: No module named 'humanize._version'
+screen,humanize.8,fixed,ModuleNotFoundError: No module named 'humanize._version'
+screen,humanize.9,fixed,importlib.metadata.PackageNotFoundError: No package metadata was found for humanize
+screen,markdown.0,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.1,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.2,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.3,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.4,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.5,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.6,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.7,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.8,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,markdown.9,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+screen,pyparsing.0,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.1,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.2,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.3,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.4,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.5,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.6,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.7,fixed,ModuleNotFoundError: No module named 'matplotlib'
+screen,pyparsing.8,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,pyparsing.9,fixed,ModuleNotFoundError: No module named 'railroad'
+screen,python-dotenv.6,fixed,ModuleNotFoundError: No module named 'mock'
+screen,python-dotenv.7,fixed,ModuleNotFoundError: No module named 'mock'
+screen,werkzeug.0,fixed,ModuleNotFoundError: No module named 'ephemeral_port_reserve'
+screen,werkzeug.1,fixed,ModuleNotFoundError: No module named 'ephemeral_port_reserve'
+screen,werkzeug.2,fixed,ModuleNotFoundError: No module named 'ephemeral_port_reserve'
+screen,yarl.0,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.1,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.2,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.3,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.4,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.5,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.6,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.7,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.8,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+screen,yarl.9,fixed,ModuleNotFoundError: No module named 'yarl._quoting_c'
+repair,markdown.0,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.1,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.2,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.3,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.4,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.5,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.6,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.7,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.8,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,markdown.9,fixed,pytest.PytestCollectionWarning: cannot collect test class 'TestSuite' because it has a __init__ constructor
+repair,pyparsing.7,fixed,ModuleNotFoundError: No module named 'matplotlib'
+repair,python-dotenv.6,fixed,ModuleNotFoundError: No module named 'sh'
+repair,python-dotenv.7,fixed,ModuleNotFoundError: No module named 'sh'
+repair,werkzeug.1,B,AttributeError: module 'werkzeug.exceptions' has no attribute 'MisdirectedRequest'

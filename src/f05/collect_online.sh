@@ -29,4 +29,5 @@ date +%s > "$base/start-repair"
 timeout "$(remaining)" "$fix" -m f05.repair "$base/repos" "$base" "$base/start" > "$base/repair.log" 2>&1
 date +%s > "$base/end"
 "$py" -m f05.receipt "$base" > "$base/collection.json"
+"$py" -m f05.diagnostics "$base" > "$base/diagnostics.csv"
 echo "New observations in $base. Review attrition and freeze separately before analysing."
