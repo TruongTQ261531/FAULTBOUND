@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="425" viewBox="0 0 1060 425">
+<title>Retrospective evidence and a separate synthetic timing experiment</title>
+<rect width="1060" height="425" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#17324b">
+<text x="32" y="42" font-size="21" font-weight="700" text-anchor="start">Historical pairs  /  APFDc</text>
+<text x="32" y="70" font-size="15" font-weight="400" text-anchor="start">22 cases with retrospective intervention labels</text>
+<rect x="32" y="99" width="14" height="14" fill="#00756f"/>
+<text x="53" y="111" font-size="14" font-weight="400" text-anchor="start">Correct</text>
+<rect x="164" y="99" width="14" height="14" fill="#c34828"/>
+<text x="185" y="111" font-size="14" font-weight="400" text-anchor="start">Wrong</text>
+<rect x="283" y="99" width="14" height="14" fill="#dfe6ec"/>
+<text x="304" y="111" font-size="14" font-weight="400" text-anchor="start">Withheld</text>
+<text x="32" y="157" font-size="14" font-weight="400" text-anchor="start">Extremes</text>
+<rect x="133" y="137" width="240" height="30" fill="#00756f"/>
+<g fill="white">
+<text x="253" y="157" font-size="14" font-weight="700" text-anchor="middle">15</text>
+</g>
+<rect x="373" y="137" width="64" height="30" fill="#c34828"/>
+<g fill="white">
+<text x="405" y="157" font-size="14" font-weight="700" text-anchor="middle">4</text>
+</g>
+<rect x="437" y="137" width="48" height="30" fill="#dfe6ec"/>
+<g fill="#17324b">
+<text x="461" y="157" font-size="14" font-weight="700" text-anchor="middle">3</text>
+</g>
+<text x="32" y="200" font-size="14" font-weight="400" text-anchor="start">0 queries</text>
+<rect x="133" y="180" width="208" height="30" fill="#00756f"/>
+<g fill="white">
+<text x="237" y="200" font-size="14" font-weight="700" text-anchor="middle">13</text>
+</g>
+<rect x="341" y="180" width="144" height="30" fill="#dfe6ec"/>
+<g fill="#17324b">
+<text x="413" y="200" font-size="14" font-weight="700" text-anchor="middle">9</text>
+</g>
+<text x="32" y="243" font-size="14" font-weight="400" text-anchor="start">1 query</text>
+<rect x="133" y="223" width="240" height="30" fill="#00756f"/>
+<g fill="white">
+<text x="253" y="243" font-size="14" font-weight="700" text-anchor="middle">15</text>
+</g>
+<rect x="373" y="223" width="112" height="30" fill="#dfe6ec"/>
+<g fill="#17324b">
+<text x="429" y="243" font-size="14" font-weight="700" text-anchor="middle">7</text>
+</g>
+<text x="32" y="286" font-size="14" font-weight="400" text-anchor="start">2 queries</text>
+<rect x="133" y="266" width="240" height="30" fill="#00756f"/>
+<g fill="white">
+<text x="253" y="286" font-size="14" font-weight="700" text-anchor="middle">15</text>
+</g>
+<rect x="373" y="266" width="112" height="30" fill="#dfe6ec"/>
+<g fill="#17324b">
+<text x="429" y="286" font-size="14" font-weight="700" text-anchor="middle">7</text>
+</g>
+<text x="32" y="329" font-size="14" font-weight="400" text-anchor="start">3 queries</text>
+<rect x="133" y="309" width="240" height="30" fill="#00756f"/>
+<g fill="white">
+<text x="253" y="329" font-size="14" font-weight="700" text-anchor="middle">15</text>
+</g>
+<rect x="373" y="309" width="112" height="30" fill="#dfe6ec"/>
+<g fill="#17324b">
+<text x="429" y="329" font-size="14" font-weight="700" text-anchor="middle">7</text>
+</g>
+<text x="32" y="392" font-size="14" font-weight="700" text-anchor="start">All four misleading agreements remain undecided.</text>
+<rect x="520" y="25" width="1" height="376" fill="#ccd6e0"/>
+<text x="557" y="42" font-size="21" font-weight="700" text-anchor="start">Synthetic schedules  /  APFD</text>
+<text x="557" y="70" font-size="15" font-weight="400" text-anchor="start">D time divided by E time at the zero threshold</text>
+<text x="557" y="101" font-size="14" font-weight="400" text-anchor="start">Three paired trials per core size. Line shows medians.</text>
+<rect x="605" y="325.0" width="414" height="1.5" fill="#dfe6ec"/>
+<text x="593" y="330.0" font-size="13" font-weight="400" text-anchor="end">0.5×</text>
+<rect x="605" y="275.0" width="414" height="1.5" fill="#47647b"/>
+<text x="593" y="280.0" font-size="13" font-weight="700" text-anchor="end">1×</text>
+<rect x="605" y="225.0" width="414" height="1.5" fill="#dfe6ec"/>
+<text x="593" y="230.0" font-size="13" font-weight="400" text-anchor="end">2×</text>
+<rect x="605" y="175.0" width="414" height="1.5" fill="#dfe6ec"/>
+<text x="593" y="180.0" font-size="13" font-weight="400" text-anchor="end">4×</text>
+<rect x="605" y="125.0" width="414" height="1.5" fill="#dfe6ec"/>
+<text x="593" y="130.0" font-size="13" font-weight="400" text-anchor="end">8×</text>
+<text x="632" y="356" font-size="14" font-weight="700" text-anchor="middle">7</text>
+<circle cx="624" cy="328.26" r="4" fill="#75adb0"/>
+<circle cx="632" cy="144.76" r="4" fill="#75adb0"/>
+<circle cx="640" cy="286.76" r="4" fill="#75adb0"/>
+<text x="704" y="356" font-size="14" font-weight="700" text-anchor="middle">9</text>
+<circle cx="696" cy="312.36" r="4" fill="#75adb0"/>
+<circle cx="704" cy="278.69" r="4" fill="#75adb0"/>
+<circle cx="712" cy="263.41" r="4" fill="#75adb0"/>
+<text x="776" y="356" font-size="14" font-weight="700" text-anchor="middle">11</text>
+<circle cx="768" cy="280.56" r="4" fill="#75adb0"/>
+<circle cx="776" cy="284.29" r="4" fill="#75adb0"/>
+<circle cx="784" cy="290.65" r="4" fill="#75adb0"/>
+<text x="848" y="356" font-size="14" font-weight="700" text-anchor="middle">13</text>
+<circle cx="840" cy="236.22" r="4" fill="#75adb0"/>
+<circle cx="848" cy="227.18" r="4" fill="#75adb0"/>
+<circle cx="856" cy="222.6" r="4" fill="#75adb0"/>
+<text x="920" y="356" font-size="14" font-weight="700" text-anchor="middle">15</text>
+<circle cx="912" cy="185.82" r="4" fill="#75adb0"/>
+<circle cx="920" cy="184.1" r="4" fill="#75adb0"/>
+<circle cx="928" cy="192.95" r="4" fill="#75adb0"/>
+<text x="992" y="356" font-size="14" font-weight="700" text-anchor="middle">17</text>
+<circle cx="984" cy="156.57" r="4" fill="#75adb0"/>
+<circle cx="992" cy="177.08" r="4" fill="#75adb0"/>
+<circle cx="1000" cy="163.85" r="4" fill="#75adb0"/>
+<polyline points="632,286.76 704,278.69 776,284.29 848,227.18 920,185.82 992,163.85" stroke="#00756f" fill="none" stroke-width="3"/>
+<text x="805" y="392" font-size="14" font-weight="700" text-anchor="middle">Core size h     ·     Above 1× favors E</text>
+</g></svg>

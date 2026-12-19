@@ -1,0 +1,20 @@
+{
+  "normalized": [
+    {
+      "k": 2,
+      "graphs": 4,
+      "printed_false_neg": 2,
+      "printed_false_pos": 0,
+      "repaired_mismatch": 0
+    },
+    {
+      "k": 3,
+      "graphs": 262144,
+      "printed_false_neg": 122354,
+      "printed_false_pos": 0,
+      "repaired_mismatch": 0
+    }
+  ],
+  "explicit_graph_checks": 242,
+  "corrected_self_reductions": 200
+}

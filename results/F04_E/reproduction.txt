@@ -1,0 +1,36 @@
+test_boundaries (test_grid.Comparison.test_boundaries) ... ok
+test_order (test_grid.Comparison.test_order) ... ok
+test_direct_deletion (test_local.Local.test_direct_deletion) ... ok
+test_local_marginals (test_local.Local.test_local_marginals) ... ok
+test_boundary (test_partition.Verification.test_boundary) ... ok
+test_coloring (test_partition.Verification.test_coloring) ... ok
+test_every_cover (test_partition.Verification.test_every_cover) ... ok
+test_properties (test_partition.Verification.test_properties) ... ok
+test_signed (test_partition.Verification.test_signed) ... ok
+test_supplied_grid (test_partition.Verification.test_supplied_grid) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 23.527s
+
+OK
+color schedule sign checks 13008
+all binary coordinate pairs x graphs x covers through n=4 142520
+grid x four engines/settings 6594 6110 398
+synthetic 1386 Counter({'exact': 960, 'digits': 202, 'endpoints': 112, 'core': 112})
+max RSS KiB 18316
+h 7 max RSS KiB 12800
+h 9 max RSS KiB 12800
+h 11 max RSS KiB 12928
+h 13 max RSS KiB 14208
+h 15 max RSS KiB 20380
+h 17 max RSS KiB 48128
+inherited.json byte-identical
+history.txt byte-identical
+histories.csv byte-identical
+histories.txt byte-identical
+formulas.json byte-identical
+bench.csv 1386 matched non-timing records
+grid.csv 154 matched non-timing records
+local.csv 77 matched non-timing records
+scale.csv 36 matched non-timing records
+archived summary regenerated

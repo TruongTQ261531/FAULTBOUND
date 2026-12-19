@@ -1,0 +1,83 @@
+{
+  "note": "First three files supplied by user. URLs are citation targets. Remaining files from public versioned repositories. No PDF redistributed.",
+  "records": [
+    {
+      "file": "LIPIcs.IPEC.2018.12.pdf",
+      "sha256": "b86b5cb07829231b136c12229aa3d4ff856583cafaed0539ec2bec491e43ebd9",
+      "bytes": 557722,
+      "source": "https://doi.org/10.4230/LIPIcs.IPEC.2018.12"
+    },
+    {
+      "file": "sicomp-2009.pdf",
+      "sha256": "34d54518b4f0a9d2cbf742eab28e41130ccc78b85cb71d9cfc37d128fcebb383",
+      "bytes": 275785,
+      "source": "https://doi.org/10.1137/070683933"
+    },
+    {
+      "file": "slightlySuperexpSICOMP18.pdf",
+      "sha256": "be79fee7c9d7a240b9aa1fc4990942d8b6ce87638d3b0c2ded6ca110efdfee35",
+      "bytes": 707154,
+      "source": "https://sites.cs.ucsb.edu/~daniello/papers/slightlySuperexpSICOMP18.pdf"
+    },
+    {
+      "file": "openai/math/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
+      "sha256": "5b1612dc2eebb2cad5b4cbe62d1fed2982f01ab1908c26f70010a651487e8123",
+      "bytes": 887884,
+      "source": "https://raw.githubusercontent.com/openai/math/d8a83e95f2784780115951f4e26343f0de305676/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf"
+    },
+    {
+      "file": "anthropics/formal-math/eth/paper.pdf",
+      "sha256": "7af518b09342c967ea371c74b8989806684c5d02aabe5763ca08554aff5025a0",
+      "bytes": 900337,
+      "source": "https://raw.githubusercontent.com/anthropics/formal-math/6bb031d7ecd6f25331359cd20e5d4333f389da9b/eth/paper.pdf"
+    },
+    {
+      "file": "Cyril-Grelier/cyril-grelier.github.io/assets/pdf/presentation_CP_IJCAI_2023.pdf",
+      "sha256": "cf0a909490cbc6f4fd9951b64f45b591eeb95f5a9be4881916e6a92db23b3633",
+      "bytes": 3370237,
+      "source": "https://raw.githubusercontent.com/Cyril-Grelier/cyril-grelier.github.io/c3be7577d538b6856fc34794d0782d2bf1496aa7/assets/pdf/presentation_CP_IJCAI_2023.pdf"
+    },
+    {
+      "file": "Cyril-Grelier/gc_instances/reduction.py",
+      "sha256": "83caa7705fdf6b0daa95981b77cbffcf44f9562bcbdb26517b96c62d2685cce7",
+      "bytes": 15822,
+      "source": "https://raw.githubusercontent.com/Cyril-Grelier/gc_instances/68e2563a82af68a42ef2ce397317d80b78a5b2a1/reduction.py"
+    },
+    {
+      "file": "librallu/dogs-color/README.md",
+      "sha256": "e1078596875b9cab2134f1be34c2b3c1261ad0a69faf454762488f2a1c3b4adb",
+      "bytes": 1808,
+      "source": "https://raw.githubusercontent.com/librallu/dogs-color/a7f47b8387cbaa2afd815b40edf532e88c35b20a/README.md"
+    },
+    {
+      "file": "stoianmihail/LeDP/ledp.py",
+      "sha256": "7066b4103b348a5abc428d6df4ffe8d3d584627c4623d01b5014a824a730528d",
+      "bytes": 9200,
+      "source": "https://raw.githubusercontent.com/stoianmihail/LeDP/b8895237d4a2b74390231d406f27c6586a4bedb4/ledp.py"
+    },
+    {
+      "file": "worta/fast-subset-convolution/MinSumRingEmbeddBigInt.h",
+      "sha256": "d5539c1cdd44c363431abd545164129c3827ec9e011d01f277944fe77df0eea4",
+      "bytes": 2540,
+      "source": "https://raw.githubusercontent.com/worta/fast-subset-convolution/055828bebbae44b85cf39c850dcbcb8c59055ce4/MinSumRingEmbeddBigInt.h"
+    },
+    {
+      "file": "shreshth-s/thin-matrix-results/exponent-improvement.pdf",
+      "sha256": "f3353a6024981672d5e20b421365d9e06bc36c6de23ea23bcb76552ed5093893",
+      "bytes": 587986,
+      "source": "https://raw.githubusercontent.com/shreshth-s/thin-matrix-results/537b461857b1529710f30446dfa278e6887f1d92/exponent-improvement.pdf"
+    },
+    {
+      "file": "MarkNDeaconu/SteinerTree_IE/Jesper_Nederlof.pdf",
+      "sha256": "48cbf559a2f73823077d2a1ea970d407cf6a84b054b4b257a88fe3aaef678373",
+      "bytes": 635341,
+      "source": "https://raw.githubusercontent.com/MarkNDeaconu/SteinerTree_IE/96fe486b932792a81ab1bf8940c8af030953080d/Jesper_Nederlof.pdf"
+    },
+    {
+      "file": "ssenge/eth-corollaries/paper/eth-corollaries.pdf",
+      "sha256": "89186f132038ebf1e4637dc04faea56e0e0f48851c82649570ad931f30362ed6",
+      "bytes": 617117,
+      "source": "https://raw.githubusercontent.com/ssenge/eth-corollaries/7e2826faa56ba2623cf71c9aadc8e9f7c8a6aa5a/paper/eth-corollaries.pdf"
+    }
+  ]
+}
