@@ -1,0 +1,82 @@
+{
+  "python-markdown/markdown": {
+    "head": "e802cb19c0104b4c98edd53026ada9529d5bea81",
+    "layout": [
+      "markdown",
+      "tests",
+      "markdown"
+    ]
+  },
+  "pallets/werkzeug": {
+    "head": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+    "layout": [
+      "src/werkzeug",
+      "tests",
+      "werkzeug"
+    ]
+  },
+  "pallets/flask": {
+    "head": "49943b5a94413a530761350f04e896f76e8d620e",
+    "layout": [
+      "src/flask",
+      "tests",
+      "flask"
+    ]
+  },
+  "python-humanize/humanize": {
+    "head": "064703fce8ba943a3d026d69e9720f1e963b5195",
+    "layout": [
+      "src/humanize",
+      "tests",
+      "humanize"
+    ]
+  },
+  "theskumar/python-dotenv": {
+    "head": "4fbc6ff07215367ece731006855e732d1405992c",
+    "layout": [
+      "src/dotenv",
+      "tests",
+      "dotenv"
+    ]
+  },
+  "pyparsing/pyparsing": {
+    "head": "6154477d81df3b978ca97fc812f3b96b4b0dba2e",
+    "layout": [
+      "pyparsing",
+      "tests",
+      "pyparsing"
+    ]
+  },
+  "facelessuser/soupsieve": {
+    "head": "b56c202820e6e70ebb9c43b7407cf00362a4efbc",
+    "layout": [
+      "soupsieve",
+      "tests",
+      "soupsieve"
+    ]
+  },
+  "Textualize/rich": {
+    "head": "7d1483398facc2a90e7dd247cf5a355980fb2d97",
+    "layout": [
+      "rich",
+      "tests",
+      "rich"
+    ]
+  },
+  "mahmoud/boltons": {
+    "head": "d31d821d56c8f7756af9c30a864077f2e5855321",
+    "layout": [
+      "boltons",
+      "tests",
+      "boltons"
+    ]
+  },
+  "aio-libs/yarl": {
+    "head": "b31610f21e985576a5a8197352096493477b6767",
+    "layout": [
+      "yarl",
+      "tests",
+      "yarl"
+    ]
+  }
+}
