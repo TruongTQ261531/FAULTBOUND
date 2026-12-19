@@ -22,7 +22,7 @@ def compare(out):
     ):
         assert (REF / f).read_bytes() == (out / f).read_bytes(), f
         print(f, "byte-identical")
-    for f in ("bench.csv", "grid.csv", "local.csv"):
+    for f in ("bench.csv", "grid.csv", "local.csv", "scale.csv"):
 
         def rows(folder):
             raw = data(folder / f)

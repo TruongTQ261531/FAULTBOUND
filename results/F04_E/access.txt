@@ -1,0 +1,15 @@
+curl: (22) The requested URL returned error: 403
+https://sites.cs.ucsb.edu/~daniello/papers/slightlySuperexpSICOMP18.pdf 000 0
+curl: (22) The requested URL returned error: 403
+https://doi.org/10.4230/LIPIcs.IPEC.2018.12 000 0
+curl: (22) The requested URL returned error: 403
+https://www.cs.helsinki.fi/u/mkhkoivi/publications/sicomp-2009.pdf 000 0
+curl: (22) The requested URL returned error: 403
+https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.IPEC.2018.12 000 0
+curl: (22) The requested URL returned error: 403
+https://arxiv.org/abs/1104.4668 000 0
+curl: (22) The requested URL returned error: 403
+https://api.openalex.org/works?search=weighted+coloring 000 0
+https://api.github.com/search/repositories?q=weighted+coloring 200 138453
+curl: (22) The requested URL returned error: 403
+https://api.crossref.org/works/10.4230/LIPIcs.IPEC.2018.12 000 0

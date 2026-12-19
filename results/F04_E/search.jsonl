@@ -1,0 +1,79 @@
+{"query": "\"Slightly superexponential\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"Set partitioning via inclusion-exclusion\" in:readme", "kind": "repositories", "total": 2, "returned": ["trahwan/ODP-IP_and_InclusionExclusion", "ssenge/LAIF"]}
+{"query": "\"weighted coloring\" \"parameterized\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"weighted coloring\" \"vertex cover\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"max coloring\" \"parameterized\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"weighted chromatic number\" \"parameterized\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"coloring\" \"neighborhood diversity\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"subset convolution\" \"max-plus\" in:readme", "kind": "repositories", "total": 4, "returned": ["qandori/cp-library", "IAFahim/IAFahim.CS.New", "torarinvik/encyclopedia-of-benchmarks", "ssenge/LAIF"]}
+{"query": "\"weighted set partition\" \"inclusion-exclusion\" in:readme", "kind": "repositories", "total": 1, "returned": ["ssenge/LAIF"]}
+{"query": "\"ordered\" \"color class costs\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"coloring\" \"vertex cover\" \"ETH\" in:readme", "kind": "repositories", "total": 18, "returned": ["ssenge/eth-corollaries", "ono-work/sat-algorithm-consequences", "liuzikai/eth-algo-lab-hs2021", "ono-work/reoptimization", "southsidesamurai65-prog/UGC", "evand/open-math-problems", "lucidBrot/algolab-tutorial", "ll3me/mobius-lean", "kclick91/PvsNP", "ssenge/LAIF", "zianyan233/research-papers", "IPRIT/ai-math-atlas", "YuzeHao2023/daily-arxiv-ai4math", "KellyFederalEnerGy/KSYSTEMS", "0xBunnyBoo/overview.tex-m"]}
+{"query": "\"min-sum\" \"subset convolution\" in:readme", "kind": "repositories", "total": 5, "returned": ["stoianmihail/LeDP", "shreshth-s/thin-matrix-results", "myonathanlinkedin/kotlin-systems-core", "myonathanlinkedin/polyglot-systems-index", "ssenge/LAIF"]}
+{"query": "\"APFDc\" \"uncertainty\" in:readme", "kind": "repositories", "total": 1, "returned": ["NacreousDawn596/AURORA"]}
+{"query": "\"APFD\" \"failure-to-fault\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"coloring\" \"twin cover\" in:readme", "kind": "repositories", "total": 3, "returned": ["kpcpark/kpcpark", "YuzeHao2023/daily-arxiv-ai4math"]}
+{"query": "\"slightlySuperexpSICOMP18.pdf\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"Slightly superexponential parameterized problems\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"Set partitioning via inclusion-exclusion\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"LIPIcs.IPEC.2018.12\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"dual parameterization\" \"weighted coloring\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"sicomp-2009.pdf\"", "kind": "commits", "total": 1, "returned": ["SoroushVahidi/Design-exploration-for-Graph-partitioning-into-triangles-problem"]}
+{"query": "D\u00e1niel Marx in:fullname", "kind": "users", "total": 0, "returned": []}
+{"query": "Daniel Lokshtanov in:fullname", "kind": "users", "total": 0, "returned": []}
+{"query": "Mikko Koivisto in:fullname", "kind": "users", "total": 0, "returned": []}
+{"query": "Thore Husfeldt in:fullname", "kind": "users", "total": 1, "returned": ["thorehusfeldt"]}
+{"query": "J\u00falio Ara\u00fajo in:fullname", "kind": "users", "total": 12, "returned": ["julioaraujoll", "julioaraujo0300", "Canoaafurada", "juliosadesign", "JulioAraujo2007", "JulioCzar1301", "Mes-7", "jcnaweb", "J-casf", "Juliocesarmao", "juliofortal", "JulioHsaa"]}
+{"query": "Ignasi Sau in:fullname", "kind": "users", "total": 0, "returned": []}
+{"query": "arxiv cs.DS daily", "kind": "repositories", "total": 1, "returned": ["xmkxabc/InsightArxiv"]}
+{"query": "arxiv cs.DM daily", "kind": "repositories", "total": 1, "returned": ["Tools-sammeng5232/perpetuum"]}
+{"query": "arxiv abstracts cs.DS", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"arxiv\" \"parameterized algorithms\"", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"arxiv\" \"graph theory\" daily", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"arxiv\" \"subset convolution\" in:readme", "kind": "repositories", "total": 6, "returned": ["shreshth-s/thin-matrix-results", "ssenge/LAIF", "tangle-solve/problem-892725ef-ce04-4aec-8728-3f9e7ada3862", "tangle-solve/problem-a90355e9-9a31-4be7-b59b-cbd65a5f3324", "Aspy1/Lab1", "MarkNDeaconu/SteinerTree_IE"]}
+{"query": "\"Max Weighted Partition\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"treewidth\" \"vertex cover\" coloring parameterized", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"weighted coloring\" max-coloring", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"chromatic number\" \"vertex cover number\" in:readme", "kind": "repositories", "total": 12, "returned": ["AlgebraicJulia/GraphsTreewidth.jl", "RandyRDavila/GraphCalc", "RandyRDavila/Conjecturing.jl", "lucas-isenmann/gramoloss", "AutoProving/TreeWidzard-Engine", "RandyRDavila/Linear_TxGraffiti", "klezh1/tcs-results", "ono-work/sat-algorithm-consequences", "ShravarTanawde/shravartanawde.github.io", "ErgodicEntropy/DSA-cpp-", "DannyExperiments/Resolved-Open-Problems", "ssenge/LAIF"]}
+{"query": "\"inclusion-exclusion\" \"set partition\" in:readme", "kind": "repositories", "total": 38, "returned": ["trahwan/ODP-IP_and_InclusionExclusion", "EdoardoTorrini/ExamAbstract", "chaitanyarahalkar/Algorithms", "abhi3315/Competitive-Programming", "hypervanse/The-Principle-of-Inclusion-Exclusion-in-Combinatorial-Enumeration", "sqshaik/CIT5920_ModuleLinkups", "sukhirm/PhonePrint", "Adil08784/Set-Operation-and-Digital-set-Venn-diagram-Visualizer", "narcxistic12/THE-EMI-TRAP", "zxcipo753/chromatic-polynomial-zero-free-disks-below-four-delta", "zuwasi/mantiq-touchard-riordan", "Aman5613122/C.P", "abhi3315/Logic-Building", "dzul-x64/set_theory", "cassi-storm/cp-concepts"]}
+{"query": "\"SlIghtly superexponential\"", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"vertex cover\" \"ordered coloring\" in:readme", "kind": "repositories", "total": 1, "returned": ["blakestone-x/math"]}
+{"query": "\"Min-Sum Subset Convolution\" in:readme", "kind": "repositories", "total": 5, "returned": ["stoianmihail/LeDP", "shreshth-s/thin-matrix-results", "myonathanlinkedin/kotlin-systems-core", "myonathanlinkedin/polyglot-systems-index", "ssenge/LAIF"]}
+{"query": "\"fast subset convolution\" in:readme", "kind": "repositories", "total": 14, "returned": ["indy256/codelibrary", "unimi-swerc/notebook", "worta/fast-subset-convolution", "WSU-CptS-581-2025/codelibrary-clone", "BrayanUpton/flutter-go", "KattisMaster/Codelibrary-C-and-Java", "theroyalraj/CodeLibrary", "MarkNDeaconu/SteinerTree_IE", "tangle-solve/problem-892725ef-ce04-4aec-8728-3f9e7ada3862", "tangle-solve/problem-a90355e9-9a31-4be7-b59b-cbd65a5f3324", "Aspy1/Lab1", "svorma/Complete-Competitive-Programming-Guide", "Jeng-linLi/daily", "torarinvik/encyclopedia-of-benchmarks"]}
+{"query": "\"Max-Coloring\" in:readme \"weighted\"", "kind": "repositories", "total": 1, "returned": ["Emad-itbme/social-network-analysis"]}
+{"query": "\"weighted coloring\" \"Ara\u00fajo\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"Lokshtanov\" \"Saurabh\" \"Marx\"", "kind": "commits", "total": 3, "returned": ["cslib-community/cslib-frontier", "joshlf/pnp", "cloudronin/hardmap"]}
+{"query": "\"weighted coloring\" \"parameterization\"", "kind": "commits", "total": 0, "returned": []}
+{"query": "\"arxiv\" \"cs.DS\" \"daily\" in:readme", "kind": "repositories", "total": 27, "returned": ["bzy-nya/tcs-daily", "so-okada/toXiv", "LinFei83/daily-arXiv-ai-enhanced", "microspino/news", "JackieZ1412/Arixv-Paper-List-Daily", "wlomenha/arxiv-graph-monitor", "hoangtrietdev/daily-paper", "acrazyczy/arXiv_telegram", "OckermanSethGVSU/papers-digest", "Yjgooo/arxiv-radar", "agbajepaul/edgewise", "SuperKaggler/Sciencelytica", "inigofox/journalgrabber", "sushantkothari/sushantkothari", "litongxueos/daily-arXiv-ai-enhanced"]}
+{"query": "arxiv metadata compressed database dataset titles", "kind": "repositories", "total": 0, "returned": []}
+{"query": "arxiv metadata archive json abstracts kaggle dataset", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"arxiv\" parameterized complexity papers in:readme", "kind": "repositories", "total": 886, "returned": ["HKUDS/AI-Researcher", "kristjankorjus/applied-deep-learning-resources", "IAAR-Shanghai/SurveyX", "DanielTakeshi/Paper_Notes", "innovation-cat/Awesome-Federated-Machine-Learning", "AI-Efficiency/Awesome-Model-Quantization", "radarFudan/Awesome-state-space-models", "cmhungsteve/Awesome-Transformer-Attention", "bitzhangcy/Neural-PDE-Solver", "ai4s-research/awesome-ai-for-science", "FoundationAgents/awesome-foundation-agents", "LumingSun/ML4DB-paper-list", "he-y/Awesome-Pruning", "jdlc105/Must-read-papers-and-continuous-tracking-on-Graph-Neural-Network-GNN-progress", "luo-junyu/Awesome-Agent-Papers"]}
+{"query": "\"Slightly superexponential\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"A dual parameterization\" coloring in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"hypergraph\" \"subset convolution\" in:readme", "kind": "repositories", "total": 2, "returned": ["torarinvik/encyclopedia-of-benchmarks", "ssenge/LAIF"]}
+{"query": "\"color class\" \"dual parameterization\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"weighted vertex coloring\" in:readme", "kind": "repositories", "total": 14, "returned": ["Cyril-Grelier/gc_instances", "Cyril-Grelier/gc_wvcp_adaptive_mcts", "ZHANG-NI/EpicCO-VertexColoring", "Cyril-Grelier/wvcp_ahead", "Xiahuahui/wvcp", "ZHANG-NI/EpicCO", "Cyril-Grelier/gc_wvcp_instances", "harshavardhan1006/WVCP_MCT", "harshavardhan1006/Backup_DOC", "Cyril-Grelier/gc_wvcp_mcts", "HabibKHTEIRA/WVCP_ALNS", "HabibKHTEIRA/WVCP_modeles", "Cyril-Grelier/gcp_ahead", "Cyril-Grelier/gc_wvcp_cp"]}
+{"query": "\"cost coloring\" in:readme", "kind": "repositories", "total": 20, "returned": ["kcchien/claude-code-statusline", "teradata-labs/loom", "gowthamgspatil/.min_.cost_.coloring.py", "mischa24/Product-Region-Based-Sales-Analysis-in-Power-BI", "242t605119-dotcom/278L-Paint-House", "doriancpl/finopsmap", "Rami-Si7/Animation-and-Robotics", "muou55555/claude-code-statusline", "St0nefish/claude-statusline", "ProProcer/olist-ecommerce-analytics", "zarmin/mssql-query-plan", "Robbinb1993/baekjoon", "react-grids/igr-treegrid-hierarchical", "bogas04/bengaluru-life-index", "clpi/software-is-quantifiable"]}
+{"query": "\"inclusion-exclusion\" \"Bj\u00f6rklund\" \"Koivisto\" in:readme", "kind": "repositories", "total": 6, "returned": ["MarkNDeaconu/SteinerTree_IE", "gauravkrishna2006/cycle_enumeration", "Hurricane-007/GraphProject", "alford-auld/exact-yates-metal", "wbeni95/complexity-pairs-dataset", "ssenge/LAIF"]}
+{"query": "\"max-coloring\" \"approximation\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"M\u00f6bius\" \"subset convolution\" in:readme", "kind": "repositories", "total": 19, "returned": ["justiceHui/Unknown-To-Wellknown", "sgtlaugh/algovault", "Nafyaz/IUT_slowFourierTransform", "Manu577228/Advanced-Dp-Algorithms", "notimesea/codes", "Black-third/competitive-programming", "Tangzy0121/Tangzy_template", "svorma/Complete-Competitive-Programming-Guide", "NogiNonoka/CodeShelf", "qandori/cp-library", "alford-auld/exact-yates-metal", "MarkNDeaconu/SteinerTree_IE", "vdeviatkov/algorithm-lab", "ncezmzx/Template", "Jeng-linLi/daily"]}
+{"query": "\"weighted chromatic\" \"color classes\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"chromatic number\" \"eth\" \"lokshtanov\" in:readme", "kind": "repositories", "total": 2, "returned": ["ono-work/sat-algorithm-consequences", "ssenge/LAIF"]}
+{"query": "\"dominated vertices\" \"coloring\" in:readme", "kind": "repositories", "total": 4, "returned": ["librallu/dogs-color", "subandihadi03-boop/chromatic-blitz-solver", "nachosag/cdm-calculator", "KhalidOmer/graphwalk"]}
+{"query": "\"dominated vertex\" \"coloring\" in:readme", "kind": "repositories", "total": 2, "returned": ["mrsoarer-rgb/c27b-earth-moon-n20-lean4", "buraknurerdem/graph-generation-algorithms"]}
+{"query": "\"weighted vertex coloring\" \"reduction\" in:readme", "kind": "repositories", "total": 5, "returned": ["Cyril-Grelier/gc_instances", "Cyril-Grelier/gc_wvcp_adaptive_mcts", "Xiahuahui/wvcp", "Cyril-Grelier/gc_wvcp_mcts", "Cyril-Grelier/gc_wvcp_cp"]}
+{"query": "\"vertex coloring\" \"neighborhood inclusion\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"graph coloring\" \"dominance rule\" in:readme", "kind": "repositories", "total": 2, "returned": ["hajibabaie/combinatorial-optimization-skills", "Karesis/calico"]}
+{"query": "\"vertex coloring\" \"domination rule\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"graph coloring\" \"folding\" \"domination\" in:readme", "kind": "repositories", "total": 15, "returned": ["a-lafrance/tinyc", "teerapat-cs/onlinejudge", "brittneyleighb/discrete-mathematics-cheatsheet", "Shubha-fm/Compiler-Design", "MathVisionAI/openai-deslop", "thelinh95/CompetitiveProgramming", "eli3360593302-hue/published-preprints", "ssenge/LAIF", "zeleny-ondrej/STNN-Weekly-Arxiv", "torarinvik/encyclopedia-of-benchmarks", "manjunath5496/List-of-women-in-mathematics", "idirectships/solved-conjectures", "SVVenugopalRao/List-of-women-in-mathematics", "IPRIT/ai-math-atlas", "tobias-weiss-ai-xr/riemann-research"]}
+{"query": "\"weighted coloring\" \"domination\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"Max-weight coloring\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"max-coloring\" \"preprocessing\" in:readme", "kind": "repositories", "total": 1, "returned": ["Emad-itbme/social-network-analysis"]}
+{"query": "\"Slightly superexponential parameterized problems\" erratum in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"Set partitioning via inclusion-exclusion\" erratum in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"Dual Parameterization of Weighted Coloring\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"Permutation Clique\" \"Chromatic Number\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"weighted coloring\" \"dominance\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"subsets\" \"covering product\" \"subset convolution\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"APFDc\" \"partial identification\" in:readme", "kind": "repositories", "total": 0, "returned": []}
+{"query": "\"inclusion exclusion\" \"max weighted partition\" in:readme", "kind": "repositories", "total": 0, "returned": []}
