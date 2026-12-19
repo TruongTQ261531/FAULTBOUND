@@ -1,0 +1,271 @@
+{
+  "accessed": "2026-12-19 UTC",
+  "requests": [
+    {
+      "id": "lrts-tree",
+      "url": "https://api.github.com/repos/lrtsuser/LRTS/git/trees/2c1b68e9b1d4ec6c4f304869e36af2e3168da889?recursive=1",
+      "bytes": 584481,
+      "sha256": "be6bc8d94a318899f8c763c6a5c373c121ae15c141dd3f666be655a9cc4403f7"
+    },
+    {
+      "id": "mfci",
+      "url": "https://raw.githubusercontent.com/LiorBroideBGU/MFCI-Bench/9dced3597dfecd64b992c68791bb3b695e442eb7/README.md",
+      "bytes": 18863,
+      "sha256": "76ec0846508a5170397555eb591b622b754f2b1155dbf07e848d4f307a4382b0"
+    },
+    {
+      "id": "ffmap",
+      "url": "https://mir.cs.illinois.edu/gyori/pubs/issta18.pdf",
+      "bytes": 0,
+      "failure": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "id": "chengtcp",
+      "url": "https://mir.cs.uiuc.edu/~marinov/publications/ChengETAL24LongRTP.pdf",
+      "bytes": 0,
+      "failure": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "id": "ir2020",
+      "url": "https://sites.utexas.edu/august/wp-content/uploads/sites/5034/2020/08/ISSTA2020-tcp.pdf",
+      "bytes": 0,
+      "failure": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "id": "rothermel",
+      "url": "https://api.crossref.org/works/10.1109/32.962562",
+      "bytes": 0,
+      "failure": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "id": "elbaum",
+      "url": "https://api.crossref.org/works/10.1109/ICSE.2001.919106",
+      "bytes": 0,
+      "failure": "<urlopen error Tunnel connection failed: 403 Forbidden>"
+    },
+    {
+      "id": "lrtsroot",
+      "url": "https://raw.githubusercontent.com/lrtsuser/LRTS/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/README.md",
+      "bytes": 10313,
+      "sha256": "e1ed716d7df00a4c3cec65042f0103e8baf6a94b2bd6164f69503a6b4d10e09b"
+    },
+    {
+      "id": "newtcp",
+      "url": "https://api.github.com/search/repositories?q=%22test+case+prioritization%22+coverage+additional&per_page=12",
+      "bytes": 55,
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "id": "faultmapping",
+      "url": "https://api.github.com/search/repositories?q=%22fault+mapping%22+APFD&per_page=12",
+      "bytes": 55,
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "id": "recent",
+      "url": "https://api.github.com/search/repositories?q=%22test+case+prioritization%22+APFDc+created:%3E2024-01-01&per_page=12",
+      "bytes": 8184,
+      "sha256": "b23e01602d0b1f8ac7f0f7e50cfcad6498d47f679bd61bdee012b4434454fce9",
+      "total": 1,
+      "returned": [
+        "KhalilFH/DeepOrder-Change-Aware-Test-Case-Prioritization-from-Commits-and-File-Diffs"
+      ]
+    },
+    {
+      "id": "metric",
+      "url": "https://raw.githubusercontent.com/lrtsuser/LRTS/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_metric.py",
+      "bytes": 9013,
+      "sha256": "f384f8f20a58a5b61ee79bcb5baa47c3ca42e7c274882add73c55f404ba1ff77"
+    },
+    {
+      "id": "s1",
+      "url": "https://api.github.com/search/repositories?q=%22test%20case%20prioritization%22%20coverage&per_page=15",
+      "bytes": 77545,
+      "sha256": "4b6040a4f8c353df439bbcb05d5a1d059bf69f0264b100357d5d9e079f6616cd",
+      "total": 12,
+      "returned": [
+        "mostafamahdieh/FaultPronenessBasedTCP",
+        "priyankapothala/TestcasePrioritization",
+        "ammermali/TestCasePrioritization",
+        "ml4uvm/offline_alu",
+        "FengchunFan/Effectiveness-of-Different-Test-Case-Prioritization-Methods-Based-on-Coverage-Criteria",
+        "pushkarsharma/test-case-prioritization-coverage",
+        "lexuanthongnhat/testcase-prioritization",
+        "ybwang1989/On-Optimal-Coverage-Based-Test-Case-Prioritization",
+        "srushtih1/Test-Case-Prioritization-Expose-faults",
+        "MohsinIr84/replicationStudy",
+        "dhruv0111/AI-Based-Test-Case-Prioritization-Using-Defect-Risk-Prediction",
+        "rithvikat-beep/test-case-app"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://api.github.com/search/repositories?q=%22additional%20coverage%22%20test%20prioritization%20in%3Areadme&per_page=15",
+      "bytes": 88880,
+      "sha256": "f5294721101f389b5ad3b25376b8090b4a5651ed2cff38a879843b85119d212d",
+      "total": 126,
+      "returned": [
+        "strongcourage/awesome-directed-fuzzing",
+        "Feefty/test-temperature-qa",
+        "squaresLab/Darjeeling",
+        "Ninadjos/SOCGPT-AI-Powered-SOC-Assistant",
+        "adversa-ai/secureclaw",
+        "Rohith12111/cs206-project-testers",
+        "SHANGFang-Zone/llm-assisted-tcp",
+        "jolinchou123/Test-Case-Prioritization",
+        "Atharva1700/CI-Integrated-Failure-Mining-Test-Suite-Prioritization",
+        "JakinChan200/CS206",
+        "mdrafiurYU/Test-Case-Prioritization-for-Regression-Testing",
+        "Momogbeats/PrioritizingTestPython",
+        "KevSage/saucedemo-qa-suite",
+        "parkerg16/SWE--6673--SoftwareTesting",
+        "ZhengShenghan/gcov-test-case-prioritization"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://api.github.com/search/repositories?q=%22failure-to-fault%22%20TCP%20in%3Areadme&per_page=15",
+      "bytes": 55,
+      "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "total": 0,
+      "returned": []
+    },
+    {
+      "id": "s4",
+      "url": "https://api.github.com/search/repositories?q=%22APFDc%22%20%22fault%22%20in%3Areadme&per_page=15",
+      "bytes": 83133,
+      "sha256": "0c7855ae4a86dd3c19116cac7f22224e6af2c8426f83edef113e89e9419f371d",
+      "total": 21,
+      "returned": [
+        "skavuri143/mapverity",
+        "ahsanali4u/adaptive-dstp-test-prioritization",
+        "Gyqaq-git/-LGC-TCP",
+        "Sumisha4/sbse-final-proj",
+        "J-Tech005/-ai-tcp",
+        "Aryagarg23/cs5130-ase-project",
+        "Momogbeats/PrioritizingTestPython",
+        "Zzhousx/Code-for-NmS-TCP",
+        "yayayapanterrra/prioritization-tests",
+        "Anirudh-12/TEST_PRIORITY",
+        "Harryfutcoder/ShapTCP",
+        "raizal18/test_case_prioritization",
+        "rizaldyip10/search-based-tcp-thesis",
+        "NacreousDawn596/AURORA",
+        "waisman-braga/tcp-sbst"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://api.github.com/search/repositories?q=%22APFDc%22%20%22partition%22%20in%3Areadme&per_page=15",
+      "bytes": 12759,
+      "sha256": "79b106d883bf4832c4ccf2444efaff7fcc4cf7aa3ba0cb7379f9dcd135303d79",
+      "total": 2,
+      "returned": [
+        "Ramakrishna-git01/Ml-TCP-Flaky-Noise-Study",
+        "VishalKumarSwain/ARSF-Risk-Semantic-Fusion"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://api.github.com/search/repositories?q=%22APFD%22%20%22uncertainty%22%20in%3Areadme&per_page=15",
+      "bytes": 30824,
+      "sha256": "dc11a59302fe287ce8a262f2975be38d33ea8fd9ec5b90ed912b9d300ee054fc",
+      "total": 5,
+      "returned": [
+        "testingautomated-usi/dnn-tip",
+        "yinghuali/PCPrior",
+        "PoonamVerma07/Oracle-Guided-Ensemble-Based-Test-Case-Prioritization-for-Robust-Deep-Neural-Networks",
+        "Aparna2116/MetamorphicCircuitBreaker",
+        "Ryan-LHR/ReMaP"
+      ]
+    },
+    {
+      "id": "coverage-head",
+      "url": "https://api.github.com/repos/mostafamahdieh/FaultPronenessBasedTCP/commits?per_page=1",
+      "bytes": 4148,
+      "sha256": "7fe784bc2311aa9b9b24b23e51d4c768d6153ede0431032c22c5db30e503cd0c"
+    },
+    {
+      "id": "wang-head",
+      "url": "https://api.github.com/repos/ybwang1989/On-Optimal-Coverage-Based-Test-Case-Prioritization/commits?per_page=1",
+      "bytes": 0,
+      "failure": "HTTP Error 409: Conflict"
+    },
+    {
+      "id": "flaky-head",
+      "url": "https://api.github.com/repos/Ramakrishna-git01/Ml-TCP-Flaky-Noise-Study/commits?per_page=1",
+      "bytes": 4767,
+      "sha256": "e0eb97a007060e882269f3b129797bec0a1203797aa9a2eef37a942fc49304e3"
+    },
+    {
+      "id": "llm-head",
+      "url": "https://api.github.com/repos/SHANGFang-Zone/llm-assisted-tcp/commits?per_page=1",
+      "bytes": 4460,
+      "sha256": "e89a33c6afd275d8e119987dd3d575709b10af75b29d97d898be917aa1b6886c"
+    },
+    {
+      "id": "nms-head",
+      "url": "https://api.github.com/repos/Zzhousx/Code-for-NmS-TCP/commits?per_page=1",
+      "bytes": 4347,
+      "sha256": "2866cae713f99344331f73b7ceac386c50bd702bf7ceb718be2084b6b956d092"
+    },
+    {
+      "id": "tcp",
+      "url": "https://raw.githubusercontent.com/lrtsuser/LRTS/2c1b68e9b1d4ec6c4f304869e36af2e3168da889/artifact/evaluation/eval_tcp.py",
+      "bytes": 14552,
+      "sha256": "c25de7fa4b637a47b6dea107f448d41e34de94aa961f04c0c4a01461d505790a"
+    },
+    {
+      "id": "coverage",
+      "url": "https://raw.githubusercontent.com/mostafamahdieh/FaultPronenessBasedTCP/372db59e77c2d0ea3918dedd186c6ff213c06911/README.md",
+      "bytes": 2603,
+      "sha256": "5b2d3efff9f93a510aade6f2094177de38c39f9b8b6b3dd48864f1e951fe3831"
+    },
+    {
+      "id": "coverage-tree",
+      "url": "https://api.github.com/repos/mostafamahdieh/FaultPronenessBasedTCP/git/trees/372db59e77c2d0ea3918dedd186c6ff213c06911?recursive=1",
+      "bytes": 4500,
+      "sha256": "e59ccc9ad8d4c438c8be2c91e8c00bc77c0b7064632de1eaab5c2104056c91ec"
+    },
+    {
+      "id": "flaky",
+      "url": "https://raw.githubusercontent.com/Ramakrishna-git01/Ml-TCP-Flaky-Noise-Study/c02f6ee3fb7c5679a3616f1eb0911943077a8f3d/README.md",
+      "bytes": 2486,
+      "sha256": "d38c26b7b3f4a88d4c1742a42c77c844583cd60bab712ca9c896cde084d6ddcd"
+    },
+    {
+      "id": "llm",
+      "url": "https://raw.githubusercontent.com/SHANGFang-Zone/llm-assisted-tcp/f4fd1da0d6a94d7bc7e7890c87c58a05d03c3faa/README.md",
+      "bytes": 1101,
+      "sha256": "7cbce0dfadc9af78e8b9ffd5e8b928c69af06dd18d18f280c3d4bf356d8f5681"
+    },
+    {
+      "id": "llm-tree",
+      "url": "https://api.github.com/repos/SHANGFang-Zone/llm-assisted-tcp/git/trees/f4fd1da0d6a94d7bc7e7890c87c58a05d03c3faa?recursive=1",
+      "bytes": 59004,
+      "sha256": "096c63a025d2d077ba2b219593000393b307627f6e40a00e3d4157c8e7fe0ff7"
+    },
+    {
+      "id": "nms",
+      "url": "https://raw.githubusercontent.com/Zzhousx/Code-for-NmS-TCP/e7c3c4938ae4229e141492c8cfd5525f3fe77e71/README.md",
+      "bytes": 8117,
+      "sha256": "321832cb17ab2acc4045cb2de8ed016f1439c96dc965318ed6cfd3ae90403ea8"
+    },
+    {
+      "id": "prioritization",
+      "url": "https://raw.githubusercontent.com/mostafamahdieh/FaultPronenessBasedTCP/372db59e77c2d0ea3918dedd186c6ff213c06911/prioritization/prioritization.py",
+      "bytes": 4434,
+      "sha256": "eda351386f0082537e86b76ee0c57d8f7784ecbddff247042b36a7da6df3d35c"
+    },
+    {
+      "id": "prioritization_core",
+      "url": "https://raw.githubusercontent.com/mostafamahdieh/FaultPronenessBasedTCP/372db59e77c2d0ea3918dedd186c6ff213c06911/prioritization/prioritization_core.py",
+      "bytes": 4866,
+      "sha256": "6bff84f4c7a8e9422e3bca162491e2a0c98ee4bc38cd4e65393351e882dce981"
+    }
+  ]
+}
